@@ -1,41 +1,6 @@
 [
   {
     "date": "2026-11-24",
-    "topic": "BANKS ROLL OUT RELIEF MEASURES TO CONTAIN STRESS IN \u20b912 TRILLION AGRI BOOK",
-    "headline": "BANKS ROLL OUT RELIEF MEASURES TO CONTAIN STRESS IN \u20b912 TRILLION AGRI BOOK",
-    "url": "https://www.livemint.com/news/lenders-ease-recovery-offer-loan-recasts-to-shield-rs-12-trillion-agri-book-11795424843565.html",
-    "post_num": 1
-  },
-  {
-    "date": "2026-11-24",
-    "topic": "TRUMP HALTS DETONATION IN IOWA, PUTS ONUS ON INCOMING GOVERNOR",
-    "headline": "TRUMP HALTS DETONATION IN IOWA, PUTS ONUS ON INCOMING GOVERNOR",
-    "url": "https://www.livemint.com/news/us-news/trump-halts-detonation-in-iowa-puts-onus-on-incoming-governor-11795465270968.html",
-    "post_num": 2
-  },
-  {
-    "date": "2026-11-24",
-    "topic": "INDIA INC RESPONDS TO PM MODI'S CALL, SEEKS GREATER REGULATORY TRANSPARENCY",
-    "headline": "INDIA INC RESPONDS TO PM MODI'S CALL, SEEKS GREATER REGULATORY TRANSPARENCY",
-    "url": "https://www.business-standard.com/economy/news/india-inc-responds-to-pm-modi-s-call-seeks-greater-regulatory-transparency-126112301461_1.html",
-    "post_num": 3
-  },
-  {
-    "date": "2026-11-24",
-    "topic": "ANTHROPIC LAUNCHES CLAUDE SHIP, LETTING AI AGENTS REVIEW, FIX, AND APPROVE CODE CHANGES",
-    "headline": "ANTHROPIC LAUNCHES CLAUDE SHIP, LETTING AI AGENTS REVIEW, FIX, AND APPROVE CODE CHANGES",
-    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "post_num": 4
-  },
-  {
-    "date": "2026-11-24",
-    "topic": "SUPERTAKE RAISES $20M TO LET AI AGENTS TURN YOUR MARKET PREDICTIONS INTO STOCK PORTFOLIOS",
-    "headline": "SUPERTAKE RAISES $20M TO LET AI AGENTS TURN YOUR MARKET PREDICTIONS INTO STOCK PORTFOLIOS",
-    "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-    "post_num": 5
-  },
-  {
-    "date": "2026-11-24",
     "topic": "THINK YOUR WHEY PROTEIN IS SAFE? \u2018CHECK WHAT\u2019S INSIDE\u2019, TUKARAM MUNDHE HAS A WARNING FOR CONSUMERS",
     "headline": "THINK YOUR WHEY PROTEIN IS SAFE? \u2018CHECK WHAT\u2019S INSIDE\u2019, TUKARAM MUNDHE HAS A WARNING FOR CONSUMERS",
     "url": "https://www.livemint.com/news/india/think-your-whey-protein-is-safe-check-what-s-inside-tukaram-mundhe-has-a-warning-for-consumers-11795516006438.html",
@@ -417,6 +382,41 @@
     "topic": "INDIA CUTS RUSSIAN OIL IMPORTS AS REFINERS DIVERSIFY CRUDE OIL SOURCING",
     "headline": "INDIA CUTS RUSSIAN OIL IMPORTS AS REFINERS DIVERSIFY CRUDE OIL SOURCING",
     "url": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html",
+    "post_num": 5
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "SANDY HOOK FAMILIES WEIGH IN AS SUPREME COURT MULLS AR-15 BANS",
+    "headline": "SANDY HOOK FAMILIES WEIGH IN AS SUPREME COURT MULLS AR-15 BANS",
+    "url": "https://www.livemint.com/news/us-news/sandy-hook-families-weigh-in-as-supreme-court-mulls-ar-15-bans-11795980216541.html",
+    "post_num": 1
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "WHO IS MOHAMED ALABBAR? EMAAR FOUNDER ANNOUNCES DUBAI MALL ONLINE APP FOR FREE DELIVERY OF ORDERS; ALL YOU NEED TO KNOW",
+    "headline": "WHO IS MOHAMED ALABBAR? EMAAR FOUNDER ANNOUNCES DUBAI MALL ONLINE APP FOR FREE DELIVERY OF ORDERS; ALL YOU NEED TO KNOW",
+    "url": "https://www.livemint.com/news/world/who-is-mohamed-alabbar-emaar-founder-announces-dubai-mall-online-app-for-free-delivery-of-orders-all-you-need-to-know-11795974578649.html",
+    "post_num": 2
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "EXPLAINED: HOW IRAN ALLEGEDLY USED ELON MUSK\u2019S STARLINK AGAINST US FORCES, AND WHY IT RAISES QUESTIONS?",
+    "headline": "EXPLAINED: HOW IRAN ALLEGEDLY USED ELON MUSK\u2019S STARLINK AGAINST US FORCES, AND WHY IT RAISES QUESTIONS?",
+    "url": "https://www.livemint.com/news/world/explained-how-iran-allegedly-used-elon-musk-s-starlink-against-us-forces-and-why-it-raises-questions-11795972235742.html",
+    "post_num": 3
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "WHAT IS \u2018MERA GHAR MERE NAAM' SCHEME? PUNJAB MINISTER REVEALS PROPERTY CARDS MADE FOR 5.15 LAKH PEOPLE AND GIVEN TO THEM",
+    "headline": "WHAT IS \u2018MERA GHAR MERE NAAM' SCHEME? PUNJAB MINISTER REVEALS PROPERTY CARDS MADE FOR 5.15 LAKH PEOPLE AND GIVEN TO THEM",
+    "url": "https://www.livemint.com/news/india/what-is-mera-ghar-mere-naam-scheme-punjab-minister-reveals-property-cards-made-for-5-15-lakh-people-and-given-to-them-11795971289832.html",
+    "post_num": 4
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "TRIPURA YOUTHS HELD WITH 1.85 KG GOLD WORTH OVER \u20b92.24 CRORE IN DRI RAID AT NEW JALPAIGURI RAILWAY STATION",
+    "headline": "TRIPURA YOUTHS HELD WITH 1.85 KG GOLD WORTH OVER \u20b92.24 CRORE IN DRI RAID AT NEW JALPAIGURI RAILWAY STATION",
+    "url": "https://www.livemint.com/news/india/tripura-youths-held-with-1-85-kg-gold-worth-over-2-24-crore-in-dri-raid-at-new-jalpaiguri-railway-station-11795968934415.html",
     "post_num": 5
   }
 ]
