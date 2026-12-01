@@ -1,41 +1,6 @@
 [
   {
     "date": "2026-11-25",
-    "topic": "EGG PRICES CRASH UP TO 20% IN INDIA AS TAMIL NADU BIRD FLU OUTBREAK DISRUPTS EXPORTS; POULTRY FARMERS HIT",
-    "headline": "EGG PRICES CRASH UP TO 20% IN INDIA AS TAMIL NADU BIRD FLU OUTBREAK DISRUPTS EXPORTS; POULTRY FARMERS HIT",
-    "url": "https://www.livemint.com/news/india/egg-prices-crash-up-to-20-in-india-as-tamil-nadu-bird-flu-outbreak-disrupts-exports-poultry-farmers-hit-11795601866027.html",
-    "post_num": 1
-  },
-  {
-    "date": "2026-11-25",
-    "topic": "MOSPI PANEL RECOMMENDS GST, PFMS DATA FOR STATE-WISE GDP ESTIMATES",
-    "headline": "MOSPI PANEL RECOMMENDS GST, PFMS DATA FOR STATE-WISE GDP ESTIMATES",
-    "url": "https://www.business-standard.com/economy/news/mospi-panel-recommends-gst-pfms-data-for-state-wise-gdp-estimates-126112500728_1.html",
-    "post_num": 2
-  },
-  {
-    "date": "2026-11-25",
-    "topic": "MAHARASHTRA PROJECTS REVENUE DEFICIT DESPITE STRONG TAX BASE, LOW DEBT: RPT",
-    "headline": "MAHARASHTRA PROJECTS REVENUE DEFICIT DESPITE STRONG TAX BASE, LOW DEBT: RPT",
-    "url": "https://www.business-standard.com/economy/news/maharashtra-projects-revenue-deficit-despite-strong-tax-base-low-debt-rpt-126112500641_1.html",
-    "post_num": 3
-  },
-  {
-    "date": "2026-11-25",
-    "topic": "TN VETTRI SUMMIT: KRISHNAGIRI GETS \u20b99,542 CRORE INVESTMENT COMMITMENTS",
-    "headline": "TN VETTRI SUMMIT: KRISHNAGIRI GETS \u20b99,542 CRORE INVESTMENT COMMITMENTS",
-    "url": "https://www.business-standard.com/economy/news/krishnagiri-tamil-nadu-investments-rs-9542-crore-shipbuilding-thoothukudi-126112500550_1.html",
-    "post_num": 4
-  },
-  {
-    "date": "2026-11-25",
-    "topic": "US FINANCIAL CRIMES BUREAU TAKES SOME SYSTEMS OFFLINE AFTER \u2018UNAUTHORISED ACCESS\u2019 AS CYBER ATTACKS CONTINUE",
-    "headline": "US FINANCIAL CRIMES BUREAU TAKES SOME SYSTEMS OFFLINE AFTER \u2018UNAUTHORISED ACCESS\u2019 AS CYBER ATTACKS CONTINUE",
-    "url": "https://www.livemint.com/news/us-news/us-financial-crimes-bureau-takes-some-systems-offline-after-unauthorised-access-as-cyber-attacks-continue-11795594540875.html",
-    "post_num": 5
-  },
-  {
-    "date": "2026-11-25",
     "topic": "ELECTRONICS EXPORTS FROM INDIA TO CROSS $60 BN IN FY27: MEITY OFFICIAL",
     "headline": "ELECTRONICS EXPORTS FROM INDIA TO CROSS $60 BN IN FY27: MEITY OFFICIAL",
     "url": "https://www.business-standard.com/economy/news/electronics-exports-from-india-to-cross-60-bn-in-fy27-meity-official-126112501247_1.html",
@@ -417,6 +382,41 @@
     "topic": "VIETNAM-CHINA JOINT VENTURE: WHY ARE THE TWO COUNTRIES JOINING HANDS TO BUILD CAR, SEMICONDUCTOR AND ROBOTICS PLANTS?",
     "headline": "VIETNAM-CHINA JOINT VENTURE: WHY ARE THE TWO COUNTRIES JOINING HANDS TO BUILD CAR, SEMICONDUCTOR AND ROBOTICS PLANTS?",
     "url": "https://www.livemint.com/news/world/vietnamchina-joint-venture-why-are-the-two-countries-joining-hands-to-build-car-semiconductor-and-robotics-plants-11796062104515.html",
+    "post_num": 5
+  },
+  {
+    "date": "2026-12-01",
+    "topic": "INSIDE MEGASPEED\u2019S $13.3 BILLION AI DEALS: HOW ALIBABA, NVIDIA BLACKWELL CHIPS AND CHINA LINKS RAISED CONCERNS FOR US",
+    "headline": "INSIDE MEGASPEED\u2019S $13.3 BILLION AI DEALS: HOW ALIBABA, NVIDIA BLACKWELL CHIPS AND CHINA LINKS RAISED CONCERNS FOR US",
+    "url": "https://www.livemint.com/news/world/inside-megaspeed-s-13-3-billion-ai-deals-how-alibaba-nvidia-blackwell-chips-and-china-links-raised-concerns-for-us-11796145966828.html",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-01",
+    "topic": "CA SHARES WHY HE CHOSE SOCIETY FLAT OVER PLOT IN JAIPUR; VIRAL VIDEO SPARKS ROW: \u2018WHY ROMANTICISING MOHALLE WALI LIFE\u2019",
+    "headline": "CA SHARES WHY HE CHOSE SOCIETY FLAT OVER PLOT IN JAIPUR; VIRAL VIDEO SPARKS ROW: \u2018WHY ROMANTICISING MOHALLE WALI LIFE\u2019",
+    "url": "https://www.livemint.com/news/trends/ca-shares-why-he-chose-society-flat-over-plot-in-jaipur-viral-video-sparks-row-why-romanticising-mohalle-wali-life-11796141388730.html",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-01",
+    "topic": "OXFORD NAMES 'SLOPAGANDA' AS WORD OF THE YEAR 2026 DRIVEN BY ARTIFICIAL INTELLIGENCE",
+    "headline": "OXFORD NAMES 'SLOPAGANDA' AS WORD OF THE YEAR 2026 DRIVEN BY ARTIFICIAL INTELLIGENCE",
+    "url": "https://www.livemint.com/news/trends/slopaganda-named-oxford-word-of-the-year-2026-what-does-it-mean-its-connection-with-ai-explained-11796142115299.html",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-01",
+    "topic": "\u2018WEALTH MUST SERVE SOCIETY\u2019: SHASHI THAROOR INVOKES JRD TATA'S PHILOSOPHY, SAYS ETHICAL BUSINESS WILL SHAPE INDIA@2047",
+    "headline": "\u2018WEALTH MUST SERVE SOCIETY\u2019: SHASHI THAROOR INVOKES JRD TATA'S PHILOSOPHY, SAYS ETHICAL BUSINESS WILL SHAPE INDIA@2047",
+    "url": "https://www.livemint.com/news/india/wealth-must-serve-society-shashi-tharoor-invokes-jrd-tatas-philosophy-says-ethical-business-will-shape-india2047-11796129405422.html",
+    "post_num": 4
+  },
+  {
+    "date": "2026-12-01",
+    "topic": "UAE TURNS TO INDIA FOR $800 MILLION BRAHMOS MISSILES DEAL AS IRAN WAR RAISES CONCERNS OVER US ARMS SUPPLIES",
+    "headline": "UAE TURNS TO INDIA FOR $800 MILLION BRAHMOS MISSILES DEAL AS IRAN WAR RAISES CONCERNS OVER US ARMS SUPPLIES",
+    "url": "https://www.livemint.com/news/india/uae-turns-to-india-for-800-million-brahmos-missiles-deal-as-iran-war-raises-concerns-over-us-arms-supplies-11796130540694.html",
     "post_num": 5
   }
 ]
