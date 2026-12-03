@@ -1,41 +1,6 @@
 [
   {
     "date": "2026-11-26",
-    "topic": "TRUMP TARIFFS: HOW MUCH DUTY DOES INDIA FACE NOW, AND HOW IT COMPARES WITH 13 OTHER ECONOMIES \u2014 FULL LIST",
-    "headline": "TRUMP TARIFFS: HOW MUCH DUTY DOES INDIA FACE NOW, AND HOW IT COMPARES WITH 13 OTHER ECONOMIES \u2014 FULL LIST",
-    "url": "https://www.livemint.com/news/india/trump-tariffs-how-much-duty-does-india-face-now-and-how-it-compares-with-13-other-economies-full-list-11795684735891.html",
-    "post_num": 1
-  },
-  {
-    "date": "2026-11-26",
-    "topic": "MAHARASHTRA DROUGHT: CABINET APPROVES FREE FOODGRAINS FOR 42.30 LAKH FARMERS \u2014 CHECK ELIGIBILITY, BENEFIT PERIOD",
-    "headline": "MAHARASHTRA DROUGHT: CABINET APPROVES FREE FOODGRAINS FOR 42.30 LAKH FARMERS \u2014 CHECK ELIGIBILITY, BENEFIT PERIOD",
-    "url": "https://www.livemint.com/news/india/maharashtra-drought-cabinet-approves-free-foodgrains-for-42-30-lakh-farmers-check-eligibility-benefit-period-11795683211115.html",
-    "post_num": 2
-  },
-  {
-    "date": "2026-11-26",
-    "topic": "JEH AEROSPACE EYES INDIA\u2019S AVIATION SUPPLY CRUNCH",
-    "headline": "JEH AEROSPACE EYES INDIA\u2019S AVIATION SUPPLY CRUNCH",
-    "url": "https://idrw.org/jeh-aerospace-eyes-indias-aviation-supply-crunch/",
-    "post_num": 3
-  },
-  {
-    "date": "2026-11-26",
-    "topic": "INDIA WARNS AGAINST TERRORISTS DEPLOYING EMERGING TECHNOLOGIES; FLAGS RISKS OF HACKING DURING CONFLICTS",
-    "headline": "INDIA WARNS AGAINST TERRORISTS DEPLOYING EMERGING TECHNOLOGIES; FLAGS RISKS OF HACKING DURING CONFLICTS",
-    "url": "https://idrw.org/india-warns-against-terrorists-deploying-emerging-technologies-flags-risks-of-hacking-during-conflicts/",
-    "post_num": 4
-  },
-  {
-    "date": "2026-11-26",
-    "topic": "VEDA AERONAUTICS DEVELOPS ALL-IN-ONE AGS-30 FIRE CONTROL",
-    "headline": "VEDA AERONAUTICS DEVELOPS ALL-IN-ONE AGS-30 FIRE CONTROL",
-    "url": "https://idrw.org/veda-aeronautics-develops-all-in-one-ags-30-fire-control/",
-    "post_num": 5
-  },
-  {
-    "date": "2026-11-26",
     "topic": "CHINA\u2019S DRONES ARE RESHAPING ASIA\u2019S MILITARIES",
     "headline": "CHINA\u2019S DRONES ARE RESHAPING ASIA\u2019S MILITARIES",
     "url": "https://www.livemint.com/news/world/chinas-drones-are-reshaping-asiasmilitaries-11795728346880.html",
@@ -417,6 +382,41 @@
     "topic": "HOW DRONES AND HYPERSONIC MISSILES ARE SHAPING NAVAL RADAR DESIGN",
     "headline": "HOW DRONES AND HYPERSONIC MISSILES ARE SHAPING NAVAL RADAR DESIGN",
     "url": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/",
+    "post_num": 5
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "TECH INVESTOR WANTS A SELF-GOVERNING, TAX-FREE ISLAND FOR THE RICH",
+    "headline": "TECH INVESTOR WANTS A SELF-GOVERNING, TAX-FREE ISLAND FOR THE RICH",
+    "url": "https://www.livemint.com/news/tech-investor-wants-a-self-governing-tax-free-island-for-the-rich-11796237073076.html",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "WHY WARREN BUFFETT PAID LESS TAX THAN HIS SECRETARY AND HOW US TAX CODE FAVOURS INVESTMENT INCOME OVER SALARIES, WAGES",
+    "headline": "WHY WARREN BUFFETT PAID LESS TAX THAN HIS SECRETARY AND HOW US TAX CODE FAVOURS INVESTMENT INCOME OVER SALARIES, WAGES",
+    "url": "https://www.livemint.com/news/world/why-warren-buffett-paid-less-tax-than-his-secretary-and-how-us-tax-code-favours-investment-income-over-salaries-wages-11796233117445.html",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "RBI PROPOSES DOUBLING WILFUL DEFAULTER THRESHOLD TO \u20b950 LAKH FROM APRIL",
+    "headline": "RBI PROPOSES DOUBLING WILFUL DEFAULTER THRESHOLD TO \u20b950 LAKH FROM APRIL",
+    "url": "https://www.livemint.com/news/rbi-proposes-doubling-wilful-defaulter-threshold-to-rs-50-lakh-11796225831186.html",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "NSA URGES \u2018IMMEDIATE\u2019 SHIFT TO POST-QUANTUM ENCRYPTION FOR NATIONAL SECURITY SYSTEMS",
+    "headline": "NSA URGES \u2018IMMEDIATE\u2019 SHIFT TO POST-QUANTUM ENCRYPTION FOR NATIONAL SECURITY SYSTEMS",
+    "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
+    "post_num": 4
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "TRADING DRAGONS FOR TANKS: SKYRAL, ONCE ASPIRING VIDEOGAME FIRM, AIDS BRITISH ARMY VIRTUAL TRAINING",
+    "headline": "TRADING DRAGONS FOR TANKS: SKYRAL, ONCE ASPIRING VIDEOGAME FIRM, AIDS BRITISH ARMY VIRTUAL TRAINING",
+    "url": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training/",
     "post_num": 5
   }
 ]
