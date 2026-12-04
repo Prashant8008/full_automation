@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "topic": "BAE H\u00c4GGLUNDS LANDS RECORD $6B DEAL FOR 400+ CV90S FROM FIVE NATO NATIONS",
-    "headline": "BAE H\u00c4GGLUNDS LANDS RECORD $6B DEAL FOR 400+ CV90S FROM FIVE NATO NATIONS",
-    "url": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
-    "post_num": 1
-  },
-  {
-    "date": "2026-11-27",
-    "topic": "RBI URGES BANKS TO EXPEDITE MSME LENDING, REDUCE RELIANCE ON COLLATERAL",
-    "headline": "RBI URGES BANKS TO EXPEDITE MSME LENDING, REDUCE RELIANCE ON COLLATERAL",
-    "url": "https://www.business-standard.com/economy/news/rbi-urges-banks-to-expedite-msme-lending-reduce-reliance-on-collateral-126112701194_1.html",
-    "post_num": 2
-  },
-  {
-    "date": "2026-11-27",
-    "topic": "INDIA SPENDS \u20b96-7 TRILLION EXTRA A YEAR ON ENERGY IMPORTS: PM'S ADVISOR",
-    "headline": "INDIA SPENDS \u20b96-7 TRILLION EXTRA A YEAR ON ENERGY IMPORTS: PM'S ADVISOR",
-    "url": "https://www.business-standard.com/economy/news/high-energy-prices-cost-india-an-extra-6-7-trn-annually-tarun-kapoor-126112700837_1.html",
-    "post_num": 3
-  },
-  {
-    "date": "2026-11-27",
-    "topic": "VOTER DATA AT RISK? ELECTION COMMISSION WEBSITE FLAW\u2014NOW FIXED\u2014LEFT PERSONAL DETAILS AND IDS EXPOSED, PROBE FINDS",
-    "headline": "VOTER DATA AT RISK? ELECTION COMMISSION WEBSITE FLAW\u2014NOW FIXED\u2014LEFT PERSONAL DETAILS AND IDS EXPOSED, PROBE FINDS",
-    "url": "https://www.livemint.com/news/india/voter-data-at-risk-election-commission-website-flaw-now-fixed-left-personal-details-and-ids-exposed-probe-finds-11795774911856.html",
-    "post_num": 4
-  },
-  {
-    "date": "2026-11-27",
-    "topic": "WHO IS RAUL JOHN AJU? INDIA\u2019S \u2018AI KID\u2019 WHO MADE HIS FIRST VIDEO AT 9 AND CLICKED A SELFIE WITH VLADIMIR PUTIN",
-    "headline": "WHO IS RAUL JOHN AJU? INDIA\u2019S \u2018AI KID\u2019 WHO MADE HIS FIRST VIDEO AT 9 AND CLICKED A SELFIE WITH VLADIMIR PUTIN",
-    "url": "https://www.livemint.com/news/india/who-is-raul-john-aju-india-s-ai-kid-who-made-his-first-video-at-9-and-clicked-a-selfie-vladimir-putin-11795773503554.html",
-    "post_num": 5
-  },
-  {
     "date": "2026-11-28",
     "topic": "WEATHER, SUPPLY RISKS MAY PUSH UP INDIA INFLATION IN COMING MONTHS: FINMIN",
     "headline": "WEATHER, SUPPLY RISKS MAY PUSH UP INDIA INFLATION IN COMING MONTHS: FINMIN",
@@ -417,6 +382,41 @@
     "topic": "VIBE-CODING STARTUPS LOOK TO ADVERTISING FOR GROWTH, BUT SPAM RISKS LOOM",
     "headline": "VIBE-CODING STARTUPS LOOK TO ADVERTISING FOR GROWTH, BUT SPAM RISKS LOOM",
     "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "post_num": 5
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "BOLTON GETS SIX MONTHS FOR MISHANDLING CLASSIFIED MATERIAL",
+    "headline": "BOLTON GETS SIX MONTHS FOR MISHANDLING CLASSIFIED MATERIAL",
+    "url": "https://www.livemint.com/news/us-news/bolton-gets-six-months-for-mishandling-classified-material-11796412848239.html",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "WITH ROOM TO ACT, RBI STRIKES HARD AT INFLATION",
+    "headline": "WITH ROOM TO ACT, RBI STRIKES HARD AT INFLATION",
+    "url": "https://www.livemint.com/news/rbi-mpc-rate-hike-50-bps-monetary-policy-economic-growth-11796386762091.html",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "OPENAI IS RESTRICTING ITS INDEPENDENT EVALUATORS, APOLLO RESEARCH EXEC SAYS",
+    "headline": "OPENAI IS RESTRICTING ITS INDEPENDENT EVALUATORS, APOLLO RESEARCH EXEC SAYS",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "MACHINA PLANS NEW AI-POWERED ROBOTICS FACTORY IN HUNTSVILLE, WITH TWO MORE TO FOLLOW",
+    "headline": "MACHINA PLANS NEW AI-POWERED ROBOTICS FACTORY IN HUNTSVILLE, WITH TWO MORE TO FOLLOW",
+    "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
+    "post_num": 4
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "CHINA TESTED A SPACE-BASED INTERCEPTOR: REPORT",
+    "headline": "CHINA TESTED A SPACE-BASED INTERCEPTOR: REPORT",
+    "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
     "post_num": 5
   }
 ]
