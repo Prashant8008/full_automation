@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "topic": "SANDY HOOK FAMILIES WEIGH IN AS SUPREME COURT MULLS AR-15 BANS",
-    "headline": "SANDY HOOK FAMILIES WEIGH IN AS SUPREME COURT MULLS AR-15 BANS",
-    "url": "https://www.livemint.com/news/us-news/sandy-hook-families-weigh-in-as-supreme-court-mulls-ar-15-bans-11795980216541.html",
-    "post_num": 1
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "WHO IS MOHAMED ALABBAR? EMAAR FOUNDER ANNOUNCES DUBAI MALL ONLINE APP FOR FREE DELIVERY OF ORDERS; ALL YOU NEED TO KNOW",
-    "headline": "WHO IS MOHAMED ALABBAR? EMAAR FOUNDER ANNOUNCES DUBAI MALL ONLINE APP FOR FREE DELIVERY OF ORDERS; ALL YOU NEED TO KNOW",
-    "url": "https://www.livemint.com/news/world/who-is-mohamed-alabbar-emaar-founder-announces-dubai-mall-online-app-for-free-delivery-of-orders-all-you-need-to-know-11795974578649.html",
-    "post_num": 2
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "EXPLAINED: HOW IRAN ALLEGEDLY USED ELON MUSK\u2019S STARLINK AGAINST US FORCES, AND WHY IT RAISES QUESTIONS?",
-    "headline": "EXPLAINED: HOW IRAN ALLEGEDLY USED ELON MUSK\u2019S STARLINK AGAINST US FORCES, AND WHY IT RAISES QUESTIONS?",
-    "url": "https://www.livemint.com/news/world/explained-how-iran-allegedly-used-elon-musk-s-starlink-against-us-forces-and-why-it-raises-questions-11795972235742.html",
-    "post_num": 3
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "WHAT IS \u2018MERA GHAR MERE NAAM' SCHEME? PUNJAB MINISTER REVEALS PROPERTY CARDS MADE FOR 5.15 LAKH PEOPLE AND GIVEN TO THEM",
-    "headline": "WHAT IS \u2018MERA GHAR MERE NAAM' SCHEME? PUNJAB MINISTER REVEALS PROPERTY CARDS MADE FOR 5.15 LAKH PEOPLE AND GIVEN TO THEM",
-    "url": "https://www.livemint.com/news/india/what-is-mera-ghar-mere-naam-scheme-punjab-minister-reveals-property-cards-made-for-5-15-lakh-people-and-given-to-them-11795971289832.html",
-    "post_num": 4
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "TRIPURA YOUTHS HELD WITH 1.85 KG GOLD WORTH OVER \u20b92.24 CRORE IN DRI RAID AT NEW JALPAIGURI RAILWAY STATION",
-    "headline": "TRIPURA YOUTHS HELD WITH 1.85 KG GOLD WORTH OVER \u20b92.24 CRORE IN DRI RAID AT NEW JALPAIGURI RAILWAY STATION",
-    "url": "https://www.livemint.com/news/india/tripura-youths-held-with-1-85-kg-gold-worth-over-2-24-crore-in-dri-raid-at-new-jalpaiguri-railway-station-11795968934415.html",
-    "post_num": 5
-  },
-  {
     "date": "2026-11-30",
     "topic": "INDIA GDP GROWS 7.9% IN Q2 FY27 AS MANUFACTURING, SERVICES STAY STRONG",
     "headline": "INDIA GDP GROWS 7.9% IN Q2 FY27 AS MANUFACTURING, SERVICES STAY STRONG",
@@ -417,6 +382,41 @@
     "topic": "HAL INTRODUCES FULL FOUR-BLADE FOLDING SYSTEM ON NAVAL DHRUV VARIANT",
     "headline": "HAL INTRODUCES FULL FOUR-BLADE FOLDING SYSTEM ON NAVAL DHRUV VARIANT",
     "url": "https://idrw.org/hal-uhm-four-blade-folding-rotor-shipboard-storage/",
+    "post_num": 5
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "UKRAINE ARMY CHIEF SAYS DEATHS AND MISSING TROOPS ARE DOWN 25%",
+    "headline": "UKRAINE ARMY CHIEF SAYS DEATHS AND MISSING TROOPS ARE DOWN 25%",
+    "url": "https://www.livemint.com/news/world/ukraine-army-chief-says-deaths-and-missing-troops-are-down-25-11796582138344.html",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "WHO IS RYAN CORNELIUS? WHY WAS THE BRITISH BUSINESSMAN JAILED IN UAE FOR 18 YEARS AND WHAT LED TO HIS RELEASE?",
+    "headline": "WHO IS RYAN CORNELIUS? WHY WAS THE BRITISH BUSINESSMAN JAILED IN UAE FOR 18 YEARS AND WHAT LED TO HIS RELEASE?",
+    "url": "https://www.livemint.com/news/world/who-is-ryan-cornelius-why-was-the-british-businessman-jailed-in-uae-for-18-years-and-what-led-to-his-release-11796574664739.html",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "GOYAL SEES EARLY FIRST TRANCHE OF INDIA-US TRADE DEAL",
+    "headline": "GOYAL SEES EARLY FIRST TRANCHE OF INDIA-US TRADE DEAL",
+    "url": "https://www.livemint.com/news/goyal-sees-early-first-tranche-of-india-us-trade-deal-11796565364039.html",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "ATTORNEY GENERAL TODD BLANCHE DOESN\u2019T THINK NVIDIA COMMITTED ANY CRIMES",
+    "headline": "ATTORNEY GENERAL TODD BLANCHE DOESN\u2019T THINK NVIDIA COMMITTED ANY CRIMES",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "post_num": 4
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "PANGRAM CEO SAYS WE SHOULD \u2018NOT PRETEND\u2019 ITS AI DETECTOR IS \u2018INFALLIBLE\u2019",
+    "headline": "PANGRAM CEO SAYS WE SHOULD \u2018NOT PRETEND\u2019 ITS AI DETECTOR IS \u2018INFALLIBLE\u2019",
+    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
     "post_num": 5
   }
 ]
