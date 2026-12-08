@@ -1,41 +1,6 @@
 [
   {
     "date": "2026-12-01",
-    "topic": "NSG NEUTRALISES SIMULATED TERRORISTS IN JOINT COUNTER-TERRORISM DRILL AT DELHI AIRPORT",
-    "headline": "NSG NEUTRALISES SIMULATED TERRORISTS IN JOINT COUNTER-TERRORISM DRILL AT DELHI AIRPORT",
-    "url": "https://www.ssbcrack.com/2026/12/nsg-neutralises-simulated-terrorists-in-joint-counter-terrorism-exercise-at-delhis-igi-airport.html",
-    "post_num": 1
-  },
-  {
-    "date": "2026-12-01",
-    "topic": "ONGC EXPLORES AQUAAIRX TECHNOLOGY FOR OFFSHORE OIL AND GAS INFRASTRUCTURE",
-    "headline": "ONGC EXPLORES AQUAAIRX TECHNOLOGY FOR OFFSHORE OIL AND GAS INFRASTRUCTURE",
-    "url": "https://idrw.org/aquaairx-ongc-loi-autonomous-offshore-underwater-systems/",
-    "post_num": 2
-  },
-  {
-    "date": "2026-12-01",
-    "topic": "INDIA\u2019S FOURTH INDIGENOUS 700 MW NUCLEAR REACTOR, RAPP-8, ACHIEVES FIRST CRITICALITY",
-    "headline": "INDIA\u2019S FOURTH INDIGENOUS 700 MW NUCLEAR REACTOR, RAPP-8, ACHIEVES FIRST CRITICALITY",
-    "url": "https://idrw.org/rapp-8-first-criticality-indigenous-700mw-nuclear-reactor/",
-    "post_num": 3
-  },
-  {
-    "date": "2026-12-01",
-    "topic": "\u2018NOT AN ACCIDENT\u2019: RUSSIAN MISSILES HIT POLAND AS UKRAINE\u2019S ALLIES WRAP FIRST MAJOR POSTWAR FORCE DRILL",
-    "headline": "\u2018NOT AN ACCIDENT\u2019: RUSSIAN MISSILES HIT POLAND AS UKRAINE\u2019S ALLIES WRAP FIRST MAJOR POSTWAR FORCE DRILL",
-    "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
-    "post_num": 4
-  },
-  {
-    "date": "2026-12-01",
-    "topic": "VIETNAM-CHINA JOINT VENTURE: WHY ARE THE TWO COUNTRIES JOINING HANDS TO BUILD CAR, SEMICONDUCTOR AND ROBOTICS PLANTS?",
-    "headline": "VIETNAM-CHINA JOINT VENTURE: WHY ARE THE TWO COUNTRIES JOINING HANDS TO BUILD CAR, SEMICONDUCTOR AND ROBOTICS PLANTS?",
-    "url": "https://www.livemint.com/news/world/vietnamchina-joint-venture-why-are-the-two-countries-joining-hands-to-build-car-semiconductor-and-robotics-plants-11796062104515.html",
-    "post_num": 5
-  },
-  {
-    "date": "2026-12-01",
     "topic": "INSIDE MEGASPEED\u2019S $13.3 BILLION AI DEALS: HOW ALIBABA, NVIDIA BLACKWELL CHIPS AND CHINA LINKS RAISED CONCERNS FOR US",
     "headline": "INSIDE MEGASPEED\u2019S $13.3 BILLION AI DEALS: HOW ALIBABA, NVIDIA BLACKWELL CHIPS AND CHINA LINKS RAISED CONCERNS FOR US",
     "url": "https://www.livemint.com/news/world/inside-megaspeed-s-13-3-billion-ai-deals-how-alibaba-nvidia-blackwell-chips-and-china-links-raised-concerns-for-us-11796145966828.html",
@@ -417,6 +382,41 @@
     "topic": "INDIA NEEDS SOFTWARE-DEFINED WEAPONS THAT CAN BE UPGRADED AFTER INDUCTION",
     "headline": "INDIA NEEDS SOFTWARE-DEFINED WEAPONS THAT CAN BE UPGRADED AFTER INDUCTION",
     "url": "https://idrw.org/india-software-defined-weapons-upgradable-after-production/",
+    "post_num": 5
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "TRUMP ADMINISTRATION MOVES TO BOOST CYBER THREAT REPORTING",
+    "headline": "TRUMP ADMINISTRATION MOVES TO BOOST CYBER THREAT REPORTING",
+    "url": "https://www.livemint.com/news/us-news/trump-administration-moves-to-boost-cyber-threat-reporting-11796689420131.html",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "MAJ GEN SAURABH SHARMA ADDRESSES DEFENCE CAPABILITY BUILDING AND JOINTNESS AT COLLEGE OF DEFENCE MANAGEMENT",
+    "headline": "MAJ GEN SAURABH SHARMA ADDRESSES DEFENCE CAPABILITY BUILDING AND JOINTNESS AT COLLEGE OF DEFENCE MANAGEMENT",
+    "url": "https://www.ssbcrack.com/2026/12/maj-gen-saurabh-sharma-addresses-defence-capability-building-and-jointness-at-college-of-defence-management.html",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "TEJAS MK2 DISPLAY AIMS TO ATTRACT PARTNERS BEFORE IAF PROCUREMENT DECISION",
+    "headline": "TEJAS MK2 DISPLAY AIMS TO ATTRACT PARTNERS BEFORE IAF PROCUREMENT DECISION",
+    "url": "https://idrw.org/tejas-mk2-full-scale-model-aero-india-2027-aon-decision/",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "CAN FAST-NEUTRON TECH HELP MEET INDIA\u2019S 100 GW TARGET BY 2047 AS INDIA-RUSSIA IN TALKS FOR NEXT-GEN NUCLEAR REACTORS",
+    "headline": "CAN FAST-NEUTRON TECH HELP MEET INDIA\u2019S 100 GW TARGET BY 2047 AS INDIA-RUSSIA IN TALKS FOR NEXT-GEN NUCLEAR REACTORS",
+    "url": "https://www.livemint.com/news/world/can-fast-neutron-tech-help-meet-india-s-100-gw-target-by-2047-as-india-russia-in-talks-for-next-gen-nuclear-reactors-11796665360626.html",
+    "post_num": 4
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "INSTINCT AND DOORDASH TEAM UP FOR AGENT-LED DELIVERIES",
+    "headline": "INSTINCT AND DOORDASH TEAM UP FOR AGENT-LED DELIVERIES",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
     "post_num": 5
   }
 ]
