@@ -25,23 +25,43 @@ def get_authenticated_service():
     """Authenticates the user with YouTube OAuth 2.0."""
     creds = None
     if os.path.exists(TOKEN_PATH):
-        with open(TOKEN_PATH, "rb") as token:
-            creds = pickle.load(token)
+        try:
+            with open(TOKEN_PATH, "rb") as token:
+                creds = pickle.load(token)
+        except Exception as e:
+            print(f"⚠️ Error reading token file: {e}")
 
     if not creds or not creds.valid:
+        refreshed = False
         if creds and creds.expired and creds.refresh_token:
-            creds.refresh(Request())
-            with open(TOKEN_PATH, "wb") as token:
-                pickle.dump(creds, token)
-        else:
-            if not os.path.exists(CLIENT_SECRETS_FILE):
-                raise FileNotFoundError(f"Missing {CLIENT_SECRETS_FILE}")
-            flow = InstalledAppFlow.from_client_secrets_file(CLIENT_SECRETS_FILE, SCOPES)
-            creds = flow.run_local_server(port=0)
-            with open(TOKEN_PATH, "wb") as token:
-                pickle.dump(creds, token)
+            try:
+                creds.refresh(Request())
+                with open(TOKEN_PATH, "wb") as token:
+                    pickle.dump(creds, token)
+                refreshed = True
+            except Exception as e:
+                print(f"⚠️ Token refresh failed ({e}).")
+                creds = None
+        if not refreshed and os.path.exists(CLIENT_SECRETS_FILE):
+            try:
+                print("Initiating YouTube OAuth browser authorization...")
+                flow = InstalledAppFlow.from_client_secrets_file(CLIENT_SECRETS_FILE, SCOPES)
+                creds = flow.run_local_server(port=0, open_browser=True)
+                with open(TOKEN_PATH, "wb") as token:
+                    pickle.dump(creds, token)
+                refreshed = True
+            except Exception as e:
+                print(f"⚠️ OAuth flow failed ({e}).")
+                return None
+        elif not refreshed:
+            print("⚠️ YouTube OAuth token is expired or revoked. Run 'python publish_to_youtube.py' interactively in terminal to re-authorize.")
+            return None
 
-    return build("youtube", "v3", credentials=creds)
+    try:
+        return build("youtube", "v3", credentials=creds)
+    except Exception as e:
+        print(f"⚠️ Failed building YouTube client: {e}")
+        return None
 
 
 def upload_short(
@@ -76,6 +96,9 @@ def upload_short(
         clean_description = f"{clean_description}\n\n#Shorts #Defence #IndianArmedForces #SSB"
 
     youtube = get_authenticated_service()
+    if not youtube:
+        print(f"⚠️ Skipping YouTube Shorts upload for {video_path}: YouTube service not authenticated.")
+        return None
 
     body = {
         "snippet": {
@@ -130,19 +153,25 @@ def get_post_metadata():
             with open(plan_file, "r", encoding="utf-8") as f:
                 plan = json.load(f)
                 news = plan.get("news_assignments", [])
-                for idx, n in enumerate(news, 1):
-                    items.append({
-                        "index": idx,
-                        "title": n.get("title", f"Defence News Update {idx}"),
-                        "description": n.get("description", "")
-                    })
-                # Add SSB Card if present
                 ssb_topic = plan.get("ssb_topic", "SSB Preparation")
-                items.append({
-                    "index": len(items) + 1,
-                    "title": f"SSB Practice - {ssb_topic}",
-                    "description": f"Daily SSB practice session: {ssb_topic}. Master your officer like qualities."
-                })
+                types = plan.get("post_types") or (["NewsCard"] * len(news) + ["SSBCard"])
+                news_i = 0
+                for idx, ptype in enumerate(types, 1):
+                    if ptype == "NewsCard" and news_i < len(news):
+                        n = news[news_i]; news_i += 1
+                        items.append({"index": idx, "title": n.get("title", f"Defence News Update {idx}"), "description": n.get("description", "")})
+                    elif ptype == "HeroCard":
+                        hc = os.path.join(BASE_DIR, f"herocard_{idx}.json")
+                        hero = {}
+                        if os.path.exists(hc):
+                            with open(hc, "r", encoding="utf-8") as hf:
+                                hero = json.load(hf)
+                        name = hero.get("topic", "Indian Army Braveheart")
+                        items.append({"index": idx, "title": f"{name}: True Story of Courage",
+                                      "description": f"{hero.get('headline', name)}\nSource: {hero.get('source_url', 'official gallantry citation')}\n\n#Shorts #IndianArmy #JaiHind"})
+                    elif ptype == "SSBCard":
+                        items.append({"index": idx, "title": f"SSB Practice - {ssb_topic}",
+                                      "description": f"Daily SSB practice session: {ssb_topic}. Master your officer like qualities."})
         except Exception as e:
             print(f"Warning reading plan: {e}")
 

@@ -146,21 +146,65 @@ async def generate_voiceover_and_subtitles(
     ass_out="temp_subtitles.ass"
 ):
     """
-    Synthesizes speech via edge-tts and outputs:
+    Synthesizes speech via edge-tts with retry mechanism and outputs:
     1. Clean voiceover mp3
     2. Styled ASS subtitles chunked into 3-5 punchy words
     """
-    voice = voice or os.environ.get("REEL_VOICE", "en-IN-NeerjaExpressiveNeural")
-    rate = rate or os.environ.get("REEL_VOICE_RATE", "+0%")
-    comm = edge_tts.Communicate(text, voice, rate=rate)
-    boundaries = []
+    voice = voice or os.environ.get("REEL_VOICE", "hi-IN-MadhurNeural")
+    rate = rate or os.environ.get("REEL_VOICE_RATE", "+25%")
     
-    with open(audio_out, "wb") as f:
-        async for chunk in comm.stream():
-            if chunk["type"] == "audio":
-                f.write(chunk["data"])
-            elif chunk["type"] in ("SentenceBoundary", "WordBoundary"):
-                boundaries.append(chunk)
+    boundaries = []
+    success = False
+    
+    for attempt in range(1, 6):
+        boundaries = []
+        try:
+            comm = edge_tts.Communicate(text, voice, rate=rate)
+            with open(audio_out, "wb") as f:
+                async for chunk in comm.stream():
+                    if chunk["type"] == "audio":
+                        f.write(chunk["data"])
+                    elif chunk["type"] in ("SentenceBoundary", "WordBoundary"):
+                        boundaries.append(chunk)
+            if os.path.exists(audio_out) and os.path.getsize(audio_out) > 1000:
+                success = True
+                break
+        except Exception as e:
+            print(f"⚠️ TTS synthesis attempt {attempt}/5 failed ({e}). Retrying in {attempt * 2}s...")
+            await asyncio.sleep(attempt * 2)
+
+    if not success:
+        # Fallback to secondary voice if primary encounters error
+        print(f"⚠️ Falling back to secondary voice for TTS...")
+        fallback_voice = "en-IN-PrabhatNeural" if voice != "en-IN-PrabhatNeural" else "hi-IN-MadhurNeural"
+        for fb_attempt in range(1, 4):
+            try:
+                comm = edge_tts.Communicate(text, fallback_voice)
+                with open(audio_out, "wb") as f:
+                    async for chunk in comm.stream():
+                        if chunk["type"] == "audio":
+                            f.write(chunk["data"])
+                        elif chunk["type"] in ("SentenceBoundary", "WordBoundary"):
+                            boundaries.append(chunk)
+                if os.path.exists(audio_out) and os.path.getsize(audio_out) > 1000:
+                    success = True
+                    break
+            except Exception as e:
+                print(f"⚠️ Secondary TTS attempt {fb_attempt} failed: {e}")
+                await asyncio.sleep(2)
+
+    # Fallback to silent/synthetic audio if TTS network is completely down
+    if not os.path.exists(audio_out) or os.path.getsize(audio_out) < 1000:
+        print("⚠️ Generating fallback synthetic audio track via FFmpeg...")
+        fallback_sec = max(10, min(30, len(text.split()) // 2))
+        cmd = [
+            FFMPEG_EXE, "-y",
+            "-f", "lavfi", "-i", f"anullsrc=r=44100:cl=stereo",
+            "-t", str(fallback_sec),
+            "-c:a", "libmp3lame",
+            audio_out
+        ]
+        subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 
     # Calculate audio duration via ffmpeg probe
     duration = get_media_duration(audio_out)
@@ -547,10 +591,7 @@ def render_all_daily_reels():
     rendered = []
     for idx, ptype in enumerate(post_types):
         num = idx + 1
-        if ptype != "NewsCard":
-            print(f"ℹ️ Post {num} is {ptype} (Infographic Image Card) — skipping Reel video render.")
-            continue
-        prefix = "newscard" if ptype == "NewsCard" else "ssbcard"
+        prefix = {"NewsCard": "newscard", "HeroCard": "herocard"}.get(ptype, "ssbcard")
         json_file = f"{prefix}_{num}.json"
         
         if not os.path.exists(json_file):
@@ -569,21 +610,31 @@ def render_all_daily_reels():
         if not script:
             if ptype == "NewsCard":
                 script = (
-                    f"Breaking defence update. {data.get('headline', '')}. "
-                    f"Stay ahead with daily strategic and defence insights. "
-                    f"Follow SSB Connect for more updates!"
+                    f"Breaking defence update! {data.get('headline', '')}. "
+                    f"Bharat ki defence aur strategic updates ke liye follow kijiye SSB Connect!"
                 )
             else:
                 script = (
                     f"SSB preparation tip for {data.get('topic', 'SSB')}. "
                     f"{data.get('headline', '')}. {data.get('detail', '')}. "
-                    f"Save this reel and follow SSB Connect for daily SSB success!"
+                    f"Save this reel aur follow kijiye SSB Connect daily SSB prep ke liye!"
                 )
 
         headline = data.get("headline", data.get("header", ""))
-        badge = data.get("badge", "DEFENCE UPDATE" if ptype == "NewsCard" else "SSB TIP")
+        badge = data.get("badge", {"NewsCard": "DEFENCE UPDATE", "HeroCard": "BRAVEHEART"}.get(ptype, "SSB TIP"))
         bg_image = data.get("background_image")
         out_vid = f"output/reel_{num}.mp4"
+
+        # Animated "Defence Brief" reel for map / hardware stories (faceless_reel.py); photo reel otherwise or on failure
+        try:
+            from faceless_reel import try_faceless_reel
+            animated = try_faceless_reel({**data, "card_type": data.get("card_type", ptype), "spoken_script": script}, out_vid)
+        except Exception as e:
+            print(f"Animated reel unavailable: {e}")
+            animated = None
+        if animated:
+            rendered.append(animated)
+            continue
 
         result = build_news_reel(
             script_text=script,
@@ -626,7 +677,7 @@ if __name__ == "__main__":
     elif args.post:
         # Render single post
         num = args.post
-        for prefix in ("newscard", "ssbcard"):
+        for prefix in ("newscard", "herocard", "ssbcard"):
             json_file = f"{prefix}_{num}.json"
             if os.path.exists(json_file):
                 with open(json_file, "r", encoding="utf-8") as f:
@@ -635,5 +686,7 @@ if __name__ == "__main__":
                 head = data.get("headline", data.get("header", ""))
                 badge = data.get("badge", "DEFENCE UPDATE")
                 bg = data.get("background_image")
-                build_news_reel(script, head, badge, bg, f"output/reel_{num}.mp4")
+                from faceless_reel import try_faceless_reel
+                if not try_faceless_reel(data, f"output/reel_{num}.mp4"):
+                    build_news_reel(script, head, badge, bg, f"output/reel_{num}.mp4")
                 break

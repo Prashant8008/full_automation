@@ -52,22 +52,23 @@ try:
 except Exception as e:
     print(f"Warning loading news-card-log.json: {e}")
 
-MODELS = ["gemini-flash-latest"]
+MODELS = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash", "gemini-flash-latest"]
 
 CAPTION_RULES = """
 CAPTION RULES:
-1. Conversational and relatable tone. Speak directly to the viewer (use "you", "we").
-2. Short punchy sentences. Line breaks between ideas. Use emojis naturally.
-3. Hook in caps. Ask for the viewer's opinion early on to drive engagement. End with 5-8 relevant hashtags.
-4. No em-dashes.
-5. BRAND CTA (REQUIRED): End every caption with this exact line on its own line:
+1. LANGUAGE: Write the entire caption in conversational, engaging Hinglish (Hindi flow in Roman English alphabet with technical/defence terms in English, e.g., 'Kya aapko pata hai...', 'Yeh Bharat ki security ke liye ek bada kadam hai...', 'Ispar aapka kya manna hai?').
+2. Conversational and relatable tone. Speak directly to the viewer (use "aap", "hum", "you").
+3. Short punchy sentences. Line breaks between ideas. Use emojis naturally.
+4. Hook in caps. Ask for the viewer's opinion early on to drive engagement. End with 5-8 relevant hashtags.
+5. No em-dashes.
+6. BRAND CTA (REQUIRED): End every caption with this exact line on its own line:
    Follow @ssb.connect for daily SSB prep & defence updates.
-6. NEVER mention Founders Wing, founderswing, @founderswing, or "daily frameworks".
-7. BANNED WORDS: delve, underscore, vibrant, tapestry, pivotal, showcase, foster,
+7. NEVER mention Founders Wing, founderswing, @founderswing, or "daily frameworks".
+8. BANNED WORDS: delve, underscore, vibrant, tapestry, pivotal, showcase, foster,
    landscape, leverages, game-changer, revolutionary, groundbreaking, empower, unlock,
    journey, ecosystem, passionate, excited to share.
-8. LOCATION (REQUIRED): Immediately below the top HOOK line, always include a location line starting with 📍, e.g. '📍 India' or specific Indian city/station (e.g. '📍 New Delhi, India', '📍 Pokhran, Rajasthan', '📍 Bengaluru, India', '📍 NDA Khadakwasla, Pune').
-9. NEVER mention or cite where the article was originally published (e.g. 'This article was originally published on...', 'Read more on...').
+9. LOCATION (REQUIRED): Immediately below the top HOOK line, always include a location line starting with 📍, e.g. '📍 India' or specific Indian city/station (e.g. '📍 New Delhi, India', '📍 Pokhran, Rajasthan', '📍 Bengaluru, India', '📍 NDA Khadakwasla, Pune').
+10. NEVER mention or cite where the article was originally published (e.g. 'This article was originally published on...', 'Read more on...').
 """
 
 def make_call(system_p, user_p, max_t=3000):
@@ -169,13 +170,13 @@ def generate_fallback_post(ptype, num, article=None, ssb_topic="TAT", bg="./asse
             category_tag = "DEFENCE UPDATE"
 
         headline = clean_title.upper()[:120]
-        spoken = f"{clean_title}. {clean_desc[:140]}. Stay updated with SSB Connect for daily updates!"
+        spoken = f"Indian defence update! {clean_title}. {clean_desc[:140]}. Ispar aapki kya raye hai? Daily updates ke liye follow kijiye SSB Connect!"
         caption = (
             f"🔴 {category_tag}: {clean_title.upper()}\n"
             f"📍 India\n\n"
             f"{clean_desc[:250]}\n\n"
-            f"Key takeaway: Key strategic developments shaping national and global capabilities.\n\n"
-            f"What are your thoughts on this development?\n\n"
+            f"Yeh strategic development hamari security aur global capabilities ke liye kaafi important hai.\n\n"
+            f"Ispar aapka kya manna hai? Comment karke zaroor batayein!\n\n"
             f"Follow @ssb.connect for daily SSB prep & defence updates.\n\n"
             f"#CurrentAffairs #IndianDefence #GlobalAffairs #TechNews #SSBPrep #SSBConnect"
         )
@@ -193,23 +194,23 @@ def generate_fallback_post(ptype, num, article=None, ssb_topic="TAT", bg="./asse
         return caption, card_data
     else:
         topic_info = {
-            "TAT": ("THEMATIC APPERCEPTION TEST", "OBSERVE THE HERO & PLOT", "Look closely at the characters, identify the age, gender, mood, and build a logical 12-line story showing proactive action."),
-            "WAT": ("WORD ASSOCIATION TEST", "WRITE NATURAL RESPONSES", "Respond within 15 seconds with brief, positive sentences reflecting officer-like qualities."),
-            "SRT": ("SITUATION REACTION TEST", "PROACTIVE LEADERSHIP", "State practical, step-by-step actions resolving the crisis effectively."),
-            "PPDT": ("PICTURE PERCEPTION TEST", "ACCURATE PERCEPTION & GD", "Perceive characters accurately, narrate clearly in 1 minute, and support the group in common story formulation."),
-            "OIR": ("OFFICER INTELLIGENCE RATING", "SPEED & ACCURACY", "Practice non-verbal reasoning and dice problems daily to score OIR 1 in screening."),
-            "GTO": ("GROUP TESTING OFFICER TASKS", "TEAMWORK & INITIATIVE", "Cooperate with the group, offer helpful ideas, and show stamina and determination.")
+            "TAT": ("THEMATIC APPERCEPTION TEST", "OBSERVE THE HERO & PLOT", "Characters ko dhyan se observe karein, age, gender aur mood note karke ek logical 12-line story likhein jisme positive action dikhe."),
+            "WAT": ("WORD ASSOCIATION TEST", "WRITE NATURAL RESPONSES", "Har word par 15 seconds me natural aur brief positive sentence likhein jo Officer Like Qualities reflect kare."),
+            "SRT": ("SITUATION REACTION TEST", "PROACTIVE LEADERSHIP", "Crisis situation me practical, step-by-step actions likhein bina panic kiye."),
+            "PPDT": ("PICTURE PERCEPTION TEST", "ACCURATE PERCEPTION & GD", "Characters ko accurately perceive karein, 1 minute me clear narration dein aur group discussion me support karein."),
+            "OIR": ("OFFICER INTELLIGENCE RATING", "SPEED & ACCURACY", "Screening me OIR 1 score karne ke liye non-verbal reasoning aur dice questions ki daily practice karein."),
+            "GTO": ("GROUP TESTING OFFICER TASKS", "TEAMWORK & INITIATIVE", "Group ke saath milkar kaam karein, workable ideas dein aur high stamina & determination show karein.")
         }
         name, hdr, tip = topic_info.get(ssb_topic, (ssb_topic, "KEY PREPARATION TIP", f"Focus on core principles and structured practice for {ssb_topic}."))
-        spoken = f"Essential SSB prep tip for {ssb_topic}. {tip}. Save this reel and follow SSB Connect for daily SSB success!"
+        spoken = f"SSB preparation tip for {ssb_topic}! {tip}. Yeh reel save kar lijiye aur daily preparation ke liye follow kijiye SSB Connect!"
         caption = (
             f"🎯 SSB MASTERCLASS: {name}\n"
             f"📍 SSB Centre, India\n\n"
-            f"HOW TO ACE {ssb_topic}:\n"
+            f"{ssb_topic} ACE KARNE KE TIPS:\n"
             f"• {hdr}: {tip}\n"
-            f"• Maintain calm confidence and clarity in your thought process.\n"
-            f"• Demonstrate genuine Officer Like Qualities (OLQs) consistently.\n\n"
-            f"Save this reel for your upcoming SSB interview!\n\n"
+            f"• Apne thought process me calm confidence aur clarity banaye rakhein.\n"
+            f"• Consistently genuine Officer Like Qualities (OLQs) demonstrate karein.\n\n"
+            f"Yeh reel apne SSB aspirants dosto ke saath zaroor share karein!\n\n"
             f"Follow @ssb.connect for daily SSB prep & defence updates.\n\n"
             f"#SSBInterview #SSBPreparation #IndianArmy #IndianAirForce #IndianNavy #NDA #CDS #SSBConnect"
         )
@@ -230,10 +231,26 @@ def generate_fallback_post(ptype, num, article=None, ssb_topic="TAT", bg="./asse
 
 post_contents = []
 news_idx = 0
+hero_idx = 0
+hero_assignments = plan.get("hero_assignments", [])
 
 for idx, ptype in enumerate(post_types):
     num = idx + 1
     print(f"\n--- Generating Post {num}/{len(post_types)} ({ptype}) ---")
+
+    if ptype == "HeroCard":
+        # bravery story: script + caption only from the sourced facts in hero_stories.json
+        from hero_stories import build_hero_post
+        hero_id = hero_assignments[hero_idx] if hero_idx < len(hero_assignments) else None
+        hero_idx += 1
+        if not hero_id:
+            print(f"Error: No hero assignment for post {num}")
+            continue
+        caption_block, card_data = build_hero_post(hero_id, num, make_call)
+        # (not sanitize_brand_text: it collapses the caption's line breaks)
+        post_contents.append(f"{'=' * 50}\n{num}. HERO CARD\n{'=' * 50}\nCAPTION:\n{caption_block}")
+        save_card_json(num, "herocard", card_data)
+        continue
 
     if ptype == "NewsCard":
         if news_idx >= len(news_assignments):
@@ -246,13 +263,14 @@ for idx, ptype in enumerate(post_types):
         article_title = clean_article_text(article.get('title', ''))
         article_desc = clean_article_text(article.get('description', ''))
 
-        system_prompt = f"""You are SSB Connect's Instagram video and post creator covering Defence, Geopolitics, AI/Tech, Space, and Strategic Affairs.
-Create a NEWS CARD and REEL post grounded ONLY in the article below.
+        system_prompt = f"""You are SSB Connect's Instagram video and post creator covering Indian Defence, Geopolitics relevant to India, Strategic Innovation & Space (ISRO/DRDO/Semiconductor Mission), and National Security Affairs.
+Create a NEWS CARD and REEL post grounded ONLY in the article below, emphasizing why this matters to Indian national interest or strategic capabilities.
 {CAPTION_RULES}
 Also generate a 'spoken_script' for a 20-second short-form Reel video:
-- 0-3s Hook: Relatable, conversational hook that speaks directly to the viewer.
-- 3-15s Story: 2 core facts from the article in simple, engaging spoken English (like talking to a friend).
-- 15-20s CTA: 'What do you think about this? Follow SSB Connect for daily updates!'
+- LANGUAGE OF SPOKEN SCRIPT: Conversational Hinglish in Roman script (Hindi grammar & energetic storytelling flow, while keeping defence & technical terms in clear English).
+- 0-3s Hook: Energetic Hindi/Hinglish hook speaking directly to the viewer (e.g. 'Indian Air Defence ke liye aayi hai ek badi khabar!' or 'Kya aapko pata hai IAF me kya bada update hua hai?').
+- 3-15s Story: 2 core facts from the article in engaging conversational Hinglish (like talking to a friend).
+- 15-20s CTA: 'Ispar aapka kya manna hai? Comment karke batayein aur daily defence updates ke liye follow kijiye SSB Connect!'
 Highlight 1-3 key phrases in the headline. Do NOT invent facts."""
 
         user_prompt = f"""Article:
@@ -292,9 +310,10 @@ VISUAL LAYOUT JSON
 Create one practical SSB prep post and short video script about {ssb_topic}.
 {CAPTION_RULES}
 Also generate a 'spoken_script' for a 20-second Reel video:
-- 0-3s Hook: 'Are you struggling with {ssb_topic}? Here is what you need to know...' or a relatable question.
-- 3-15s Practical advice: 2 clear, actionable tips delivered in a supportive, conversational tone.
-- 15-20s CTA: 'Save this for your SSB and follow SSB Connect for more tips!'"""
+- LANGUAGE OF SPOKEN SCRIPT: Conversational Hinglish in Roman script (natural Hindi flow, keeping SSB terms in English).
+- 0-3s Hook: 'Kya aapko bhi {ssb_topic} me problem aati hai? Toh yeh tips dhyan se suniye...' or a relatable Hindi/Hinglish question.
+- 3-15s Practical advice: 2 clear, actionable tips delivered in an encouraging conversational Hinglish tone.
+- 15-20s CTA: 'Yeh reel apne SSB aspirants dosto ke saath share kijiye aur follow kijiye SSB Connect!'"""
 
         topic_guides = {
             "TAT": "Thematic Apperception Test — how to read the picture and write a positive 8-12 line story.",

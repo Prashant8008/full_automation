@@ -62,7 +62,7 @@ def resolve_bg_path(rel_path):
     fallback_path = os.path.join(ROOT, 'assets', 'card-bg_1.svg')
     return 'file:///' + fallback_path.replace('\\', '/')
 
-def build_news_card(num, data):
+def build_news_card(num, data, prefix="newscard"):
     template_path = os.path.join(ROOT, 'instagram-newscard-template.html')
     with open(template_path, 'r', encoding='utf-8') as f:
         template = f.read()
@@ -81,7 +81,7 @@ def build_news_card(num, data):
     }
     
     html_content = replace_all(template, replacements)
-    out_path = os.path.join(ROOT, f"instagram-newscard_{num}.html")
+    out_path = os.path.join(ROOT, f"instagram-{prefix}_{num}.html")
     with open(out_path, 'w', encoding='utf-8') as f:
         f.write(html_content)
     print(f"Built news card HTML: {out_path}")
@@ -151,7 +151,7 @@ def main():
     
     for idx, ptype in enumerate(post_types):
         num = idx + 1
-        prefix = 'newscard' if ptype == 'NewsCard' else 'ssbcard'
+        prefix = {'NewsCard': 'newscard', 'HeroCard': 'herocard'}.get(ptype, 'ssbcard')
         data_path = os.path.join(ROOT, f"{prefix}_{num}.json")
         if not os.path.exists(data_path):
             print(f"Warning: {data_path} not found")
@@ -163,11 +163,13 @@ def main():
         html_path = ""
         if ptype == 'NewsCard':
             html_path = build_news_card(num, data)
+        elif ptype == 'HeroCard':
+            html_path = build_news_card(num, data, prefix='herocard')
         elif ptype == 'SSBCard':
             html_path = build_ssb_card(num, data)
             
         if html_path:
-            png_name = f"instagram-newscard_{num}.png" if ptype == 'NewsCard' else f"instagram-ssbcard_{num}.png"
+            png_name = f"instagram-{prefix}_{num}.png"
             png_path = os.path.join(OUTPUT_DIR, png_name)
             capture_screenshot(html_path, png_path)
             

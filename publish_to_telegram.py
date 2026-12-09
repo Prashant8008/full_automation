@@ -22,7 +22,7 @@ API_BASE = f"https://api.telegram.org/bot{BOT_TOKEN}" if BOT_TOKEN else ""
 
 def extract_caption_for_post(content, num):
     pattern = (
-        r"={40,}\s*\n" + str(num) + r"\.\s*(?:NEWS\s*CARD|SSB\s*CARD).*?\n={40,}\s*\nCAPTION:\s*\n(.*?)"
+        r"={40,}\s*\n" + str(num) + r"\.\s*(?:NEWS\s*CARD|SSB\s*CARD|HERO\s*CARD).*?\n={40,}\s*\nCAPTION:\s*\n(.*?)"
         r"(?=\n={40,}|\Z)"
     )
     match = re.search(pattern, content, re.DOTALL | re.IGNORECASE)
@@ -163,11 +163,7 @@ def publish_post_to_telegram(post_num, chat_id):
 
     # Check for reel first, then fallback to static card
     reel_mp4 = f"./output/reel_{post_num}.mp4"
-    card_png = (
-        f"./output/instagram-newscard_{post_num}.png"
-        if ptype == "NewsCard"
-        else f"./output/instagram-ssbcard_{post_num}.png"
-    )
+    card_png = f"./output/instagram-{ {'NewsCard': 'newscard', 'HeroCard': 'herocard'}.get(ptype, 'ssbcard') }_{post_num}.png"
 
     if os.path.exists(reel_mp4):
         print(f"\n--- Delivering Post {post_num} ({ptype} Reel) to Telegram ---")
@@ -186,6 +182,7 @@ def main():
     parser.add_argument("--chat-id", type=str, default=None, help="Target Telegram Chat ID or Channel (@channel)")
     parser.add_argument("--post", type=int, default=None, help="Publish only specific post number (1-4)")
     parser.add_argument("--test", action="store_true", help="Send a test ping message to verify connection")
+    parser.add_argument("--start-from", type=int, default=1, help="Start publishing from this post number")
     args = parser.parse_args()
 
     if not BOT_TOKEN:
@@ -224,7 +221,10 @@ def main():
         except Exception:
             pass
 
-    indices = [args.post] if args.post else list(range(1, total_posts + 1))
+    if args.post:
+        indices = [args.post]
+    else:
+        indices = [p for p in range(1, total_posts + 1) if p >= (args.start_from or 1)]
     success_count = 0
     for p_num in indices:
         if publish_post_to_telegram(p_num, target_chat):

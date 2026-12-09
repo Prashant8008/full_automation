@@ -1,6 +1,6 @@
 """
 plan_daily_posts.py
-Plans daily Instagram output: 3 latest news cards + 1 SSB prep card.
+Plans daily Instagram output: 3 latest news reels + 2 bravery-story reels (hero_stories.py) + 1 SSB prep reel.
 """
 import json
 import os
@@ -18,48 +18,81 @@ NEWS_LOG_PATH = "news-card-log.json"
 SSB_LOG_PATH = "ssb-topic-log.json"
 OUTPUT_PATH = "daily_post_plan.json"
 
-MIN_NEWS_CARDS = 5
+MIN_NEWS_CARDS = 3
+HERO_COUNT = int(os.environ.get("HERO_COUNT", 2))  # bravery stories of Indian soldiers per day
 SSB_TOPICS = ["TAT", "WAT", "SRT", "PPDT", "OIR", "GTO"]
 
-TOPIC_KEYWORDS = [
-    # Indian & Global Defence / Military / Security
-    "defence", "defense", "army", "navy", "air force", "military", "ssb",
-    "missile", "drone", "exercise", "agniveer", "mod", "indigenous",
-    "geopolit", "border", "iaf", "ins ", "drdo", "procurement", "current affairs",
-    "warfare", "submarine", "stealth", "fighter jet", "aircraft", "artillery",
-    "pentagon", "nato", "conflict", "security", "aerospace", "weapon",
+# Banned keywords: Never publish commercial gadgets, consumer tech, celebrity gossip, or petty retail news
+BANNED_KEYWORDS = [
+    # Consumer electronics / commercial smartphones / gadgets
+    "iphone", "apple intelligence", "macbook", "ipad", "airpods", "smartwatch",
+    "samsung galaxy", "smartphone", "snapdragon", "qualcomm", "playstation", "xbox", "nintendo",
+    "pixel 8", "pixel 9", "pixel 10", "oneplus", "gadget", "foldable phone", "ios ", "android 1",
 
-    # AI & Tech Innovations / Space / Science
-    "artificial intelligence", "ai ", "genai", "llm", "space", "isro", "nasa",
-    "satellite", "rocket", "quantum", "cyber", "semiconductor", "autonomous",
-    "robotics", "tech", "hypersonic", "deepseek", "openai", "nvidia", "meta ai",
+    # Entertainment, Bollywood, celebrities, movies & viral pop culture
+    "bollywood", "actor", "actress", "celebrity", "box office", "trailer",
+    "movie", "cinema", "web series", "ott release", "triptii", "ap dhillon",
+    "meme", "wedding", "horoscope", "zodiac", "fashion week", "fashion show",
 
-    # National / Global Economy & Strategic Affairs
-    "economy", "gdp", "trade", "inflation", "rbi", "budget", "export", "import",
-    "summit", "bilateral", "sanctions", "treaty", "foreign policy", "diplomac",
-    "explained", "infrastructure", "growth"
+    # Hyper-local, petty municipal/crime or irrelevant retail trends
+    "chandni chowk", "mcd seal", "jewellery shop", "gold rate", "silver rate",
+    "petrol price", "diesel price", "traffic challan", "local police arrest",
+
+    # Silicon Valley internal corporate gossip & crypto speculation
+    "openai adds", "board of directors", "sam altman", "doomer", "crypto",
+    "bitcoin", "ethereum", "dogecoin", "meme coin", "nft", "stock tip", "cryptocurrency"
 ]
+
+# Keywords strongly tied to Indian Defence, National Security & Armed Forces
+INDIAN_DEFENCE_KEYWORDS = [
+    "india", "indian", "iaf", "indian army", "indian navy", "drdo", "hal", "isro",
+    "mod", "rajnath", "agniveer", "lac", "loc", "galwan", "ladakh", "arunachal",
+    "ins ", "tejas", "su-30", "rafale", "brahmos", "akash", "prithvi", "agni",
+    "k-15", "pinaka", "zorawar", "t-90", "arjun", "amca", "tedbf", "ssb", "nda",
+    "cds", "afcat", "tri-services", "indigenous", "atmanirbhar", "make in india",
+    "procurement", "defence export", "warship", "frigate", "destroyer", "submarine",
+    "scorpene", "project 75", "coastal security", "coast guard", "bsf", "crpf", "itbp"
+]
+
+# Keywords tied to Strategic Geopolitics & Indian Deep-Tech / Space Innovation
+STRATEGIC_KEYWORDS = [
+    # Geopolitics relevant to India's strategic interests
+    "indo-pacific", "quad", "brics", "sco", "asean", "global south", "chabahar",
+    "indian ocean", "ior", "south china sea", "taiwan strait", "china", "pakistan",
+    "bangladesh", "myanmar", "maldives", "sri lanka", "nepal", "bhutan", "russia",
+    "france", "israel", "red sea", "middle east", "bilateral exercise",
+    "yudh abhyas", "malabar", "varuna", "garuda", "sampriti", "sanctions", "foreign policy",
+    "geopolit", "strategic", "maritime security", "defence cooperation", "national security",
+    "pentagon", "nato", "air force", "army", "navy", "military", "warfare", "missile", "stealth",
+
+    # Indian Innovation, Space & Critical Tech
+    "space", "gaganyaan", "chandrayaan", "aditya-l1", "in-space", "sslv", "pslv", "gslv",
+    "semiconductor", "india semiconductor mission", "quantum mission", "hypersonic", "drone",
+    "counter-drone", "cyber warfare", "cyber defence", "cert-in", "critical minerals",
+    "lithium reserve", "nuclear submarine", "defence tech", "aerospace"
+]
+
+TOPIC_KEYWORDS = INDIAN_DEFENCE_KEYWORDS + STRATEGIC_KEYWORDS
 DEFENCE_KEYWORDS = TOPIC_KEYWORDS
 
-# Tier 1 sources get priority selection for news cards
+# Dedicated Defence, SSB & Strategic sources get priority selection
 TIER_1_SOURCES = {
-    # Defence & SSB
+    # Indian Defence & SSB
     "SSBCrack",
     "SSBCrack News",
     "ThePrint Defence",
     "PIB Defence",
     "IDRW Defence",
-    # International Defence
+    "Indian Defence Review",
+    "Defence.in",
+    "Indian Defence News",
+    "IADN",
+    # Strategic Geopolitics & Defence
+    "StratNews Global",
+    "The Diplomat South Asia",
     "Defense News",
     "Breaking Defense",
-    # AI, Tech & Space
-    "TechCrunch AI",
-    "The Verge AI",
     "SpaceNews",
-    # Economy & Current Affairs
-    "Livemint News",
-    "Indian Express Explained",
-    "Business Standard Economy",
 }
 
 
@@ -95,7 +128,14 @@ def _parse_date(pub_date):
     return datetime.min
 
 
+def _is_banned(item):
+    text = f"{item.get('title', '')} {item.get('description', '')}".lower()
+    return any(kw in text for kw in BANNED_KEYWORDS)
+
+
 def _is_defence_relevant(item):
+    if _is_banned(item):
+        return False
     text = f"{item.get('title', '')} {item.get('description', '')}".lower()
     return any(kw in text for kw in DEFENCE_KEYWORDS)
 
@@ -128,6 +168,8 @@ def _pick_top_news(news_data, news_log, count=MIN_NEWS_CARDS, strict_new_only=Fa
         norm = _normalize_title(title)
         if not title or norm in seen_titles:
             continue
+        if _is_banned(item):
+            continue
         seen_titles.add(norm)
         
         # Check direct URL match
@@ -151,11 +193,16 @@ def _pick_top_news(news_data, news_log, count=MIN_NEWS_CARDS, strict_new_only=Fa
 
         score = 0
         source = item.get("source", "")
-        # Tier 1 sources get a large bonus — always preferred
-        if source in TIER_1_SOURCES or item.get("priority", 2) == 1:
-            score += 20
+        text_lower = f"{title} {item.get('description', '')}".lower()
+        
+        # Indian Defence & National Security gets highest score
+        if any(kw in text_lower for kw in INDIAN_DEFENCE_KEYWORDS):
+            score += 30
         if _is_defence_relevant(item):
-            score += 10
+            score += 20
+        # Tier 1 sources bonus
+        if source in TIER_1_SOURCES or item.get("priority", 2) == 1:
+            score += 15
         if item.get("description"):
             score += 3
         if item.get("url"):
@@ -192,9 +239,11 @@ def _pick_top_news(news_data, news_log, count=MIN_NEWS_CARDS, strict_new_only=Fa
     if strict_new_only:
         return selected
 
-    # If not enough fresh defence news, fill with most recent regardless of log/similarity
+    # If not enough fresh defence news, fill with most relevant un-banned candidates
     if len(selected) < count:
         for item in news_data:
+            if _is_banned(item):
+                continue
             title = item.get("title", "").strip()
             norm = _normalize_title(title)
             
@@ -232,7 +281,7 @@ def _pick_ssb_topic(ssb_log):
     return SSB_TOPICS[len(ssb_log) % len(SSB_TOPICS)]
 
 
-def build_plan(require_new=False, news_only=False, news_count=None):
+def build_plan(require_new=False, news_only=False, news_count=None, hero_count=HERO_COUNT):
     import sys
     news_data = _load_json(NEWS_PATH, [])
     news_log = _load_json(NEWS_LOG_PATH, [])
@@ -256,17 +305,26 @@ def build_plan(require_new=False, news_only=False, news_count=None):
 
     ssb_topic = _pick_ssb_topic(ssb_log)
 
+    hero_assignments = []
+    if not news_only and hero_count > 0:
+        try:
+            from hero_stories import pick_heroes
+            hero_assignments = pick_heroes(hero_count)
+        except Exception as e:
+            print(f"[plan_daily_posts] Hero stories unavailable: {e}")
+
     if news_only:
         post_types = ["NewsCard"] * len(news_assignments)
         plan_desc = f"Selected {len(news_assignments)} GKToday news cards from {len(news_data)} feed items. (News Only)"
     else:
-        post_types = ["NewsCard"] * len(news_assignments) + ["SSBCard"]
-        plan_desc = f"Selected {len(news_assignments)} GKToday news cards from {len(news_data)} feed items."
+        post_types = ["NewsCard"] * len(news_assignments) + ["HeroCard"] * len(hero_assignments) + ["SSBCard"]
+        plan_desc = f"Selected {len(news_assignments)} news cards from {len(news_data)} feed items, {len(hero_assignments)} hero stories and 1 SSB tip."
 
     plan = {
         "num_posts": len(post_types),
         "post_types": post_types,
         "news_assignments": news_assignments,
+        "hero_assignments": hero_assignments,
         "ssb_topic": ssb_topic,
         "has_new_content": True,
         "reasoning": plan_desc,
@@ -285,13 +343,14 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--require-new", action="store_true", help="Only plan if fresh/unposted news is found")
     parser.add_argument("--news-only", action="store_true", help="Only post news cards, omit SSB card")
-    parser.add_argument("--count", type=int, default=None, help="Total number of posts (e.g. 6 = 5 news + 1 SSB)")
+    parser.add_argument("--count", type=int, default=None, help="Total number of posts (e.g. 6 = 3 news + 2 heroes + 1 SSB)")
+    parser.add_argument("--heroes", type=int, default=HERO_COUNT, help="Number of bravery-story posts (default 2)")
     parser.add_argument("--news-count", type=int, default=None, help="Number of news posts")
     args = parser.parse_args()
 
     news_cnt = args.news_count
     if news_cnt is None and args.count is not None:
-        news_cnt = max(1, args.count if args.news_only else args.count - 1)
+        news_cnt = max(1, args.count if args.news_only else args.count - 1 - args.heroes)
 
-    build_plan(require_new=args.require_new, news_only=args.news_only, news_count=news_cnt)
+    build_plan(require_new=args.require_new, news_only=args.news_only, news_count=news_cnt, hero_count=args.heroes)
 

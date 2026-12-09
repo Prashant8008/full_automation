@@ -46,7 +46,12 @@ def main():
     parser.add_argument(
         "--youtube",
         action="store_true",
-        help="Also publish to YouTube Shorts",
+        help="Explicitly enable YouTube Shorts publishing",
+    )
+    parser.add_argument(
+        "--skip-youtube",
+        action="store_true",
+        help="Skip publishing to YouTube Shorts",
     )
     parser.add_argument(
         "--news-only",
@@ -70,6 +75,12 @@ def main():
         action="store_true",
         help="Skip publishing to Telegram",
     )
+    parser.add_argument(
+        "--topic",
+        type=str,
+        default=None,
+        help="Specific topic to generate & publish (e.g. jantar_mantar, brics)",
+    )
     args = parser.parse_args()
 
     run_all = not args.generate and not args.publish
@@ -78,27 +89,54 @@ def main():
     delay_minutes = os.environ.get("INSTAGRAM_DELAY_MINUTES", "0")
 
     post_count_label = f"{args.count} Posts" if args.count else "6 Posts"
+    if args.topic:
+        post_count_label = f"Topic: {args.topic}"
     print(f"🚀 STARTING INSTAGRAM PIPELINE ({post_count_label}) 🚀")
 
     if run_all or args.generate:
-        plan_cmd = [py, "plan_daily_posts.py"]
-        if args.require_new:
-            plan_cmd.append("--require-new")
-        if args.news_only:
-            plan_cmd.append("--news-only")
-        if args.count:
-            plan_cmd.extend(["--count", str(args.count)])
+        if args.topic and ("jantar" in args.topic.lower() or "protest" in args.topic.lower()):
+            import generate_and_publish_jantar_mantar_pipeline as jm_pipe
+            jm_pipe.setup_jantar_mantar_files()
+            steps = [
+                ([py, "build_instagram_visuals.py"], "Card HTML Build & PNG Screenshot"),
+                ([py, "generate_news_reel.py", "--all"], "AI Kinetic News Reels Video Render"),
+                ([py, "update_logs_today.py"], "Update Run Logs"),
+            ]
+        elif args.topic and ("hybrid" in args.topic.lower() or "mix" in args.topic.lower()):
+            import generate_and_publish_hybrid_pipeline as hybrid_pipe
+            hybrid_pipe.setup_hybrid_files()
+            steps = [
+                ([py, "build_instagram_visuals.py"], "Card HTML Build & PNG Screenshot"),
+                ([py, "generate_news_reel.py", "--all"], "AI Kinetic News Reels Video Render"),
+                ([py, "update_logs_today.py"], "Update Run Logs"),
+            ]
+        elif args.topic and "brics" in args.topic.lower():
+            import generate_and_publish_brics_pipeline as brics_pipe
+            brics_pipe.setup_brics_files()
+            steps = [
+                ([py, "build_instagram_visuals.py"], "Card HTML Build & PNG Screenshot"),
+                ([py, "generate_news_reel.py", "--all"], "AI Kinetic News Reels Video Render"),
+                ([py, "update_logs_today.py"], "Update Run Logs"),
+            ]
+        else:
+            plan_cmd = [py, "plan_daily_posts.py"]
+            if args.require_new:
+                plan_cmd.append("--require-new")
+            if args.news_only:
+                plan_cmd.append("--news-only")
+            if args.count:
+                plan_cmd.extend(["--count", str(args.count)])
 
-        steps = [
-            ([py, "fetch_ai_news_rss.py"], "Defence & Current Affairs RSS Fetch"),
-            ([py, "fetch_additional_sources.py"], "Additional News Sources"),
-            (plan_cmd, f"Daily Post Planning ({post_count_label})"),
-            ([py, "fetch_card_images.py"], "Card Background Image Fetch"),
-            ([py, "generate_instagram_posts.py"], "Caption & Card JSON Generation"),
-            ([py, "build_instagram_visuals.py"], "Card HTML Build & PNG Screenshot"),
-            ([py, "generate_news_reel.py", "--all"], "AI Kinetic News Reels Video Render"),
-            ([py, "update_logs_today.py"], "Update Run Logs"),
-        ]
+            steps = [
+                ([py, "fetch_ai_news_rss.py"], "Defence & Current Affairs RSS Fetch"),
+                ([py, "fetch_additional_sources.py"], "Additional News Sources"),
+                (plan_cmd, f"Daily Post Planning ({post_count_label})"),
+                ([py, "fetch_card_images.py"], "Card Background Image Fetch"),
+                ([py, "generate_instagram_posts.py"], "Caption & Card JSON Generation"),
+                ([py, "build_instagram_visuals.py"], "Card HTML Build & PNG Screenshot"),
+                ([py, "generate_news_reel.py", "--all"], "AI Kinetic News Reels Video Render"),
+                ([py, "update_logs_today.py"], "Update Run Logs"),
+            ]
 
         for cmd, desc in steps:
             script = cmd[1] if len(cmd) > 1 and cmd[0] == py else cmd[-1]
@@ -135,7 +173,7 @@ def main():
 
     if run_all or args.publish:
         publish_cmd = [py, "publish_to_instagram.py"]
-        if args.immediate or run_all:
+        if args.immediate or run_all or args.publish:
             publish_cmd.append("--immediate")
             if args.stagger_sec:
                 publish_cmd.extend(["--stagger-sec", str(args.stagger_sec)])
@@ -144,7 +182,8 @@ def main():
 
 
         # Deliver to YouTube Shorts one by one
-        if getattr(args, "youtube", False) and os.path.exists("publish_to_youtube.py") and os.path.exists("youtube_token.pickle"):
+        should_upload_youtube = not getattr(args, "skip_youtube", False) and os.path.exists("publish_to_youtube.py") and os.path.exists("youtube_token.pickle")
+        if should_upload_youtube:
             run_command([py, "publish_to_youtube.py", "--all"], "YouTube Shorts Publishing")
 
         print("\n▶ Starting HTTP server on port 8000 for Meta API...")

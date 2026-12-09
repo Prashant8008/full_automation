@@ -39,3 +39,7 @@ test_raw.txt
 .idea/
 .system_generated/
 *.crdownload
+
+# Hero-story reel outputs
+herocard_*.json
+instagram-herocard_*.html

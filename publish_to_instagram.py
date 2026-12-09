@@ -122,7 +122,7 @@ def get_public_url(local_path):
 
 def extract_caption_for_post(content, num):
     pattern = (
-        r"={40,}\s*\n" + str(num) + r"\.\s*(?:NEWS\s*CARD|SSB\s*CARD).*?\n={40,}\s*\nCAPTION:\s*\n(.*?)"
+        r"={40,}\s*\n" + str(num) + r"\.\s*(?:NEWS\s*CARD|SSB\s*CARD|HERO\s*CARD).*?\n={40,}\s*\nCAPTION:\s*\n(.*?)"
         r"(?=\n={40,}|\Z)"
     )
     match = re.search(pattern, content, re.DOTALL | re.IGNORECASE)
@@ -203,17 +203,28 @@ def create_and_upload_reel(video_path, caption=None, scheduled_publish_time=None
     if scheduled_publish_time:
         payload["scheduled_publish_time"] = str(scheduled_publish_time)
         
-    res = requests.post(url, data=payload).json()
-    if "id" not in res:
-        error_msg = res.get("error", {}).get("message", "")
-        if "location" in error_msg.lower() and "location_id" in payload:
-            payload.pop("location_id", None)
-            res = requests.post(url, data=payload).json()
-        if "whitelist" in error_msg.lower() or "whitelist" in res.get("error", {}).get("message", "").lower():
-            print("Notice: Scheduling is not enabled for this account. Falling back to immediate publishing...")
-            payload.pop("scheduled_publish_time", None)
-            payload.pop("location_id", None)
-            res = requests.post(url, data=payload).json()
+    res = {}
+    for init_att in range(1, 4):
+        try:
+            res = requests.post(url, data=payload, timeout=30).json()
+            if "id" in res:
+                break
+            error_msg = res.get("error", {}).get("message", "")
+            if "location" in error_msg.lower() and "location_id" in payload:
+                payload.pop("location_id", None)
+                res = requests.post(url, data=payload, timeout=30).json()
+                if "id" in res:
+                    break
+            if "whitelist" in error_msg.lower() or "whitelist" in res.get("error", {}).get("message", "").lower():
+                print("Notice: Scheduling is not enabled for this account. Falling back to immediate publishing...")
+                payload.pop("scheduled_publish_time", None)
+                payload.pop("location_id", None)
+                res = requests.post(url, data=payload, timeout=30).json()
+                if "id" in res:
+                    break
+        except Exception as e:
+            print(f"Container init attempt {init_att} failed: {e}")
+        time.sleep(5)
 
     if "id" not in res:
         print("Error initializing Reel upload container:", res)
@@ -231,14 +242,20 @@ def create_and_upload_reel(video_path, caption=None, scheduled_publish_time=None
         "file_size": str(file_size)
     }
     print(f"Streaming {os.path.basename(video_path)} ({file_size / (1024*1024):.2f} MB) directly to Instagram servers...")
-    with open(video_path, "rb") as vf:
-        upload_res = requests.post(upload_uri, headers=headers, data=vf, timeout=180)
-        if upload_res.status_code not in (200, 201):
-            print(f"Direct video upload failed (HTTP {upload_res.status_code}): {upload_res.text}")
-            return None
+    for attempt in range(1, 4):
+        try:
+            with open(video_path, "rb") as vf:
+                upload_res = requests.post(upload_uri, headers=headers, data=vf, timeout=120)
+                if upload_res.status_code in (200, 201):
+                    print(f"Direct video upload complete! Container ID: {container_id}")
+                    return container_id
+                else:
+                    print(f"Direct video upload attempt {attempt} failed (HTTP {upload_res.status_code}): {upload_res.text}")
+        except Exception as e:
+            print(f"Direct video upload attempt {attempt} encountered exception: {e}")
+        time.sleep(5)
 
-    print(f"Direct video upload complete! Container ID: {container_id}")
-    return container_id
+    return None
 
 
 def create_reel_container(video_url, caption=None, scheduled_publish_time=None):
@@ -310,16 +327,22 @@ def publish_container(creation_id):
         print(f"[DRY RUN] Publish container: {creation_id}")
         return "MOCK_POST_ID"
     url = f"https://graph.facebook.com/v21.0/{ig_user_id}/media_publish"
-    res = requests.post(url, data={"creation_id": creation_id, "access_token": access_token}).json()
-    if "id" in res:
-        return res["id"]
-    print("Error publishing:", res)
+    for pub_att in range(1, 4):
+        try:
+            res = requests.post(url, data={"creation_id": creation_id, "access_token": access_token}, timeout=30).json()
+            if "id" in res:
+                return res["id"]
+            print(f"Publish attempt {pub_att} response:", res)
+        except Exception as e:
+            print(f"Publish attempt {pub_att} encountered exception: {e}")
+        time.sleep(5)
     return None
 
 
 # Schedule slots for up to 5 news + 1 SSB
 NEWS_SLOTS = [(8, 0), (10, 0), (13, 0), (16, 0), (19, 0)]
 SSB_SLOT = (21, 0)
+HERO_SLOTS = [(12, 0), (18, 0)]  # bravery stories: lunch break and early evening
 
 
 def main():
@@ -341,6 +364,12 @@ def main():
         default=180,
         help="Seconds between each immediate post (default: 180s / 3min)",
     )
+    parser.add_argument(
+        "--start-from",
+        type=int,
+        default=1,
+        help="Start publishing from this post index (e.g. 3 to resume from post 3)",
+    )
     args = parser.parse_args()
 
     if args.schedule:
@@ -359,9 +388,10 @@ def main():
     else:
         print("Mode: fixed daily time slots")
     news_count = 0
+    hero_count = 0
     post_index = 0
 
-    indices = range(len(post_types))
+    indices = [i for i in range(len(post_types)) if (i + 1) >= (args.start_from or 1)]
     if args.post is not None:
         indices = [args.post - 1]
 
@@ -378,16 +408,10 @@ def main():
         caption = captions.get(num, "")
 
         reel_mp4 = f"./output/reel_{num}.mp4"
-        card_png = (
-            f"./output/instagram-newscard_{num}.png"
-            if ptype == "NewsCard"
-            else f"./output/instagram-ssbcard_{num}.png"
-        )
+        card_png = f"./output/instagram-{ {'NewsCard': 'newscard', 'HeroCard': 'herocard'}.get(ptype, 'ssbcard') }_{num}.png"
 
-        if ptype == "SSBCard":
-            media_file = card_png if os.path.exists(card_png) else (reel_mp4 if os.path.exists(reel_mp4) else None)
-        else:
-            media_file = reel_mp4 if os.path.exists(reel_mp4) else card_png
+        # Prefer video reel if available (for both NewsCard and SSBCard), fallback to static card png
+        media_file = reel_mp4 if os.path.exists(reel_mp4) else card_png
         is_reel = bool(media_file and media_file.endswith(".mp4"))
 
         if not media_file or not os.path.exists(media_file):
@@ -403,6 +427,10 @@ def main():
             if ptype == "NewsCard":
                 hour, minute = NEWS_SLOTS[news_count] if news_count < len(NEWS_SLOTS) else (19, 0)
                 news_count += 1
+                ts, time_str = get_scheduled_timestamp(hour, minute)
+            elif ptype == "HeroCard":
+                hour, minute = HERO_SLOTS[hero_count] if hero_count < len(HERO_SLOTS) else (20, 0)
+                hero_count += 1
                 ts, time_str = get_scheduled_timestamp(hour, minute)
             else:
                 ts, time_str = get_scheduled_timestamp(*SSB_SLOT)

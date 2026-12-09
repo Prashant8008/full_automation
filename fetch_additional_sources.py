@@ -23,6 +23,8 @@ Install deps:
 
 import json
 import os
+import re
+import html
 import time
 import feedparser
 import requests
@@ -42,6 +44,8 @@ HEADERS = {"User-Agent": USER_AGENT}
 # ---------------------------------------------------------------------------
 RSS_SOURCES = [
     {"name": "IDRW Defence", "url": "https://idrw.org/feed/"},
+    {"name": "SSBCrack", "url": "https://www.ssbcrack.com/feed/"},
+    {"name": "PIB Defence", "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Reg=3&Lang=1"},
     {"name": "Indian Defence Review", "url": "https://indiandefencereview.com/feed/"},
     {"name": "Defence.in", "url": "https://defence.in/feed/"},
     {"name": "Indian Defence News", "url": "https://www.indiandefensenews.in/feeds/posts/default"},
@@ -51,16 +55,11 @@ RSS_SOURCES = [
     {"name": "IADN", "url": "https://iadnews.in/feed/"},
     {"name": "Gateway House", "url": "https://www.gatewayhouse.in/feed/"},
     {"name": "PRS Legislative Research", "url": "https://prsindia.org/rss.xml"},
-    {"name": "SSBCrack", "url": "https://www.ssbcrack.com/feed/"},
-    {"name": "PIB Defence", "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Reg=3&Lang=1"},
     {"name": "Defense News", "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml"},
     {"name": "Breaking Defense", "url": "https://breakingdefense.com/feed/"},
     {"name": "USNI News", "url": "https://news.usni.org/feed"},
     {"name": "Naval News", "url": "https://www.navalnews.com/feed/"},
-    {"name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
-    {"name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"},
     {"name": "SpaceNews", "url": "https://spacenews.com/feed/"},
-    {"name": "Livemint News", "url": "https://www.livemint.com/rss/news"},
     {"name": "Indian Express Explained", "url": "https://indianexpress.com/section/explained/feed/"},
     {"name": "Business Standard Economy", "url": "https://www.business-standard.com/rss/economy-policy-10201.rss"},
 ]

@@ -64,6 +64,19 @@ for idx, ptype in enumerate(post_types):
             json.dump(log[-60:], f, indent=2)
         print(f"News card log updated: {topic[:60]}")
 
+    elif ptype == "HeroCard":
+        try:
+            from hero_stories import log_hero
+            hero_id = None
+            if os.path.exists(f"herocard_{num}.json"):
+                with open(f"herocard_{num}.json", encoding="utf-8") as f:
+                    hero_id = json.load(f).get("hero_id")
+            if hero_id:
+                log_hero(hero_id, num)
+                print(f"Hero story log updated: {hero_id}")
+        except Exception as e:
+            print(f"Warning: hero log not updated: {e}")
+
     elif ptype == "SSBCard":
         topic = plan.get("ssb_topic", "SSB")
         try:
