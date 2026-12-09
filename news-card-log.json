@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "topic": "TECH INVESTOR WANTS A SELF-GOVERNING, TAX-FREE ISLAND FOR THE RICH",
-    "headline": "TECH INVESTOR WANTS A SELF-GOVERNING, TAX-FREE ISLAND FOR THE RICH",
-    "url": "https://www.livemint.com/news/tech-investor-wants-a-self-governing-tax-free-island-for-the-rich-11796237073076.html",
-    "post_num": 1
-  },
-  {
-    "date": "2026-12-02",
-    "topic": "WHY WARREN BUFFETT PAID LESS TAX THAN HIS SECRETARY AND HOW US TAX CODE FAVOURS INVESTMENT INCOME OVER SALARIES, WAGES",
-    "headline": "WHY WARREN BUFFETT PAID LESS TAX THAN HIS SECRETARY AND HOW US TAX CODE FAVOURS INVESTMENT INCOME OVER SALARIES, WAGES",
-    "url": "https://www.livemint.com/news/world/why-warren-buffett-paid-less-tax-than-his-secretary-and-how-us-tax-code-favours-investment-income-over-salaries-wages-11796233117445.html",
-    "post_num": 2
-  },
-  {
-    "date": "2026-12-02",
-    "topic": "RBI PROPOSES DOUBLING WILFUL DEFAULTER THRESHOLD TO \u20b950 LAKH FROM APRIL",
-    "headline": "RBI PROPOSES DOUBLING WILFUL DEFAULTER THRESHOLD TO \u20b950 LAKH FROM APRIL",
-    "url": "https://www.livemint.com/news/rbi-proposes-doubling-wilful-defaulter-threshold-to-rs-50-lakh-11796225831186.html",
-    "post_num": 3
-  },
-  {
-    "date": "2026-12-02",
-    "topic": "NSA URGES \u2018IMMEDIATE\u2019 SHIFT TO POST-QUANTUM ENCRYPTION FOR NATIONAL SECURITY SYSTEMS",
-    "headline": "NSA URGES \u2018IMMEDIATE\u2019 SHIFT TO POST-QUANTUM ENCRYPTION FOR NATIONAL SECURITY SYSTEMS",
-    "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
-    "post_num": 4
-  },
-  {
-    "date": "2026-12-02",
-    "topic": "TRADING DRAGONS FOR TANKS: SKYRAL, ONCE ASPIRING VIDEOGAME FIRM, AIDS BRITISH ARMY VIRTUAL TRAINING",
-    "headline": "TRADING DRAGONS FOR TANKS: SKYRAL, ONCE ASPIRING VIDEOGAME FIRM, AIDS BRITISH ARMY VIRTUAL TRAINING",
-    "url": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training/",
-    "post_num": 5
-  },
-  {
     "date": "2026-12-03",
     "topic": "NEW RURAL JOBS SCHEME RECORDS MODEST DIP IN EMPLOYMENT GENERATION",
     "headline": "NEW RURAL JOBS SCHEME RECORDS MODEST DIP IN EMPLOYMENT GENERATION",
@@ -417,6 +382,41 @@
     "topic": "MICROSOFT: AI AGENTS EVADE HUMANS, INVENTED THEIR OWN LANGUAGE, CALLS FOR LAWS TO RESTRICT DANGERS",
     "headline": "MICROSOFT: AI AGENTS EVADE HUMANS, INVENTED THEIR OWN LANGUAGE, CALLS FOR LAWS TO RESTRICT DANGERS",
     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "post_num": 5
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "ETHEREAL EXPLORATION EYES UP TO $30 MN AS INVESTOR INTEREST IN SPACETECH GROWS",
+    "headline": "ETHEREAL EXPLORATION EYES UP TO $30 MN AS INVESTOR INTEREST IN SPACETECH GROWS",
+    "url": "https://www.livemint.com/news/ethereal-exploration-eyes-up-to-30-million-as-investor-interest-in-spacetech-grows-11796793310187.html",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "WHY IRAN DECLARED A PUBLIC HOLIDAY AMID FUEL CRISIS: HOW US BLOCKADE IS WORSENING ENERGY SHORTAGES",
+    "headline": "WHY IRAN DECLARED A PUBLIC HOLIDAY AMID FUEL CRISIS: HOW US BLOCKADE IS WORSENING ENERGY SHORTAGES",
+    "url": "https://www.livemint.com/news/world/why-iran-declared-a-public-holiday-amid-fuel-crisis-how-us-blockade-is-worsening-energy-shortages-11796805897722.html",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "WOMAN WINS CAPITAL GAINS TAX RELIEF: SHE SOLD HER WEDDING GOLD AND EQUITY SHARES TO BUY HER \u20b97.5-CRORE OOTY BUNGALOW",
+    "headline": "WOMAN WINS CAPITAL GAINS TAX RELIEF: SHE SOLD HER WEDDING GOLD AND EQUITY SHARES TO BUY HER \u20b97.5-CRORE OOTY BUNGALOW",
+    "url": "https://www.livemint.com/news/india/woman-wins-capital-gains-tax-relief-she-sold-her-wedding-gold-and-equity-shares-to-buy-her-7-5-crore-ooty-bungalow-11796803254606.html",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "NEW THREATS DON\u2019T ALWAYS NEED NEW HARDWARE",
+    "headline": "NEW THREATS DON\u2019T ALWAYS NEED NEW HARDWARE",
+    "url": "https://breakingdefense.com/2026/12/new-threats-dont-always-need-new-hardware/",
+    "post_num": 4
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "US-ISRAEL INTEGRATION MEASURES DROPPED FROM DEFENSE BILL, SOURCES SAY",
+    "headline": "US-ISRAEL INTEGRATION MEASURES DROPPED FROM DEFENSE BILL, SOURCES SAY",
+    "url": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say/",
     "post_num": 5
   }
 ]
