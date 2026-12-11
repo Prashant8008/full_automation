@@ -1,27 +1,6 @@
 [
   {
     "date": "2026-12-04",
-    "topic": "VIBE-CODING STARTUPS LOOK TO ADVERTISING FOR GROWTH, BUT SPAM RISKS LOOM",
-    "headline": "VIBE-CODING STARTUPS LOOK TO ADVERTISING FOR GROWTH, BUT SPAM RISKS LOOM",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "post_num": 5
-  },
-  {
-    "date": "2026-12-04",
-    "topic": "BOLTON GETS SIX MONTHS FOR MISHANDLING CLASSIFIED MATERIAL",
-    "headline": "BOLTON GETS SIX MONTHS FOR MISHANDLING CLASSIFIED MATERIAL",
-    "url": "https://www.livemint.com/news/us-news/bolton-gets-six-months-for-mishandling-classified-material-11796412848239.html",
-    "post_num": 1
-  },
-  {
-    "date": "2026-12-04",
-    "topic": "WITH ROOM TO ACT, RBI STRIKES HARD AT INFLATION",
-    "headline": "WITH ROOM TO ACT, RBI STRIKES HARD AT INFLATION",
-    "url": "https://www.livemint.com/news/rbi-mpc-rate-hike-50-bps-monetary-policy-economic-growth-11796386762091.html",
-    "post_num": 2
-  },
-  {
-    "date": "2026-12-04",
     "topic": "OPENAI IS RESTRICTING ITS INDEPENDENT EVALUATORS, APOLLO RESEARCH EXEC SAYS",
     "headline": "OPENAI IS RESTRICTING ITS INDEPENDENT EVALUATORS, APOLLO RESEARCH EXEC SAYS",
     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
@@ -417,6 +396,27 @@
     "topic": "LT GEN AMIT KABTHIYAL VISITS ARMY PUBLIC SCHOOL BEAS DEDICATES RENOVATED FACILITIES FOR STUDENTS",
     "headline": "LT GEN AMIT KABTHIYAL VISITS ARMY PUBLIC SCHOOL BEAS DEDICATES RENOVATED FACILITIES FOR STUDENTS",
     "url": "https://www.ssbcrack.com/2026/12/lt-gen-amit-kabthiyal-visits-army-public-school-beas-dedicates-renovated-facilities.html",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "WILL THE US DATA CENTER BACKLASH PUSH INDIA TO BECOME THE NEXT GLOBAL AI HUB?",
+    "headline": "WILL THE US DATA CENTER BACKLASH PUSH INDIA TO BECOME THE NEXT GLOBAL AI HUB?",
+    "url": "https://thediplomat.com/2026/12/will-the-us-data-center-backlash-help-india/",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "GERMAN PARLIAMENT APPROVES \u20ac3 BILLION IN MILITARY PURCHASES MAINLY FOR PATRIOT MISSILES",
+    "headline": "GERMAN PARLIAMENT APPROVES \u20ac3 BILLION IN MILITARY PURCHASES MAINLY FOR PATRIOT MISSILES",
+    "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "LOCKHEED DEMONSTRATES DRONE SWARM AUTONOMY, GUIDED TEST OF POTENTIAL STINGER REPLACEMENT",
+    "headline": "LOCKHEED DEMONSTRATES DRONE SWARM AUTONOMY, GUIDED TEST OF POTENTIAL STINGER REPLACEMENT",
+    "url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
     "post_num": 3
   }
 ]
