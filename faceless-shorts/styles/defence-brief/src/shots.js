@@ -34,6 +34,9 @@ export function buildShots(script = {}) {
   let prevCam = { ...INDIA };
   STRIPS = [];
   let last = null;
+  const lineStrips = script.lines.some((l) => l.strip);
+  // start of the next line that is not part of the same sacrifice moment (for the music dip)
+  const nextCalm = (i) => { for (let j = i + 1; j < script.lines.length; j++) { const s2 = script.lines[j].scene; if (s2 && s2.mood !== 'sacrifice') return L(j); } return T.dur; };
   script.lines.forEach((ln, i) => {
     const at = i === 0 ? 0 : L(i) - 0.08;
     let sc = ln.scene;
@@ -100,7 +103,11 @@ export function buildShots(script = {}) {
         storyScene(sc, lt, d, seed);
       } });
       const SFX = { grenade: [[0.3, 'whoosh'], [1.3, 'explosion']], fire: [[0.1, 'gunfire'], [1.4, 'gunfire', 0.7]], defend: [[0.1, 'gunfire'], [0.9, 'explosion', 0.6], [1.6, 'gunfire', 0.7]], charge: [[0, 'drum'], [0.4, 'gunfire', 0.6]], tanks: [[0, 'rumble'], [1.2, 'explosion']], jet: [[0, 'jet'], [1.5, 'explosion', 0.7]], wounded: [[0.2, 'gunfire', 0.6], [0.45, 'thud']], salute: [[0, 'horn']], climb: [[0, 'slide'], [1.0, 'gunfire', 0.4]], rescue: [[0, 'gunfire', 0.6], [0.6, 'whoosh']], crawl: [[0, 'slide'], [0.8, 'gunfire', 0.4]], march: [[0, 'march']] };
-      if (!cont) (SFX[sc.action] || [[0, 'whoosh']]).forEach(([dt, ty, g]) => cue(at + dt, ty, { gain: g || 0.9 }));
+      const sad = sc.mood === 'sacrifice';
+      if (!cont) (SFX[sc.action] || [[0, 'whoosh']]).forEach(([dt, ty, g]) => cue(at + dt, ty, { gain: (g || 0.9) * (sad ? 0.6 : 1) }));
+      // the sacrifice: the music falls away and a heartbeat comes in
+      if (!cont && sad && !(last && last.mood === 'sacrifice')) { cue(at, 'musicdip', { dur: +(nextCalm(i) - at).toFixed(2) }); cue(at + 0.3, 'heartbeat'); cue(at + 1.3, 'heartbeat', { gain: 0.8 }); cue(at + 2.3, 'heartbeat', { gain: 0.6 }); }
+      if (!cont && sc.mood === 'grit') cue(at + 0.2, 'heartbeat', { gain: 0.7 });
     } else if (sc.type === 'fact') {
       S.push({ id: `F${i}`, at, zoom: 0.05, note: 'fact', draw(lt) { K.backdrop(lt, accent, seed); K.factCard(sc.label, sc.text, accent, cont ? lt + 9 : lt, sc.motif || 'ridge', seed); } });
       if (!cont) cue(at, 'whoosh');
@@ -111,7 +118,10 @@ export function buildShots(script = {}) {
       S.push({ id: `T${i}`, at, zoom: 0.05, note: 'title', draw(lt) { K.backdrop(lt, accent, seed); K.titleCard(sc.kicker || HUD.badge, sc.title || script.title || '', accent, cont ? lt + 3 : lt); } });
       if (!cont) { cue(at, 'slam', { gain: 0.7 }); cue(at + 0.05, 'whoosh'); }
     }
-    if (sc.type === 'story') { if (!cont) STRIPS.push({ at, text: sc.text, end: 1e9 }); } else if (STRIPS.length) STRIPS[STRIPS.length - 1].end = Math.min(STRIPS[STRIPS.length - 1].end, at);
+    if (sc.type === 'story') {
+      if (lineStrips) { if (ln.strip) STRIPS.push({ at, text: ln.strip, end: 1e9 }); }
+      else if (!cont) STRIPS.push({ at, text: sc.text, end: 1e9 });
+    } else if (STRIPS.length) STRIPS[STRIPS.length - 1].end = Math.min(STRIPS[STRIPS.length - 1].end, at);
     last = sc;
   });
   return { shots: S, cues: CUES };

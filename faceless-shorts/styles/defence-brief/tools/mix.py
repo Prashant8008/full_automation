@@ -98,7 +98,8 @@ def inhale(d=1.0, **_):
     return n / (np.abs(n).max() + 1e-9) * e * 0.5
 def heartbeat(**_):
     one = lambda d, f: np.sin(2 * np.pi * f * tt(d)) * env(int(d * SR), 0.004, 7)
-    x = np.concatenate([one(0.16, 58), np.zeros(int(0.09 * SR)), one(0.2, 52) * 0.75]); return lp(x, 300) * 1.0
+    knock = lambda d: bp(noise(d), 120, 700) * env(int(d * SR), 0.002, 14) * 0.6                     # so phones hear it
+    x = np.concatenate([one(0.16, 58) + knock(0.16), np.zeros(int(0.09 * SR)), (one(0.2, 52) + knock(0.2)) * 0.75]); return lp(x, 900) * 1.0
 
 # ---------- battle effects (hero stories). Phone speakers drop everything under ~150 Hz,
 # so each effect also carries mid-range body / crack, not just low boom ----------
@@ -250,12 +251,18 @@ if mus and mus != 'none':
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     m = np.stack([m, m], 1) * db(-18 if voice is not None else -13)   # audible on phone speakers
+    for c in cj['cues']:                                                         # "musicdip": the music falls away (hero sacrifice)
+        if c.get('type') == 'musicdip':
+            i0, i1 = int(c['t'] * SR), int((c['t'] + float(c.get('dur', 4))) * SR); ramp = int(0.6 * SR)
+            env_d = np.ones(N); env_d[max(0, i0):min(N, i1)] = db(-14)
+            cs = np.cumsum(np.concatenate([np.ones(ramp), env_d])); env_d = (cs[ramp:] - cs[:-ramp]) / ramp; m *= env_d[:, None]
     if voice is not None:                                                        # duck under the voice
         lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9
         m *= (1 - 0.45 * np.clip(lev * 3, 0, 1))[:, None]
     mix += m
 # effects
 for c in cj['cues']:
+    if c['type'] == 'musicdip': continue
     fn = FX.get(c['type'])
     if not fn: print('unknown cue type, skipped:', c['type']); continue
     x = fn(**({'d': c['dur']} if c.get('dur') else {}))

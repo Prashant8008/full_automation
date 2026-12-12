@@ -11,15 +11,31 @@
   "place": "Point 4875, Kargil",
   "lon": 75.68,
   "lat": 34.47,
-  "facts": [
-   "In June 1999 he led Delta Company of 13 JAK Rifles against Point 5140, with the success signal 'Yeh Dil Maange More'.",
-   "Pinned down on a cliff by machine-gun fire, he climbed up with five men, grenaded the post and captured Point 5140.",
-   "Days later, still recovering from his wounds and down with fever, he volunteered to reinforce Area Flat Top near Point 4875.",
-   "His code name was Sher Shah. He destroyed an enemy machine-gun position on the way up.",
-   "He was killed on 7 July 1999 fighting at Point 4875. He was 24."
-  ],
   "source": "https://en.wikipedia.org/wiki/Vikram_Batra",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 9 September 1974 in Palampur, Himachal Pradesh, the son of a school principal and a school teacher; he had a twin brother, Vishal.",
+    "He turned down a job in the merchant navy because he wanted to do something great for his country, cleared the CDS exam and SSB in 1996, and was commissioned into 13 JAK Rifles in December 1997."
+   ],
+   "stakes": [
+    "In 1999 Pakistani troops had occupied Indian peaks in Kargil. From the heights they could fire on the highway that supplied Ladakh.",
+    "His company had to climb Point 5140 at night, a cliff held by enemy machine guns."
+   ],
+   "action": [
+    "On 20 June 1999 he took his men up the rear of Point 5140 to surprise the enemy. Pinned to the bare cliff by machine-gun fire, he climbed on with five men and threw two grenades into the post.",
+    "Though wounded, he killed three enemy soldiers in close combat and captured Point 5140. His radio message, 'Yeh Dil Maange More', was heard across the country.",
+    "In July, sick with fever and still carrying his wounds, he volunteered to go up Point 4875, where Indian soldiers on Area Flat Top were being counter-attacked. His code name was Sher Shah, and the men on top cheered when they heard he was coming.",
+    "On the climb he crawled up to an enemy machine gun and destroyed it with a grenade. At first light he charged an enemy bunker with the battle cry 'Durga Mata ki Jai', killed five soldiers inside, then charged alone and killed the four-man crew of another machine gun."
+   ],
+   "sacrifice": [
+    "When one of his men was shot, he went into the open to drag him to safety. An enemy sniper shot him in the chest and a rocket splinter hit his head.",
+    "He fell beside the soldier he was trying to save, on 7 July 1999. He was 24 years old."
+   ],
+   "legacy": [
+    "Point 4875 is now called Batra Top. He was awarded the Param Vir Chakra on 15 August 1999, and his father received it from the President."
+   ]
+  }
  },
  {
   "id": "abdul-hamid",
@@ -33,14 +49,30 @@
   "place": "Asal Uttar, Khem Karan sector",
   "lon": 74.56,
   "lat": 31.15,
-  "facts": [
-   "His battalion held a vital position near Chima on the Khem Karan line.",
-   "At the Battle of Asal Uttar he destroyed eight Pakistani tanks.",
-   "He was killed in action while taking on the ninth tank.",
-   "He had joined the army in 1954."
-  ],
   "source": "https://en.wikipedia.org/wiki/Abdul_Hamid_(soldier)",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 1 July 1933 in Dhamupur village, Ghazipur, Uttar Pradesh, the son of a tailor. As a boy he helped stitch clothes in his father's shop.",
+    "He joined the Grenadiers in 1954 and served with 4 Grenadiers, the battalion that fought its way out of encirclement in the 1962 war with China."
+   ],
+   "stakes": [
+    "In September 1965 a regiment of Pakistani Patton tanks attacked towards Khem Karan in Punjab. In front of the village of Cheema stood 4 Grenadiers in trenches they had dug in one night.",
+    "Indian tanks had been pulled back, so the battalion was left with only recoilless guns and mines against the Pattons."
+   ],
+   "action": [
+    "Hamid commanded a recoilless gun mounted on an open jeep. On 8 September he held fire until a tank was 30 feet away, then knocked it out.",
+    "Over two days, under air attacks and artillery fire, he kept moving his jeep and destroying tank after tank.",
+    "On the morning of 10 September the tanks came again. He drove to a flanking position under heavy fire, knocked out the leading tank, changed position, and set another on fire."
+   ],
+   "sacrifice": [
+    "The enemy tanks spotted his jeep and opened fire with machine guns and shells. He ordered his men to take cover and stayed at his gun alone.",
+    "He fired at another tank as it fired at him, and was killed by a high-explosive shell. He was 32."
+   ],
+   "legacy": [
+    "His stand helped beat back the attack, and the Battle of Asal Uttar became a decisive Indian victory. His grave is at Asal Uttar, where a fair is held every year in his memory."
+   ]
+  }
  },
  {
   "id": "sandeep-unnikrishnan",
@@ -54,14 +86,30 @@
   "place": "Taj Mahal Palace Hotel, Mumbai",
   "lon": 72.83,
   "lat": 18.92,
-  "facts": [
-   "He led an NSG team of ten commandos into the Taj Mahal Palace Hotel.",
-   "They evacuated hostages from the sixth and fifth floors.",
-   "When Commando Sunil Kumar Yadav was shot in both legs, he got him out safely.",
-   "His team kept evacuating hostages for around 15 hours."
-  ],
   "source": "https://en.wikipedia.org/wiki/Sandeep_Unnikrishnan",
-  "source_label": "Wikipedia, citing the official Ashoka Chakra citation"
+  "source_label": "Wikipedia, citing the official Ashoka Chakra citation",
+  "story": {
+   "man": [
+    "Born on 15 March 1977, the only son of a retired ISRO officer in Bengaluru. He wanted to join the forces from childhood.",
+    "He joined the NDA in 1995, was commissioned into 7 Bihar, served in Kargil, Siachen and Kashmir, and topped the Ghatak commando course twice before joining the NSG."
+   ],
+   "stakes": [
+    "On 26 November 2008 terrorists attacked Mumbai. At the Taj Mahal Palace Hotel they held guests hostage inside the burning building.",
+    "Major Sandeep led a team of NSG commandos into the hotel to rescue them."
+   ],
+   "action": [
+    "His team cleared floor after floor for about 15 hours and rescued 14 hostages.",
+    "When a commando, Sunil Kumar Jodha, was hit by seven bullets in an ambush on the stairs, Sandeep pinned the terrorists down with accurate fire and got him out to safety.",
+    "Then he chased the terrorists alone as they ran to the next floor, and cornered them in the ballroom on the north side of the hotel."
+   ],
+   "sacrifice": [
+    "He was shot in the right arm but kept fighting until his last breath. NSG officials recorded his last words: 'Don't come up, I will handle them.'",
+    "He was killed on 28 November 2008, aged 31."
+   ],
+   "legacy": [
+    "NSG commandos later killed all four terrorists he had cornered. Thousands lined the streets of Bengaluru at his funeral, chanting 'Sandeep Unnikrishnan Amar Rahe'. A road in Bengaluru carries his name."
+   ]
+  }
  },
  {
   "id": "shaitan-singh",
@@ -75,14 +123,29 @@
   "place": "Rezang La, Ladakh",
   "lon": 79.0,
   "lat": 33.4,
-  "facts": [
-   "He commanded a company of 13 Kumaon at Rezang La in Ladakh.",
-   "His company faced a much larger Chinese force.",
-   "Under heavy fire, he moved from post to post to organise the defence.",
-   "He was killed in the battle and awarded the Param Vir Chakra posthumously."
-  ],
   "source": "https://en.wikipedia.org/wiki/Shaitan_Singh",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 1 December 1924 in Banasar village, Jodhpur, the son of a decorated army officer. At school he was known as a footballer.",
+    "He joined the Jodhpur State Forces in 1949, moved to the Kumaon Regiment, and served in the Naga Hills and in Goa before being promoted to major in 1962."
+   ],
+   "stakes": [
+    "In the 1962 war with China, his Charlie Company of 13 Kumaon, about 120 men, held Rezang La in Ladakh at about 16,000 feet, guarding the approach to Chushul.",
+    "The post was cut off from the main defences. Before dawn on 18 November 1962, Chinese troops attacked in wave after wave with artillery and mortar fire."
+   ],
+   "action": [
+    "His men held their fire until the enemy came close, and beat back the first waves.",
+    "As the platoons were attacked from the front and the rear, Major Shaitan Singh ran from post to post with no cover, reorganising the defence and keeping his men fighting."
+   ],
+   "sacrifice": [
+    "He was hit in the arm and the abdomen. When his men tried to carry him back, they came under machine-gun fire.",
+    "He ordered them to leave him and save themselves. They placed him behind a boulder, where he died. His body was later found at that same boulder."
+   ],
+   "legacy": [
+    "His company fought almost to the last man: 114 of 124 were killed. The official citation says that for every man lost, the enemy lost four or five."
+   ]
+  }
  },
  {
   "id": "yogendra-singh-yadav",
@@ -96,14 +159,29 @@
   "place": "Tiger Hill",
   "lon": 75.83,
   "lat": 34.43,
-  "facts": [
-   "His Ghatak platoon had to capture three bunkers on top of a 1,000-foot snow-covered cliff on Tiger Hill.",
-   "He volunteered to lead and fixed the ropes for the climb.",
-   "Hit by several bullets, he climbed the last 60 feet, crawled to the first bunker and silenced it with a grenade.",
-   "At 19 he is the youngest recipient of the Param Vir Chakra."
-  ],
   "source": "https://en.wikipedia.org/wiki/Yogendra_Singh_Yadav",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 10 May 1980 in Bulandshahr, Uttar Pradesh. His father had fought in the 1965 and 1971 wars.",
+    "He joined the army at 16 years and 5 months, in 18 Grenadiers."
+   ],
+   "stakes": [
+    "In July 1999 his Ghatak commando platoon was ordered to take enemy bunkers on top of Tiger Hill, at the top of a snow-covered 1,000-foot cliff."
+   ],
+   "action": [
+    "He volunteered to lead, climbing first and fixing ropes for the men behind him.",
+    "Halfway up, machine-gun and rocket fire killed his platoon commander and two others, and the platoon was stopped.",
+    "Hit by bullets in the groin and shoulder, he kept climbing the last 60 feet, crawled to the first bunker and threw a grenade, killing four enemy soldiers.",
+    "He refused to be evacuated and kept charging, which inspired his platoon to capture Tiger Hill."
+   ],
+   "sacrifice": [
+    "He was hit by 17 bullets. The Param Vir Chakra was first announced as posthumous, until it was found that he was alive in hospital, and that a soldier of the same name had died."
+   ],
+   "legacy": [
+    "At 19, he is the youngest ever recipient of the Param Vir Chakra. He donated his Kaun Banega Crorepati winnings of 25 lakh rupees to the Army welfare fund."
+   ]
+  }
  },
  {
   "id": "nirmal-jit-singh-sekhon",
@@ -117,14 +195,29 @@
   "place": "Srinagar Air Base",
   "lon": 74.77,
   "lat": 33.99,
-  "facts": [
-   "Pakistani jets raided Srinagar Air Base on 14 December 1971.",
-   "He took off and defended the base alone against the raid.",
-   "He is the only Indian Air Force member ever awarded the Param Vir Chakra.",
-   "His remains and the crash site of his aircraft have never been found."
-  ],
   "source": "https://en.wikipedia.org/wiki/Nirmal_Jit_Singh_Sekhon",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 17 July 1945 in Isewal, Ludhiana, Punjab, the son of an Air Force warrant officer. He was commissioned as a pilot in 1967.",
+    "In 1971 he flew the small Gnat fighter with No. 18 Squadron, the Flying Bullets, defending Srinagar."
+   ],
+   "stakes": [
+    "On 14 December 1971, six Pakistani Sabre jets attacked Srinagar airfield, bombing and strafing the runway."
+   ],
+   "action": [
+    "He was on readiness duty. As the bombs fell on the runway, he took off through the dust and smoke.",
+    "His leader lost sight of him, so he took on the Sabres alone. He hit one and set another on fire.",
+    "More Sabres came, and he fought them at treetop height, four against one."
+   ],
+   "sacrifice": [
+    "His Gnat was shot down. He tried to eject, but did not survive. He was 26.",
+    "His remains were never found in the mountains."
+   ],
+   "legacy": [
+    "He is the only Air Force officer ever awarded the Param Vir Chakra. Even the Pakistani pilot who shot him down later praised his skill."
+   ]
+  }
  },
  {
   "id": "hangpan-dada",
@@ -138,14 +231,28 @@
   "place": "Shamsabari Range, Naugam",
   "lon": 74.3,
   "lat": 34.45,
-  "facts": [
-   "He was a post commander at 12,500 feet in the Shamsabari range.",
-   "His team spotted terrorists and fought them for over 24 hours.",
-   "He killed two on the spot and a third in hand-to-hand combat.",
-   "Hit by fire from the fourth, he kept him pinned down until he died of his wounds."
-  ],
   "source": "https://en.wikipedia.org/wiki/Hangpan_Dada",
-  "source_label": "Wikipedia, citing the official Ashoka Chakra citation"
+  "source_label": "Wikipedia, citing the official Ashoka Chakra citation",
+  "story": {
+   "man": [
+    "Born on 2 October 1979 in Borduria village, Tirap, Arunachal Pradesh. As a boy he saved a friend from drowning.",
+    "He joined the army in 1997, and was a father of two when he volunteered for counter-terror duty in Kashmir with 35 Rashtriya Rifles."
+   ],
+   "stakes": [
+    "In May 2016 heavily armed terrorists were trying to cross into Kashmir over the Shamshabari range near Naugam, at 12,500 feet."
+   ],
+   "action": [
+    "Leading his section, he spotted them and engaged them in a fight that lasted more than 24 hours.",
+    "He charged their position, killed two terrorists on the spot, and killed a third in a hand-to-hand fight as they slid down the slope towards the Line of Control."
+   ],
+   "sacrifice": [
+    "A hidden fourth terrorist shot him with an automatic burst. Wounded, he kept the terrorist pinned down and wounded him before he died on 26 May 2016.",
+    "He was 36, and his action kept his men safe and stopped the infiltration."
+   ],
+   "legacy": [
+    "He was awarded the Ashoka Chakra in 2017. The Assam Regimental Centre named its headquarters office after him, and a bridge in Arunachal Pradesh carries his name."
+   ]
+  }
  },
  {
   "id": "somnath-sharma",
@@ -159,14 +266,30 @@
   "place": "Badgam, near Srinagar Airport",
   "lon": 74.72,
   "lat": 34.02,
-  "facts": [
-   "He was the first recipient of the Param Vir Chakra.",
-   "On 3 November 1947 his company faced Pakistani infiltrators advancing on Srinagar airport at Badgam.",
-   "He was killed in action while repelling the attack in the Battle of Badgam.",
-   "He had earlier served in Burma in World War Two and was mentioned in dispatches."
-  ],
   "source": "https://en.wikipedia.org/wiki/Somnath_Sharma",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 31 January 1923 in Dadh, Kangra, into a military family. As a child his grandfather taught him the Bhagavad Gita, and the courage of Krishna and Arjuna stayed with him.",
+    "He was commissioned in 1942 and fought the Japanese in Burma in the Second World War, where he was mentioned in despatches."
+   ],
+   "stakes": [
+    "In October 1947, raiders from Pakistan invaded the Kashmir valley and moved towards Srinagar. If Srinagar airfield fell, India could not fly in any more troops.",
+    "His left hand was in a plaster cast from a hockey injury, but he insisted on going to the fight with his company."
+   ],
+   "action": [
+    "On 3 November 1947 his D Company of 4 Kumaon was at Badgam when about 700 raiders surrounded it from three sides.",
+    "Outnumbered seven to one and under mortar fire, he ran from post to post in the open to keep his men fighting.",
+    "When his men fell, he handed out ammunition and worked the light machine guns himself, with one hand in plaster."
+   ],
+   "sacrifice": [
+    "A mortar shell exploded on the ammunition beside him. Before he died, he radioed his last message: 'The enemies are only 50 yards from us. We are heavily outnumbered. We are under devastating fire. I shall not withdraw an inch but will fight to our last man and our last round.'",
+    "He was killed with 21 of his men. He was 24."
+   ],
+   "legacy": [
+    "Their stand cost the raiders about 200 men and stopped their advance, which gave India time to fly troops into Srinagar and save the city and the airfield. He was the first ever recipient of the Param Vir Chakra."
+   ]
+  }
  },
  {
   "id": "arun-khetarpal",
@@ -180,14 +303,29 @@
   "place": "Battle of Basantar, Shakargarh",
   "lon": 75.15,
   "lat": 32.3,
-  "facts": [
-   "He was a 21-year-old tank commander in the Poona Horse.",
-   "His brigade had crossed the Basantar river and troops at the bridgehead reported heavy enemy armour.",
-   "He is credited with ten confirmed tank kills and called India's tank ace of aces.",
-   "He was killed in the Battle of Basantar."
-  ],
   "source": "https://en.wikipedia.org/wiki/Arun_Khetarpal",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 14 October 1950 in Pune. His family had come to India as refugees at Partition, and his father was an army engineer.",
+    "He joined the Poona Horse, a tank regiment, only months before the 1971 war began."
+   ],
+   "stakes": [
+    "On 16 December 1971 at Basantar in the Shakargarh sector, Pakistani Patton tanks counter-attacked an Indian bridgehead. The other squadron radioed for help."
+   ],
+   "action": [
+    "Second Lieutenant Arun Khetarpal volunteered to go. On the way he charged enemy gun positions with his tanks and captured their crews at pistol point.",
+    "When the enemy came again with a full squadron of tanks, he and two other tanks held the line. Ten enemy tanks were destroyed in the fight.",
+    "His tank, named Famagusta, was hit and set on fire. Ordered on the radio to abandon it, he replied: 'No, Sir, I will not abandon my tank. My main gun is still working.'"
+   ],
+   "sacrifice": [
+    "He fought on and destroyed another enemy tank barely 100 metres away. Then his tank was hit a second time, and he was killed.",
+    "He was 21. His family did not learn of his death until 26 December."
+   ],
+   "legacy": [
+    "The official citation says not one enemy tank got through. He was awarded the Param Vir Chakra, and his tank Famagusta is on display in India today."
+   ]
+  }
  },
  {
   "id": "laishram-jyotin-singh",
@@ -201,14 +339,25 @@
   "place": "Kabul, Afghanistan",
   "lon": 69.17,
   "lat": 34.53,
-  "facts": [
-   "He was posted with the Indian Embassy in Kabul.",
-   "Thirteen days after he arrived, a suicide bomber attacked the compound where he was staying.",
-   "He confronted the bomber unarmed and forced him to detonate his vest.",
-   "His citation credits him with saving ten of his colleagues."
-  ],
   "source": "https://en.wikipedia.org/wiki/Laishram_Jyotin_Singh",
-  "source_label": "Wikipedia, citing the official Ashoka Chakra citation"
+  "source_label": "Wikipedia, citing the official Ashoka Chakra citation",
+  "story": {
+   "man": [
+    "Born in 1972 in Manipur. He was a doctor, a major in the Army Medical Corps."
+   ],
+   "stakes": [
+    "In February 2010 he was posted to the Indian Embassy in Kabul, Afghanistan. Just 13 days after he arrived, on 26 February, a suicide bomber attacked the guarded compound where he and his colleagues were staying."
+   ],
+   "action": [
+    "He had no weapon. He still went straight at the attacker and confronted him."
+   ],
+   "sacrifice": [
+    "The bomber detonated his vest, and Major Singh was killed in the blast."
+   ],
+   "legacy": [
+    "His Ashoka Chakra citation says he saved ten of his colleagues by his courage and selflessness. He received it on 26 January 2011."
+   ]
+  }
  },
  {
   "id": "bana-singh",
@@ -217,19 +366,32 @@
   "unit": "Jammu and Kashmir Light Infantry",
   "award": "Param Vir Chakra",
   "posthumous": false,
-  "date": "23 May 1987",
+  "date": "26 June 1987",
   "conflict": "Operation Rajiv",
   "place": "Siachen Glacier",
   "lon": 77.05,
   "lat": 35.4,
-  "facts": [
-   "Pakistani forces had occupied 'Quaid Post', the highest peak in the Siachen area, at about 6,500 metres.",
-   "From there they could snipe at Indian positions below.",
-   "He led the team that captured the post in Operation Rajiv.",
-   "India renamed the peak Bana Post in his honour."
-  ],
   "source": "https://en.wikipedia.org/wiki/Bana_Singh",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 6 January 1949 in Kadyal, Jammu, the son of a farmer. He joined 8 JAK Light Infantry in 1969 and trained at the High Altitude Warfare School."
+   ],
+   "stakes": [
+    "In 1987 Pakistani troops had seized the highest peak of the Siachen Glacier, about 21,000 feet up, and called it Quaid Post. From it they could fire on Indian posts across the glacier.",
+    "It was an ice fortress with walls about 1,500 feet high on both sides. An earlier attempt to take it had cost 10 Indian lives."
+   ],
+   "action": [
+    "On 26 June 1987 Naib Subedar Bana Singh led a five-man team up the ice wall by the longest and hardest route, hidden by a blizzard.",
+    "At the top he threw a grenade into the enemy bunker and shut the door. His men fought the remaining defenders with bayonets, and the post was cleared."
+   ],
+   "sacrifice": [
+    "He and his men crawled through extreme cold, thin air and enemy fire to reach the top. He survived to receive the Param Vir Chakra in January 1988."
+   ],
+   "legacy": [
+    "The peak is now called Bana Post in his honour. During the Kargil War he was the only Param Vir Chakra recipient still serving."
+   ]
+  }
  },
  {
   "id": "jadunath-singh",
@@ -243,14 +405,28 @@
   "place": "Tain Dhar, north of Naushera",
   "lon": 74.23,
   "lat": 33.18,
-  "facts": [
-   "He commanded a nine-man forward section post at Tain Dhar, north of Naushera.",
-   "Heavily outnumbered, his section beat back three attempts to overrun the post.",
-   "Wounded in the second assault, he charged the third assault alone with a Sten gun and forced the attackers to withdraw.",
-   "He was killed in that charge."
-  ],
   "source": "https://en.wikipedia.org/wiki/Jadunath_Singh",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 21 November 1916 in Khajuri village, Shahjahanpur, the son of a farmer. Money was short, so he left school after class four to work on the farm, and became his village's wrestling champion.",
+    "He joined the Rajput Regiment in 1941 and fought the Japanese in Burma in the Second World War."
+   ],
+   "stakes": [
+    "In February 1948 Pakistani forces were attacking towards Naushahra in Jammu and Kashmir. At Tain Dhar ridge, Naik Jadunath Singh commanded a forward post of just nine men."
+   ],
+   "action": [
+    "At dawn on 6 February 1948, hidden by fog, the enemy came at the post in waves. His nine men threw back the first attack, and four of them were wounded.",
+    "The second wave was bigger, and every man at the post was hit. Wounded in the right arm, he took over the Bren gun from his wounded gunner and fired until the enemy fell back.",
+    "By the third attack, everyone in his post was a casualty. He came out of the trench alone with a Sten gun and charged the advancing enemy, who fled in surprise."
+   ],
+   "sacrifice": [
+    "During that last charge, two bullets hit him in the head and chest. He was 31."
+   ],
+   "legacy": [
+    "His stand held the post long enough for reinforcements to arrive and save Naushahra. He was awarded the Param Vir Chakra."
+   ]
+  }
  },
  {
   "id": "manoj-kumar-pandey",
@@ -264,14 +440,29 @@
   "place": "Khalubar, Batalik sector",
   "lon": 76.25,
   "lat": 34.6,
-  "facts": [
-   "His battalion had just finished a tour on the Siachen Glacier when it was sent to Kargil.",
-   "It was among the first units into the Batalik sector, covering Jubar and Khalubar.",
-   "He took part in a series of attacks, including the capture of Jubar Top.",
-   "He was killed on 3 July 1999 at Khalubar, aged 24."
-  ],
   "source": "https://en.wikipedia.org/wiki/Manoj_Kumar_Pandey",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 25 June 1975 in Rudha village, Sitapur, Uttar Pradesh. He studied at Sainik School Lucknow and loved boxing.",
+    "At his SSB interview he was asked why he wanted to join the Army. He answered: 'I want to win the Param Vir Chakra.' He was commissioned into 1/11 Gorkha Rifles in 1997."
+   ],
+   "stakes": [
+    "In 1999 his battalion had just finished a tour on the Siachen Glacier when it was sent to Batalik in Kargil, among the first units into the fight.",
+    "On the night of 2 to 3 July his platoon neared Khalubar under fire from the heights around it. If the positions were not cleared before dawn, the battalion would be caught in the open in daylight."
+   ],
+   "action": [
+    "He sent one section to the right and went himself to clear four enemy positions on the left.",
+    "He killed two enemy soldiers at the first position and two more at the second.",
+    "Hit in the shoulder and legs at the third, he kept going and led the assault on the fourth position, destroying it with a grenade."
+   ],
+   "sacrifice": [
+    "As he did so, a machine-gun burst hit him in the forehead. He fell at that last bunker. He was 24."
+   ],
+   "legacy": [
+    "His charge gave the companies the firm base that led to the capture of Khalubar. He won the Param Vir Chakra, exactly as he had told the SSB board he wanted to."
+   ]
+  }
  },
  {
   "id": "mukund-varadarajan",
@@ -285,14 +476,29 @@
   "place": "Qazipathri, Shopian",
   "lon": 74.83,
   "lat": 33.72,
-  "facts": [
-   "He was commissioned in 2006 and served with the UN force in Lebanon.",
-   "In June 2013 he killed a Jaish-e-Mohammed commander when terrorists attacked his convoy.",
-   "On 25 April 2014 he led his team in an operation at Qazipathri in south Kashmir.",
-   "He was killed in that operation and awarded the Ashoka Chakra."
-  ],
   "source": "https://en.wikipedia.org/wiki/Mukund_Varadarajan",
-  "source_label": "Wikipedia, citing the official Ashoka Chakra citation"
+  "source_label": "Wikipedia, citing the official Ashoka Chakra citation",
+  "story": {
+   "man": [
+    "Born on 12 April 1983 in Kozhikode and raised in Chennai, the youngest of three children. He worked in a BPO before deciding to join the Army.",
+    "Commissioned into 22 Rajput in 2006, he served with the UN in Lebanon and in 2012 went to Kashmir with 44 Rashtriya Rifles."
+   ],
+   "stakes": [
+    "On 25 April 2014 intelligence placed three armed terrorists in a house at Qazipathri, Shopian. Among them was a local commander, Altaf Wani. They had attacked election officials and killed one of them."
+   ],
+   "action": [
+    "Major Mukund led a 12-man team in, and they first moved the civilians out of the area.",
+    "Under heavy fire he threw an explosive into the terrorists' hideout, and one terrorist was killed. Shot in the forearm, he killed the second with a grenade.",
+    "Wani shot dead Mukund's partner, Sepoy Vikram Singh, from behind a stack of logs. Mukund fought him face to face, and Wani was killed."
+   ],
+   "sacrifice": [
+    "Mukund was hit by three bullets. Bleeding badly, he told a team member: 'And I got hit too. I can't believe it.'",
+    "He died on the way to hospital. He was 31."
+   ],
+   "legacy": [
+    "He was awarded the Ashoka Chakra, which his wife Indhu received from the President on 26 January 2015."
+   ]
+  }
  },
  {
   "id": "joginder-singh",
@@ -306,14 +512,28 @@
   "place": "Bum La, Tawang sector",
   "lon": 91.95,
   "lat": 27.73,
-  "facts": [
-   "He commanded a platoon near Bum La in the North-East Frontier Agency, now Arunachal Pradesh.",
-   "Heavily outnumbered, he led his men against a Chinese assault.",
-   "He defended his post until he was wounded and captured.",
-   "He died of his injuries in Chinese custody."
-  ],
   "source": "https://en.wikipedia.org/wiki/Joginder_Singh_(soldier)",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 26 September 1921 in Mahla Kalan, Moga, Punjab, into a farming family. He joined 1 Sikh in 1936, became the unit's education instructor, and fought in Burma in the Second World War."
+   ],
+   "stakes": [
+    "In October 1962 Chinese forces were advancing towards Tawang. At the Bum La Pass, they ran into one Indian post: 20 men of 1 Sikh, commanded by Subedar Joginder Singh."
+   ],
+   "action": [
+    "On 23 October 1962 the Chinese attacked in three waves of about 200 men each. His platoon threw back the first two.",
+    "By then half his men were down and he was wounded himself, but he refused to be evacuated.",
+    "When the ammunition ran out, the survivors fixed bayonets and charged into the enemy shouting 'Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh'."
+   ],
+   "sacrifice": [
+    "He killed several enemy soldiers with his bayonet before he was overpowered and captured.",
+    "He died of his wounds as a prisoner of the Chinese. He was 41."
+   ],
+   "legacy": [
+    "Twenty men had stood against waves of hundreds. He was awarded the Param Vir Chakra."
+   ]
+  }
  },
  {
   "id": "ardeshir-tarapore",
@@ -327,14 +547,27 @@
   "place": "Sialkot sector (Phillora, Chawinda)",
   "lon": 74.66,
   "lat": 32.45,
-  "facts": [
-   "He commanded the Poona Horse tank regiment in the Sialkot sector.",
-   "He led his regiment through several tank battles between 11 and 16 September 1965.",
-   "Under his leadership the regiment destroyed sixty Pakistani tanks.",
-   "He was killed in battle at Butur-Dograndi on 16 September."
-  ],
   "source": "https://en.wikipedia.org/wiki/Ardeshir_Tarapore",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 18 August 1923 in Bombay into a Parsi family. One of his ancestors had been a commander under Chhatrapati Shivaji.",
+    "As a young officer, when a live grenade fell among his men in training, he picked it up and threw it away. It burst in the air and wounded his chest. The general who saw it granted his wish to join the armoured corps."
+   ],
+   "stakes": [
+    "In September 1965 he commanded the Poona Horse tank regiment in the Sialkot sector of Pakistan, leading the main armoured thrust towards Phillora."
+   ],
+   "action": [
+    "On 11 September heavy Pakistani armour suddenly counter-attacked his regiment. He held his ground and attacked Phillora under continuous tank and artillery fire.",
+    "He was wounded but refused to be evacuated, and kept leading from his tank for days. His regiment took Wazirwali on 14 September."
+   ],
+   "sacrifice": [
+    "On 16 September, attacking Butur-Dograndi, his tank was hit several times and he was mortally wounded. He was 42."
+   ],
+   "legacy": [
+    "Under his command the regiment destroyed about 60 Pakistani tanks and lost 9. One account says Pakistani tanks held their fire during his cremation. He was awarded the Param Vir Chakra."
+   ]
+  }
  },
  {
   "id": "sanjay-kumar",
@@ -348,14 +581,28 @@
   "place": "Area Flat Top, Mushkoh",
   "lon": 75.7,
   "lat": 34.45,
-  "facts": [
-   "He was the leading scout of the team sent to capture Area Flat Top.",
-   "After the climb, the team was pinned down by a machine gun about 150 metres away.",
-   "He crawled alone along a flank and charged the bunker through heavy fire.",
-   "He was hit in the chest and forearm but kept going."
-  ],
   "source": "https://en.wikipedia.org/wiki/Sanjay_Kumar_(soldier)",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 3 March 1976 in Kalol Bakain, Bilaspur, Himachal Pradesh. Before the army he drove a taxi in Delhi.",
+    "The army rejected his application three times. He kept trying and joined 13 JAK Rifles in 1996."
+   ],
+   "stakes": [
+    "On 4 July 1999 his company had to capture Area Flat Top on Point 4875 in Kargil. After scaling the cliff, they were pinned down by an enemy machine gun about 150 metres away."
+   ],
+   "action": [
+    "Rifleman Sanjay Kumar volunteered to lead as scout. He crawled alone along the ledge and charged the bunker through the bullets.",
+    "He was hit in the chest and forearm, but kept going and killed three enemy soldiers in hand-to-hand fighting.",
+    "Bleeding badly, he picked up the enemy's machine gun, charged the second bunker and shot down the enemy as they ran."
+   ],
+   "sacrifice": [
+    "He refused to be evacuated, and his comrades charged after him and captured Area Flat Top. He survived his wounds."
+   ],
+   "legacy": [
+    "He received the Param Vir Chakra on Independence Day 1999, the taxi driver the army had turned away three times."
+   ]
+  }
  },
  {
   "id": "gajender-singh-bisht",
@@ -369,14 +616,28 @@
   "place": "Nariman House, Mumbai",
   "lon": 72.83,
   "lat": 18.92,
-  "facts": [
-   "NSG commandos fast-roped onto the roof of Nariman House, where terrorists held hostages.",
-   "He was leading one of the teams that went into the building.",
-   "Under heavy fire and grenades, he chose to keep moving forward instead of falling back.",
-   "His push let his team secure a dominating position."
-  ],
   "source": "https://en.wikipedia.org/wiki/Gajender_Singh_Bisht",
-  "source_label": "Wikipedia, citing the official Ashoka Chakra citation"
+  "source_label": "Wikipedia, citing the official Ashoka Chakra citation",
+  "story": {
+   "man": [
+    "Born on 1 July 1972. A Havildar from the Parachute Regiment, he served with the NSG's 51 Special Action Group."
+   ],
+   "stakes": [
+    "During the 2008 Mumbai attacks, terrorists held hostages inside Nariman House, a Jewish centre in Colaba.",
+    "On 27 November NSG commandos were fast-roped from a helicopter onto its roof to go in from the top."
+   ],
+   "action": [
+    "Havildar Gajender Singh led one of the teams in. They cleared the top floor and came down to where the terrorists had taken position.",
+    "The terrorists threw grenades. He could have pulled back with his team. Instead he kept firing and moving forward, exposed to their fire, to open a way for the commandos behind him.",
+    "He wounded one terrorist and forced the others back into a room."
+   ],
+   "sacrifice": [
+    "Hit by a grenade and by several bullets, he kept fighting until he died. He was 36."
+   ],
+   "legacy": [
+    "His push gave his team the dominating position they needed in the building. He was awarded the Ashoka Chakra on Republic Day 2009."
+   ]
+  }
  },
  {
   "id": "dhan-singh-thapa",
@@ -390,14 +651,29 @@
   "place": "Srijap post, north bank of Pangong Lake",
   "lon": 78.85,
   "lat": 33.8,
-  "facts": [
-   "He commanded Srijap 1, a post on the northern bank of Pangong Lake in Ladakh.",
-   "Chinese forces surrounded the post in October 1962.",
-   "He and his men repelled three attacks before the post was overrun.",
-   "He was taken prisoner and returned to India after the war."
-  ],
   "source": "https://en.wikipedia.org/wiki/Dhan_Singh_Thapa",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 28 April 1928 in Shimla into a Gorkha family. He joined 1/8 Gorkha Rifles in 1949."
+   ],
+   "stakes": [
+    "In October 1962 Major Thapa held the post of Srijap 1 on the north bank of Pangong Lake in Ladakh, which guarded the approach to Chushul airfield. He had only 28 men.",
+    "Seeing the Chinese build up around him, he told his men to 'dig fast and dig deep'."
+   ],
+   "action": [
+    "At dawn on 20 October, after two and a half hours of shelling, about 600 Chinese troops closed in. The Gorkhas broke the first attack 100 yards from the post.",
+    "The shelling cut off his radio. He moved from trench to trench under fire, adjusting the defence and keeping his men fighting.",
+    "The second attack came with fire bombs, and the third with tanks, while boats with machine guns attacked from the lake. Only three men were left."
+   ],
+   "sacrifice": [
+    "A bomb hit his bunker. He got out of the fire, and with his ammunition gone, jumped into the trenches and killed several attackers hand to hand before he was overpowered and captured.",
+    "His battalion believed the post had fallen with no survivors. As a prisoner he was punished for refusing to speak against India."
+   ],
+   "legacy": [
+    "He was released after the war and awarded the Param Vir Chakra. He lived until 2005."
+   ]
+  }
  },
  {
   "id": "albert-ekka",
@@ -411,14 +687,28 @@
   "place": "Gangasagar, near Akhaura",
   "lon": 91.2,
   "lat": 23.85,
-  "facts": [
-   "His battalion was tasked with capturing Gangasagar, crucial for the advance of IV Corps.",
-   "Gangasagar was a well-fortified Pakistani position protected by mines.",
-   "He fought in the left forward company of the assault.",
-   "He was killed in the battle and awarded the Param Vir Chakra posthumously."
-  ],
   "source": "https://en.wikipedia.org/wiki/Albert_Ekka",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 27 December 1942 in Zari village, now in Gumla, Jharkhand, into a Kurukh tribal family. He grew up hunting in the forests, which taught him to use the ground and move unseen.",
+    "He joined the Bihar Regiment in 1962 and later 14 Guards, and served against insurgents in the North East."
+   ],
+   "stakes": [
+    "In the 1971 war his battalion had to capture Gangasagar near Akhaura, in what is now Bangladesh. It was a strongly fortified Pakistani position, about a mile deep."
+   ],
+   "action": [
+    "On 3 December 1971, as his company charged in, an enemy light machine gun was cutting them down. He charged the bunker, bayoneted two soldiers and silenced it.",
+    "Badly wounded, he kept fighting with his comrades, clearing bunker after bunker.",
+    "At the far end, a medium machine gun on the second floor of a building stopped the attack. He crawled to the building and threw a grenade in, then climbed the side wall, went into the bunker and bayoneted the gunner who was still firing."
+   ],
+   "sacrifice": [
+    "The gun went silent and his company took the objective. He died of his wounds soon after. He was 28."
+   ],
+   "legacy": [
+    "He was awarded the Param Vir Chakra. A major crossing in Ranchi is named Albert Ekka Chowk, with his statue, and a block in Gumla district carries his name."
+   ]
+  }
  },
  {
   "id": "jyoti-prakash-nirala",
@@ -432,14 +722,26 @@
   "place": "Chanderger, Bandipora",
   "lon": 74.64,
   "lat": 34.42,
-  "facts": [
-   "Garud commandos and 13 Rashtriya Rifles surrounded a house where militants were hiding.",
-   "Armed with a light machine gun, he took position close to the hideout to cut off all escape routes.",
-   "He is the first airman to receive the Ashoka Chakra for ground combat.",
-   "He was 31 years old."
-  ],
   "source": "https://en.wikipedia.org/wiki/Jyoti_Prakash_Nirala",
-  "source_label": "Wikipedia, citing the official Ashoka Chakra citation"
+  "source_label": "Wikipedia, citing the official Ashoka Chakra citation",
+  "story": {
+   "man": [
+    "Born on 15 November 1986 in Badiladih village, Rohtas, Bihar. He joined the Air Force's Garud commandos in 2005, and was married with a young daughter."
+   ],
+   "stakes": [
+    "In November 2017 his Garud team, working with 13 Rashtriya Rifles, learned that six terrorists were hiding in a house in Chanderger village, Bandipora, Kashmir."
+   ],
+   "action": [
+    "The team crept up and set an ambush. Corporal Nirala took his light machine gun to the spot closest to the house, cutting off the way out.",
+    "The six terrorists burst out, firing and throwing grenades. He shot down two of their top commanders and wounded two more."
+   ],
+   "sacrifice": [
+    "He was hit by a volley of bullets, and kept firing even though he was critically wounded. He died on 18 November 2017, a few days after his 31st birthday."
+   ],
+   "legacy": [
+    "All six terrorists were killed, including the local Lashkar-e-Taiba leadership and a nephew of Zaki-ur-Rehman Lakhvi, a planner of the Mumbai attacks. He became the first airman awarded the Ashoka Chakra for ground combat."
+   ]
+  }
  },
  {
   "id": "piru-singh",
@@ -453,14 +755,29 @@
   "place": "Tithwal",
   "lon": 73.78,
   "lat": 34.39,
-  "facts": [
-   "His company was ordered to capture a Pakistani post at Tithwal.",
-   "The company took heavy casualties soon after the attack began.",
-   "He captured an enemy medium machine-gun post, but by then the whole company lay dead or wounded.",
-   "Left alone, he kept going and lobbed grenades at the next enemy post."
-  ],
   "source": "https://en.wikipedia.org/wiki/Piru_Singh",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 20 May 1918 in Rampura, Rajputana, the youngest son of a farmer. He ran away from school as a boy and never went back, but in the army he studied hard and passed his education exams.",
+    "He joined the army in 1936, played hockey and basketball for his regiment, and served in Japan after the Second World War."
+   ],
+   "stakes": [
+    "In July 1948 Pakistani forces held the heights near Tithwal in Kashmir. 6 Rajputana Rifles had to take a hill position whose only approach was a path one metre wide, with deep ravines on both sides and hidden machine guns covering it."
+   ],
+   "action": [
+    "At 1:30 am on 18 July his D Company attacked. Within half an hour, 51 men had fallen.",
+    "His section was cut to half. Shouting 'Raja Ramchandra Ki Jai', he rushed the machine gun causing most of the casualties, with grenades exploding around him, and took the post with bayonet and Sten gun.",
+    "By then the rest of his company lay dead or wounded. He went on alone towards the second machine-gun post. A grenade burst in his face and almost blinded him, and his Sten gun ran out of ammunition.",
+    "He climbed out of the trench, threw grenades at the next post, jumped into another trench and killed two more soldiers with his bayonet."
+   ],
+   "sacrifice": [
+    "As he came out of that trench, a bullet hit him in the head. Even as he fell, he threw one last grenade into an enemy trench. He was 30."
+   ],
+   "legacy": [
+    "He was awarded the Param Vir Chakra for fighting on alone after his whole company had fallen."
+   ]
+  }
  },
  {
   "id": "hoshiar-singh",
@@ -474,14 +791,27 @@
   "place": "Jarpal, Shakargarh sector",
   "lon": 75.12,
   "lat": 32.33,
-  "facts": [
-   "He was ordered to capture the well-fortified enemy position at Jarpal across the Basantar river.",
-   "Under shelling and machine-gun crossfire he led the charge and took it in hand-to-hand fighting.",
-   "The enemy launched three counter-attacks on 16 December, two with tanks.",
-   "He went trench to trench encouraging his men, and the company held."
-  ],
   "source": "https://en.wikipedia.org/wiki/Hoshiar_Singh_Dahiya",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 5 May 1936 in Sisana village, Sonipat, Haryana, into a farming family. He was commissioned into the Grenadiers in 1963."
+   ],
+   "stakes": [
+    "In December 1971 his battalion had to make a bridgehead across the Basantar river in the Shakargarh sector. Major Hoshiar Singh's company was ordered to take Jarpal, a strongly held enemy position."
+   ],
+   "action": [
+    "On 15 December, under shelling and machine-gun crossfire, he led the charge and took Jarpal in hand-to-hand fighting.",
+    "The next day the enemy counter-attacked three times, twice with tanks. He went from trench to trench under fire, telling his men to stand and fight, and they threw back every attack.",
+    "On 17 December a whole enemy battalion attacked. Already badly wounded, he saw a shell knock out his machine-gun crew, ran to the gun and fired it himself."
+   ],
+   "sacrifice": [
+    "The attack failed, and the enemy left 85 dead, including their commanding officer. He refused to be evacuated until the ceasefire."
+   ],
+   "legacy": [
+    "He survived and was awarded the Param Vir Chakra. Back home he encouraged many young men from his village to join the forces, and two of his sons became officers in the Grenadiers."
+   ]
+  }
  },
  {
   "id": "mohit-sharma",
@@ -495,14 +825,28 @@
   "place": "Hafruda forest, Kupwara",
   "lon": 74.25,
   "lat": 34.5,
-  "facts": [
-   "He was part of a search operation in the Hafruda forest of Kupwara.",
-   "Militants hiding in natural caves opened fire on the troops.",
-   "Three militants were killed in the exchange. Major Sharma and three other soldiers lost their lives.",
-   "He had already won a Sena Medal for gallantry."
-  ],
   "source": "https://en.wikipedia.org/wiki/Mohit_Sharma_(soldier)",
-  "source_label": "Wikipedia, citing the official Ashoka Chakra citation"
+  "source_label": "Wikipedia, citing the official Ashoka Chakra citation",
+  "story": {
+   "man": [
+    "Born on 13 January 1978, he studied at DPS Ghaziabad and left engineering college to join the NDA in 1995.",
+    "In one undercover operation he infiltrated a militant group as 'Iftikhar Bhatt', growing a beard and living as a local to gather intelligence. He later became a Para Special Forces commando and trained commandos at Belgaum."
+   ],
+   "stakes": [
+    "On 21 March 2009 Major Mohit Sharma led the Bravo assault team of 1 Para (SF) into the dense Haphruda forest in Kupwara, hunting terrorists trying to infiltrate."
+   ],
+   "action": [
+    "The terrorists ambushed the team with heavy fire from three directions. Four commandos fell critically wounded in the first burst.",
+    "He crawled forward under fire and pulled two wounded commandos to safety.",
+    "Then he threw grenades and killed two terrorists, and was shot in the chest. He kept leading the attack and killed two more."
+   ],
+   "sacrifice": [
+    "He died of his wounds in the forest. He was 31."
+   ],
+   "legacy": [
+    "He was awarded the Ashoka Chakra on 26 January 2010."
+   ]
+  }
  },
  {
   "id": "gurbachan-singh-salaria",
@@ -516,14 +860,28 @@
   "place": "Elisabethville, Congo",
   "lon": null,
   "lat": null,
-  "facts": [
-   "He served with the UN peacekeeping force in the Congo.",
-   "On 5 December 1961 his men had to clear a roadblock of two armoured cars held by about 150 Katangese gendarmes.",
-   "His rocket launcher team destroyed the armoured cars and he chose to attack before the enemy could regroup.",
-   "He is the only UN peacekeeper and the first NDA alumnus to receive the Param Vir Chakra."
-  ],
   "source": "https://en.wikipedia.org/wiki/Gurbachan_Singh_Salaria",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 29 November 1935 in Jamwal, near Shakargarh, in Punjab. His family lost their home at Partition and moved to the Indian side.",
+    "His father's stories of his cavalry regiment made him want to be a soldier. He studied at the King George's Royal Indian Military College and was in the first batch of the NDA."
+   ],
+   "stakes": [
+    "In December 1961 he was serving with the United Nations peacekeeping force in the Congo, where Katangese rebels had killed an Indian officer and blocked the road to Elisabethville airport.",
+    "On 5 December his 3/1 Gorkha Rifles had to clear that roadblock, held by about 150 rebels with two armoured cars."
+   ],
+   "action": [
+    "Captain Salaria's platoon was only meant to cut off the rebels' retreat. His rocket team destroyed the two armoured cars, and the rebels were thrown into confusion.",
+    "Instead of waiting, he decided to strike before they could regroup. Badly outnumbered, he and his Gorkhas charged with kukris, shouting 'Ayo Gorkhali'. They killed 40 of the rebels."
+   ],
+   "sacrifice": [
+    "He was shot twice in the neck by automatic fire and collapsed at the last line of trenches. He died before he could be saved. He was 26."
+   ],
+   "legacy": [
+    "He is the only UN peacekeeper ever to receive the Param Vir Chakra, and the first NDA graduate to win it."
+   ]
+  }
  },
  {
   "id": "karam-singh",
@@ -537,14 +895,29 @@
   "place": "Richhmar Gali, south of Tithwal",
   "lon": 73.8,
   "lat": 34.35,
-  "facts": [
-   "He was awarded the Param Vir Chakra for saving a forward post at Richhmar Gali, south of Tithwal.",
-   "He had already won the Military Medal in the Burma campaign of World War Two.",
-   "He was one of five soldiers chosen to raise the Indian flag for the first time after independence.",
-   "He retired as an honorary captain in 1969."
-  ],
   "source": "https://en.wikipedia.org/wiki/Karam_Singh",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 15 September 1915 in Sehna, Barnala, Punjab, the son of a farmer. He meant to farm too, until stories of First World War veterans in his village drew him to the army.",
+    "He joined 1 Sikh in 1941 and won the Military Medal in Burma. In 1947 he was one of five soldiers chosen to raise the flag after independence."
+   ],
+   "stakes": [
+    "On 13 October 1948 Pakistani forces launched a brigade attack on Richhmar Gali near Tithwal in Kashmir, aiming to break through into the Srinagar valley. Lance Naik Karam Singh held a forward post there.",
+    "The shelling was so accurate that not a single bunker was left undamaged, and the trenches caved in."
+   ],
+   "action": [
+    "Outnumbered about ten to one, his men beat back attack after attack. He went from bunker to bunker under fire, helping the wounded and keeping his men fighting.",
+    "When the ammunition ran low he pulled his men back to the main company, carrying two wounded men with him, though he was wounded himself.",
+    "Wounded twice, he refused to leave. When the enemy broke into the position, he led a counter-attack and threw them out. Two enemy soldiers reached his trench, and he jumped out and killed them both with his bayonet."
+   ],
+   "sacrifice": [
+    "The enemy attacked eight times that day, and Richhmar Gali never fell. He survived his wounds."
+   ],
+   "legacy": [
+    "He was awarded the Param Vir Chakra and retired as an honorary captain. He died in 1993."
+   ]
+  }
  },
  {
   "id": "nazir-ahmad-wani",
@@ -558,14 +931,28 @@
   "place": "Hirpora, Shopian",
   "lon": 74.85,
   "lat": 33.75,
-  "facts": [
-   "A joint team cordoned off Hirpora village in Shopian after intelligence on senior Lashkar-e-Taiba militants.",
-   "The militants opened fire and the forces fought back.",
-   "He was killed in the operation.",
-   "He was the first Ashoka Chakra recipient from Jammu and Kashmir, and had twice won the Sena Medal."
-  ],
   "source": "https://en.wikipedia.org/wiki/Nazir_Ahmad_Wani",
-  "source_label": "Wikipedia, citing the official Ashoka Chakra citation"
+  "source_label": "Wikipedia, citing the official Ashoka Chakra citation",
+  "story": {
+   "man": [
+    "From Cheki Ashmuji village in Kulgam, Kashmir. As a boy in the early 1990s he wove Kashmiri carpets for a few hundred rupees a month.",
+    "He joined the Territorial Army battalion of the JAK Light Infantry in 2004 and won the Sena Medal for gallantry twice."
+   ],
+   "stakes": [
+    "On 25 November 2018 his unit, with 34 Rashtriya Rifles, surrounded senior Lashkar-e-Taiba and Hizbul terrorists hiding in a house at Hirpora near Batagund, Shopian."
+   ],
+   "action": [
+    "Soon after midnight a fellow soldier was shot and fell near the garage of the house. Under fire, Lance Naik Nazir Wani went out and dragged the wounded soldier to safety.",
+    "Then he went into the house and killed the Lashkar district commander and another terrorist."
+   ],
+   "sacrifice": [
+    "Hit in the body and the head, he still shot and wounded a third terrorist before his comrades came in. He died in hospital.",
+    "He left behind his wife Mahajabeen, a teacher, and two sons."
+   ],
+   "legacy": [
+    "All six terrorists were killed. He was awarded the Ashoka Chakra on Republic Day 2019, the first ever from Kashmir."
+   ]
+  }
  },
  {
   "id": "rama-raghoba-rane",
@@ -579,14 +966,28 @@
   "place": "Rajouri sector",
   "lon": 74.31,
   "lat": 33.38,
-  "facts": [
-   "He was the first living recipient of the Param Vir Chakra.",
-   "In April 1948 he cleared roadblocks and minefields during the advance to capture Rajouri.",
-   "His work opened the way for advancing Indian tanks.",
-   "He was mentioned in dispatches five times in 28 years of service."
-  ],
   "source": "https://en.wikipedia.org/wiki/Rama_Raghoba_Rane",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 26 June 1918 in Chendia, Uttara Kannada, Karnataka, the son of a police constable. As a boy he was drawn to the freedom movement.",
+    "He joined the Bombay Sappers in 1940 as the best recruit of his batch. In Burma, he and his men stayed behind enemy lines to destroy key assets, then slipped past Japanese patrols across a river to rejoin their division."
+   ],
+   "stakes": [
+    "In April 1948 Indian troops were advancing to free Rajouri in Jammu and Kashmir. The road was blocked by mines, fallen trees and roadblocks covered by enemy guns, and the tanks could not move."
+   ],
+   "action": [
+    "On 8 April, as Second Lieutenant Rane's sappers began clearing a minefield, enemy mortar fire killed two of them and wounded five, including him. He kept working and had the minefield cleared by evening.",
+    "Then he worked through the night, and the next day for twelve hours straight, under artillery and mortar fire, clearing mines and making a diversion for the battalion.",
+    "On 10 April he cleared a roadblock of five big pine trees in the middle of mines and machine-gun fire. Where the enemy covered another roadblock from the hills, he drove a tank up to it and blasted it open with mines while sheltering behind the tank."
+   ],
+   "sacrifice": [
+    "Wounded in the first hours, he kept clearing the road for days under fire, so the tanks and infantry could keep moving. He survived."
+   ],
+   "legacy": [
+    "His work opened the way for the capture of Rajouri. He became the first living recipient of the Param Vir Chakra, and he died in 1994."
+   ]
+  }
  },
  {
   "id": "ramaswamy-parameswaran",
@@ -600,14 +1001,26 @@
   "place": "Sri Lanka",
   "lon": 80.0,
   "lat": 9.66,
-  "facts": [
-   "He served with the Indian Peace Keeping Force in Sri Lanka.",
-   "On 25 November 1987 his column was ambushed by militants late at night.",
-   "Shot in the chest, he seized an enemy rifle and neutralised the attacker.",
-   "He kept giving orders until he died. Five militants were killed."
-  ],
   "source": "https://en.wikipedia.org/wiki/Ramaswamy_Parameswaran",
-  "source_label": "Wikipedia, citing the official Param Vir Chakra citation"
+  "source_label": "Wikipedia, citing the official Param Vir Chakra citation",
+  "story": {
+   "man": [
+    "Born on 13 September 1946 in Mumbai. He was a major in the Mahar Regiment."
+   ],
+   "stakes": [
+    "In 1987 he was serving with the Indian Peace Keeping Force in Sri Lanka during the civil war there, on search and cordon operations against armed militants."
+   ],
+   "action": [
+    "On the night of 25 November 1987 his column was ambushed by militants.",
+    "Shot in the chest, he grabbed the rifle from one of the attackers and killed him."
+   ],
+   "sacrifice": [
+    "Mortally wounded, he kept giving orders to his men until he died. He was 41."
+   ],
+   "legacy": [
+    "Five militants were killed and their weapons were recovered. He was awarded the Param Vir Chakra."
+   ]
+  }
  },
  {
   "id": "mohan-nath-goswami",
@@ -621,13 +1034,27 @@
   "place": "Kupwara",
   "lon": 74.25,
   "lat": 34.53,
-  "facts": [
-   "He served with 9 PARA Special Forces.",
-   "On 3 September 2015 his team ran into four terrorists during an operation in Kupwara.",
-   "He was killed fighting them.",
-   "He was awarded the Ashoka Chakra posthumously."
-  ],
   "source": "https://en.wikipedia.org/wiki/Mohan_Nath_Goswami",
-  "source_label": "Wikipedia, citing the official Ashoka Chakra citation"
+  "source_label": "Wikipedia, citing the official Ashoka Chakra citation",
+  "story": {
+   "man": [
+    "From Lalkuan, Nainital, Uttarakhand. His father had served in the army. He volunteered for the Parachute Regiment in 2002, and had a young daughter, Bhumika.",
+    "In his last 11 days he took part in three operations in which ten terrorists were killed and one captured."
+   ],
+   "stakes": [
+    "On the night of 2 to 3 September 2015 he was part of an ambush in the Haphruda forest, Kupwara. Four terrorists walked into it, and two of his comrades were hit and pinned down."
+   ],
+   "action": [
+    "Knowing the risk, he and his buddy dashed forward to rescue them, and he helped kill one terrorist.",
+    "To save his three wounded comrades, he charged the others and drew their fire onto himself. Shot in the thigh, he kept going, killed one terrorist and wounded another.",
+    "Shot again in the stomach, he threw himself on the last terrorist and killed him at point-blank range."
+   ],
+   "sacrifice": [
+    "Then he died of his wounds. He had saved the lives of three wounded comrades."
+   ],
+   "legacy": [
+    "He was awarded the Ashoka Chakra. He was cremated with full military honours in his village."
+   ]
+  }
  }
 ]
