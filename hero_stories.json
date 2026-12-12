@@ -60,7 +60,13 @@
     "source": "Wikipedia, citing the official Param Vir Chakra citation",
     "url": "https://en.wikipedia.org/wiki/Vikram_Batra"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Captain Vikram Batra Portrait.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Captain_Vikram_Batra_Portrait.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "abdul-hamid",
@@ -107,7 +113,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Havildar Abdul Hamid.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Havildar_Abdul_Hamid.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "sandeep-unnikrishnan",
@@ -153,7 +165,15 @@
     "source": "Wikipedia, citing the official Ashoka Chakra citation",
     "url": "https://en.wikipedia.org/wiki/Sandeep_Unnikrishnan"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Smt. Dhan Laxmi receiving Ashoka Chakra awarded to her son Shri Sandeep Unnikrishnan (Posthumous) from the President, Smt. Pratibha Devisingh Patil, during the 60th Republic Day Parade-2009, in New Delhi on January 26, 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Smt._Dhan_Laxmi_receiving_Ashoka_Chakra_awarded_to_her_son_Shri_Sandeep_Unnikrishnan_(Posthumous)_from_the_President,_Smt._Pratibha_Devisingh_Patil,_during_the_60th_Republic_Day_Parade-2009,_in_New_Delhi_on_January_26,_2009.jpg",
+   "kind": "ceremony",
+   "credit": "Photo: Ministry of Defence (PIB) · GODL-India · Wikimedia Commons",
+   "caption": "His mother receives his Ashoka Chakra · Republic Day, 26 January 2009",
+   "width": 900
+  }
  },
  {
   "id": "shaitan-singh",
@@ -199,7 +219,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Major Shaitan Singh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Major_Shaitan_Singh.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "yogendra-singh-yadav",
@@ -245,7 +271,14 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Sub Maj & Hony Capt Yogendra Singh Yadav, PVC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sub_Maj_&_Hony_Capt_Yogendra_Singh_Yadav,_PVC.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons",
+   "width": 900
+  }
  },
  {
   "id": "nirmal-jit-singh-sekhon",
@@ -291,7 +324,13 @@
     "source": "Wikipedia: Indian Air Force",
     "url": "https://en.wikipedia.org/wiki/Indian_Air_Force"
    }
-  ]
+  ],
+  "photo": {
+   "file": "FO Nirmal Jit Singh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FO_Nirmal_Jit_Singh.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Air Force · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "hangpan-dada",
@@ -336,7 +375,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Hangpan Dada.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hangpan_Dada.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · CC BY 4.0 · Wikimedia Commons"
+  }
  },
  {
   "id": "somnath-sharma",
@@ -382,7 +427,13 @@
     "source": "Wikipedia, citing the official Param Vir Chakra citation",
     "url": "https://en.wikipedia.org/wiki/Somnath_Sharma"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Major Somnath Sharma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Major_Somnath_Sharma.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "arun-khetarpal",
@@ -427,7 +478,13 @@
     "source": "Wikipedia, citing the official Param Vir Chakra citation",
     "url": "https://en.wikipedia.org/wiki/Arun_Khetarpal"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Second Lieutenant Arun Khetarpal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Second_Lieutenant_Arun_Khetarpal.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "laishram-jyotin-singh",
@@ -460,7 +517,13 @@
     "His Ashoka Chakra citation says he saved ten of his colleagues by his courage and selflessness. He received it on 26 January 2011."
    ]
   },
-  "signature": []
+  "signature": [],
+  "photo": {
+   "file": "Laishram Jyotin Singh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Laishram_Jyotin_Singh.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "bana-singh",
@@ -504,7 +567,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Bana Singh PVC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bana_Singh_PVC.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Shiv Aroor · CC BY-SA 3.0 · Wikimedia Commons"
+  }
  },
  {
   "id": "jadunath-singh",
@@ -549,7 +618,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Naik Jadu Nath Singh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naik_Jadu_Nath_Singh.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "manoj-kumar-pandey",
@@ -610,7 +685,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Manoj Kumar Pandey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manoj_Kumar_Pandey.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "mukund-varadarajan",
@@ -655,7 +736,13 @@
     "source": "Wikipedia, citing the official Ashoka Chakra citation",
     "url": "https://en.wikipedia.org/wiki/Mukund_Varadarajan"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Mukund Varadarajan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mukund_Varadarajan.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "joginder-singh",
@@ -700,7 +787,13 @@
     "source": "Wikipedia, citing the official Param Vir Chakra citation",
     "url": "https://en.wikipedia.org/wiki/Joginder_Singh_(soldier)"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Subedar Joginder Singh Portrait.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Subedar_Joginder_Singh_Portrait.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "ardeshir-tarapore",
@@ -735,7 +828,13 @@
     "Under his command the regiment destroyed about 60 Pakistani tanks and lost 9. One account says Pakistani tanks held their fire during his cremation. He was awarded the Param Vir Chakra."
    ]
   },
-  "signature": []
+  "signature": [],
+  "photo": {
+   "file": "Lt Col A B Tarapore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lt_Col_A_B_Tarapore.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "sanjay-kumar",
@@ -780,7 +879,14 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Hony Capt Sanjay Kumar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hony_Capt_Sanjay_Kumar.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Gallantryinfo Awards · GODL-India · Wikimedia Commons",
+   "width": 900
+  }
  },
  {
   "id": "gajender-singh-bisht",
@@ -825,7 +931,15 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Smt. Vineeta Devi receiving Ashoka Chakra awarded to her husband Havildar Gajender Singh (Posthumous) from the President, Smt. Pratibha Devisingh Patil, during the 60th Republic Day Parade-2009, in New Delhi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Smt._Vineeta_Devi_receiving_Ashoka_Chakra_awarded_to_her_husband_Havildar_Gajender_Singh_(Posthumous)_from_the_President,_Smt._Pratibha_Devisingh_Patil,_during_the_60th_Republic_Day_Parade-2009,_in_New_Delhi.jpg",
+   "kind": "ceremony",
+   "credit": "Photo: Ministry of Defence (PIB) · GODL-India · Wikimedia Commons",
+   "caption": "His wife receives his Ashoka Chakra · Republic Day, 26 January 2009",
+   "width": 900
+  }
  },
  {
   "id": "dhan-singh-thapa",
@@ -878,7 +992,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Major Dhan Singh Thapa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Major_Dhan_Singh_Thapa.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "albert-ekka",
@@ -923,7 +1043,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Lance Naik Albert Ekka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lance_Naik_Albert_Ekka.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "jyoti-prakash-nirala",
@@ -966,7 +1092,13 @@
     "source": "Wikipedia: Garud Commando Force",
     "url": "https://en.wikipedia.org/wiki/Garud_Commando_Force"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Corporal Jyoti Prakash Nirala, Ashok Chakra, Indian Air Force.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Corporal_Jyoti_Prakash_Nirala,_Ashok_Chakra,_Indian_Air_Force.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Ministry of Defence (PIB) · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "piru-singh",
@@ -1012,7 +1144,13 @@
     "source": "Wikipedia, citing the official Param Vir Chakra citation",
     "url": "https://en.wikipedia.org/wiki/Piru_Singh"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Company Havildar Piru Singh Portrait.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Company_Havildar_Piru_Singh_Portrait.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "hoshiar-singh",
@@ -1056,7 +1194,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Major Hoshiar Singh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Major_Hoshiar_Singh.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "mohit-sharma",
@@ -1101,7 +1245,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Maj. Mohit Sharma (1 Para SF) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maj._Mohit_Sharma_(1_Para_SF)_(cropped).jpg",
+   "kind": "portrait",
+   "credit": "Photo: Sabarivinayak · CC BY-SA 4.0 · Wikimedia Commons"
+  }
  },
  {
   "id": "gurbachan-singh-salaria",
@@ -1146,7 +1296,13 @@
     "source": "Wikipedia, citing the official Param Vir Chakra citation",
     "url": "https://en.wikipedia.org/wiki/Gurbachan_Singh_Salaria"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Captain Gurbachan Singh Salaria.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Captain_Gurbachan_Singh_Salaria.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "karam-singh",
@@ -1192,7 +1348,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Lance Naik Karam Singh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lance_Naik_Karam_Singh.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "nazir-ahmad-wani",
@@ -1237,7 +1399,15 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "The President, Shri Ram Nath Kovind giving away the gallantry award Ashoka Chakra to 12974389N Lance Naik, Nazir Ahmad Wani, Bar to Sena Medal, the J&K Light Infantry, 34th Battalion the Rashtriya Rifles (Posthumously).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_President,_Shri_Ram_Nath_Kovind_giving_away_the_gallantry_award_Ashoka_Chakra_to_12974389N_Lance_Naik,_Nazir_Ahmad_Wani,_Bar_to_Sena_Medal,_the_J&K_Light_Infantry,_34th_Battalion_the_Rashtriya_Rifles_(Posthumously).jpg",
+   "kind": "ceremony",
+   "credit": "Photo: President's Secretariat (PIB) · GODL-India · Wikimedia Commons",
+   "caption": "The President presents his Ashoka Chakra (posthumous) · Republic Day, 26 January 2019",
+   "width": 900
+  }
  },
  {
   "id": "rama-raghoba-rane",
@@ -1273,7 +1443,13 @@
     "His work opened the way for the capture of Rajouri. He became the first living recipient of the Param Vir Chakra, and he died in 1994."
    ]
   },
-  "signature": []
+  "signature": [],
+  "photo": {
+   "file": "2nd Lt Rama Raghona Rane.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2nd_Lt_Rama_Raghona_Rane.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "ramaswamy-parameswaran",
@@ -1316,7 +1492,13 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Major R Parameshwaran.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Major_R_Parameshwaran.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  },
  {
   "id": "mohan-nath-goswami",
@@ -1361,6 +1543,12 @@
     "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
     "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
    }
-  ]
+  ],
+  "photo": {
+   "file": "Mohan Nath Goswami.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mohan_Nath_Goswami.jpg",
+   "kind": "portrait",
+   "credit": "Photo: Indian Army · GODL-India · Wikimedia Commons"
+  }
  }
 ]

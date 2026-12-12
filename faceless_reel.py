@@ -405,6 +405,12 @@ def build_faceless_reel(card, output_video, fmt=None, use_gemini=True, voice=Non
     if os.path.isdir(proj):
         shutil.rmtree(proj)
     shutil.copytree(STYLE_DIR, proj, ignore=shutil.ignore_patterns("data", "renders", "review", "example*"))
+    for l in lines:  # real photos (hero reels): copy into the project, the page loads them by "src"
+        sc = l.get("scene") or {}
+        if sc.get("type") == "photo":
+            src = sc.pop("file", None)
+            os.makedirs(os.path.join(proj, os.path.dirname(sc["src"])), exist_ok=True)
+            shutil.copyfile(src, os.path.join(proj, sc["src"]))
     script = {
         "title": card.get("headline", ""), "badge": card.get("badge") or ("SSB TIP" if card.get("card_type") == "SSBCard" else "DEFENCE UPDATE"),
         "format": fmt, "ticker": (card.get("headline", "") + ("  •  " + card.get("image_source", "").split("|")[0].strip() if hero else "")), "handle": "@ssb.connect",

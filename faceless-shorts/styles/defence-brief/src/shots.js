@@ -57,6 +57,48 @@ function signatureCard(sc, accent, lt) {
   if (sc.who && mp > 0) K.txt('\u2014 ' + String(sc.who).toUpperCase(), 540, below + (sc.meaning ? 64 : 0), 34, accent, 'center', mp);
 }
 
+/** the hero's real photo: "open" = the first seconds of the reel, "reveal" = the last (this was a real man) */
+function photoCard(sc, img, accent, lt, d) {
+  const reveal = sc.mode === 'reveal', iw = img.naturalWidth, ih = img.naturalHeight;
+  // blurred, darkened copy of the photo fills the screen behind the print
+  const cover = Math.max(W / iw, H / ih) * 1.15;
+  ctx.save(); ctx.filter = 'blur(28px) brightness(0.38) saturate(0.85)';
+  ctx.drawImage(img, (W - iw * cover) / 2, (H - ih * cover) / 2, iw * cover, ih * cover); ctx.restore();
+  const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(5,8,15,0.55)'); g.addColorStop(0.5, 'rgba(5,8,15,0.1)'); g.addColorStop(1, 'rgba(5,8,15,0.7)');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  // top line: what this is
+  const hp = eob(seg(lt, 0.05, 0.4));
+  if (reveal) {
+    const head = sc.kind === 'ceremony' ? 'THE NATION REMEMBERS' : 'A REAL MAN. A TRUE STORY.';
+    const f = K.fit(head, 980, 64, 1, 36);
+    K.txt(f.lines[0], 540, 238, f.size, K.P.white, 'center', hp);
+  } else {
+    ctx.save(); ctx.globalAlpha = hp; ctx.font = K.FONT(36); const label = 'REAL HERO · TRUE STORY', lw = ctx.measureText(label).width + 70;
+    ctx.translate(540, 235); ctx.scale(0.8 + 0.2 * hp, 0.8 + 0.2 * hp); ctx.beginPath(); ctx.roundRect(-lw / 2, -36, lw, 72, 36); ctx.fillStyle = accent; ctx.fill();
+    K.txt(label, 0, 2, 36, K.P.ink); ctx.restore();
+  }
+  // the print: white border, drops in with a small tilt that settles, slow push inside the frame
+  const maxW = 800, maxH = 700, k = Math.min(maxW / iw, maxH / ih, 3.4), pw = iw * k, ph = ih * k, cy = 330 + maxH / 2;
+  const p = eob(seg(lt, 0, 0.55)), tilt = (reveal ? 1 : -1) * 0.035 * (1 - eo(seg(lt, 0, 1.2)));
+  ctx.save(); ctx.translate(540, cy); ctx.rotate(tilt); ctx.scale(lerp(1.12, 1, p), lerp(1.12, 1, p)); ctx.globalAlpha = clamp(p * 1.5);
+  ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 14;
+  ctx.fillStyle = '#F4F1EA'; ctx.fillRect(-pw / 2 - 16, -ph / 2 - 16, pw + 32, ph + 32); ctx.shadowColor = 'transparent';
+  ctx.beginPath(); ctx.rect(-pw / 2, -ph / 2, pw, ph); ctx.clip();
+  const push = 1 + 0.07 * eio(clamp(lt / Math.max(1, d || 3)));
+  ctx.imageSmoothingQuality = 'high'; ctx.drawImage(img, -pw * push / 2, -ph * push / 2, pw * push, ph * push);
+  ctx.restore();
+  // name, unit / ceremony caption, award
+  const q = eo(seg(lt, 0.35, 0.8)), y0 = cy + ph / 2 + 80;
+  const nf = K.fit(String(sc.name || '').toUpperCase(), 980, 64, 1, 40); K.txt(nf.lines[0], 540, y0, nf.size, K.P.white, 'center', q);
+  const sub = reveal && sc.caption ? sc.caption : sc.unit;
+  if (sub) { const uf = K.fit(String(sub), 960, 36, 2, 26); uf.lines.forEach((l, j) => K.txt(l, 540, y0 + 62 + j * uf.size * 1.2, uf.size, accent, 'center', q)); }
+  const aw = String(sc.award || '').toUpperCase() + (sc.posthumous ? ' (POSTHUMOUS)' : '') + (reveal ? '' : '  ·  ' + String(sc.date || '').toUpperCase());
+  if (!(reveal && sc.caption)) K.txt(aw, 540, y0 + 118, 30, 'rgba(255,255,255,0.8)', 'center', q);
+  // credits, small, above the ticker
+  if (reveal && sc.source) K.txt(String(sc.source).toUpperCase(), 540, 1680, 24, K.P.dim, 'center', q);
+  if (sc.credit) K.txt(String(sc.credit), 540, 1718, 24, 'rgba(255,255,255,0.7)', 'center', q);
+}
+
 export function buildShots(script = {}) {
   const S = [], CUES = [];
   const cue = (t, type, o = {}) => CUES.push({ t: +Math.max(0, t).toFixed(3), type, ...o });
@@ -152,6 +194,19 @@ export function buildShots(script = {}) {
     } else if (sc.type === 'fact') {
       S.push({ id: `F${i}`, at, zoom: 0.05, note: 'fact', draw(lt) { K.backdrop(lt, accent, seed); K.factCard(sc.label, sc.text, accent, cont ? lt + 9 : lt, sc.motif || 'ridge', seed); } });
       if (!cont) cue(at, 'whoosh');
+    } else if (sc.type === 'photo') {
+      const img = (window.IMG || {})[sc.src];
+      if (img) {
+        S.push({ id: `I${i}`, at, zoom: 0.02, cam: [540, 650], note: `photo ${sc.mode}`, draw(lt, d) { photoCard(sc, img, accent, cont ? lt + 3 : lt, d); } });
+      } else if (sc.mode === 'reveal') {  // the photo did not load: plain outro
+        S.push({ id: `O${i}`, at, zoom: 0.03, note: 'outro', draw(lt) { K.backdrop(lt, accent, seed); K.outroCard(sc.handle || HUD.handle, 'Jai Hind', accent, cont ? lt + 3 : lt); if (sc.source) K.txt(String(sc.source).toUpperCase(), 540, 1130, 26, K.P.dim); } });
+      } else {
+        S.push({ id: `R${i}`, at, zoom: 0.05, note: 'hero plate', draw(lt) { K.backdrop(lt, accent, seed); K.heroPlate(sc, accent, cont ? lt + 3 : lt); } });
+      }
+      if (!cont) {
+        if (sc.mode === 'reveal') { cue(at, 'drum', { gain: 0.7 }); cue(at + 0.3, 'horn', { gain: 0.7 }); cue(at + 1.2, 'sparkle', { gain: 0.5 }); }
+        else { cue(at, 'drum', { gain: 0.9 }); cue(at + 0.05, 'whoosh'); cue(at + 0.5, 'drum', { gain: 0.7 }); }
+      }
     } else if (sc.type === 'outro') {
       S.push({ id: `O${i}`, at, zoom: 0.03, note: 'outro', draw(lt) { K.backdrop(lt, accent, seed); K.outroCard(sc.handle || HUD.handle, sc.line, accent, cont ? lt + 3 : lt); if (sc.source) K.txt(String(sc.source).toUpperCase(), 540, 1130, 26, K.P.dim); } });
       if (!cont) cue(at, 'sparkle', { gain: 0.6 });

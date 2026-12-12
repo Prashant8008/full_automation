@@ -10,11 +10,18 @@ Every sentence can be checked at "source". The reel and caption may only use tho
 a Hinglish story, and a script that adds a number or a quote that is not in the story, or leaves a part out, is
 rejected (the template script is used instead).
 
+Each hero also has a "photo": a free-to-use picture on Wikimedia Commons (Indian Army / PIB photos under GODL-India,
+or Creative Commons), with its credit. The reel opens on his real photo and ends on it; hero_photo_path() downloads it
+once into assets/hero_photos/ (python hero_stories.py --photos fetches all 30). Without the photo the reel keeps its
+cartoon opening.
+
 hero-story-log.json records who was posted, so nobody repeats until the whole list has been used.
 """
 import json
 import os
 import re
+import urllib.parse
+import urllib.request
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 HEROES_PATH = os.path.join(ROOT, "hero_stories.json")
@@ -260,6 +267,41 @@ def template_caption(h):
         parts.pop(acts[-1] if len(acts) > 1 else 1)
 
 
+PHOTO_DIR = os.path.join(ROOT, "assets", "hero_photos")
+
+
+def hero_photo_path(h, download=True):
+    """Local copy of the hero's photo (downloaded from Wikimedia Commons the first time), or None."""
+    p = h.get("photo")
+    if not p or os.environ.get("HERO_PHOTOS", "on").lower() in ("off", "0", "no", "false"):
+        return None
+    dst = os.path.join(PHOTO_DIR, h["id"] + ".jpg")
+    if os.path.exists(dst) and os.path.getsize(dst) > 2000:
+        return dst
+    if not download:
+        return None
+    url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(p["file"].replace(" ", "_")) \
+        + (f"?width={p['width']}" if p.get("width") else "")
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "HeroReels/1.0 (educational short videos; python-urllib)"})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            data = r.read()
+        if not data.startswith(b"\xff\xd8"):
+            raise ValueError("not a JPEG")
+        os.makedirs(PHOTO_DIR, exist_ok=True)
+        with open(dst, "wb") as f:
+            f.write(data)
+        return dst
+    except Exception as e:
+        print(f"  ⚠️ Photo of {h['name']} not downloaded ({e}): the reel keeps the cartoon opening")
+        return None
+
+
+def photo_credit(h):
+    p = h.get("photo")
+    return p["credit"] if p else ""
+
+
 def build_hero_post(hero_id, num, make_call=None):
     """Returns (caption, card_data) for post `num`. make_call(system, user) -> text is the Gemini helper from
     generate_instagram_posts (None = template only)."""
@@ -293,6 +335,12 @@ def build_hero_post(hero_id, num, make_call=None):
     caption = caption or template_caption(h)
     if "@ssb.connect" not in caption:
         caption += "\n\nFollow @ssb.connect for daily SSB prep & defence updates."
+    if h.get("photo") and photo_credit(h) not in caption:  # credit the photo under the source line (the video shows it too)
+        cl = caption.split("\n")
+        at = next((i + 1 for i, x in enumerate(cl) if x.startswith("Source:")), len(cl))
+        with_credit = "\n".join(cl[:at] + ["📷 " + photo_credit(h)] + cl[at:])
+        if len(with_credit) <= 2200:
+            caption = with_credit
     card = {
         "card_type": "HeroCard",
         "badge": "BRAVEHEART",
@@ -355,6 +403,13 @@ def hero_scene_lines(card):
     masked = bool(re.search(r"terror|insurgen|militant|ambush", h["conflict"] + " " + " ".join(h["facts"]), re.I))
     last_sac = max((i for i, k in enumerate(h["fact_kind"]) if k == "sacrifice"), default=-1)
     out, prev_fact, prev_act = [], None, None
+    photo = hero_photo_path(h)
+    pmeta = h.get("photo") or {}
+
+    def photo_scene(mode):
+        return {"type": "photo", "mode": mode, "src": f"photo/{h['id']}.jpg", "file": photo, "kind": pmeta.get("kind", "portrait"),
+                "name": h["name"], "unit": h["unit"], "award": h["award"], "posthumous": h["posthumous"], "date": h["date"],
+                "conflict": h["conflict"], "caption": pmeta.get("caption", ""), "credit": pmeta.get("credit", "")}
 
     def story(text, act, **kw):
         return {"type": "story", "setting": kw.pop("setting", setting), "action": act, "night": setting != "plains", "text": text,
@@ -363,7 +418,10 @@ def hero_scene_lines(card):
     for l in lines:
         b, sc, strip = l["beat"], None, None
         if b == "intro":
-            sc = {"type": "hero", "name": h["name"], "unit": h["unit"], "date": h["date"]}
+            if photo and pmeta.get("kind") == "portrait":  # open on the real man
+                sc = photo_scene("open")
+            else:
+                sc = {"type": "hero", "name": h["name"], "unit": h["unit"], "date": h["date"]}
         elif b == "place":
             if h.get("lon") is not None:
                 sc = {"type": "map", "pins": [{"name": h["place"].split(",")[0][:22], "lon": h["lon"], "lat": h["lat"], "kind": "site"}],
@@ -418,7 +476,10 @@ def hero_scene_lines(card):
         elif b == "award":
             sc = {"type": "medal", "award": h["award"], "posthumous": h["posthumous"]}
         elif b == "cta":
-            sc = {"type": "outro", "line": "Jai Hind", "handle": "@ssb.connect", "source": "Source: " + h["source_label"]}
+            if photo:  # end on him again: this was a real man
+                sc = {**photo_scene("reveal"), "handle": "@ssb.connect", "source": "Source: " + h["source_label"]}
+            else:
+                sc = {"type": "outro", "line": "Jai Hind", "handle": "@ssb.connect", "source": "Source: " + h["source_label"]}
         if sc and sc.get("type") == "story":
             prev_act = sc["action"]
         o = {"text": l["text"]}
@@ -428,3 +489,10 @@ def hero_scene_lines(card):
             o["strip"] = strip
         out.append(o)
     return out
+
+
+if __name__ == "__main__":
+    import sys
+    if "--photos" in sys.argv:  # download every hero's photo into assets/hero_photos/
+        for h in load_heroes():
+            print(("✅ " if hero_photo_path(h) else "❌ ") + h["name"])

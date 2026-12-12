@@ -36,6 +36,10 @@ function draw(t) {
     await document.fonts.load('900 100px Inter'); 
     const script = await (await fetch('script.json', { cache: 'no-store' })).json();
     await loadTiming();
+    // real photos (hero reels) are loaded before the first frame
+    const IMG = (window.IMG = {});
+    const srcs = [...new Set(script.lines.map((l) => l.scene && l.scene.type === 'photo' && l.scene.src).filter(Boolean))];
+    await Promise.all(srcs.map((src) => new Promise((res) => { const im = new Image(); im.onload = () => { IMG[src] = im; res(); }; im.onerror = () => res(); im.src = src; })));
     buildCaptions(script);
     const { shots, cues } = buildShots(script);
     shots.sort((a, b) => a.at - b.at);
