@@ -35,7 +35,32 @@
    "legacy": [
     "Point 4875 is now called Batra Top. He was awarded the Param Vir Chakra on 15 August 1999, and his father received it from the President."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "words",
+    "text": "Either I will come back after hoisting the Tricolour, or I will come back wrapped in it, but I will be back for sure.",
+    "place": "man",
+    "source": "Widely reported, e.g. Asian Age book excerpt (2018)",
+    "url": "https://www.asianage.com/books/290718/ill-either-come-back-after-raising-the-indian-flag-in-victory-or-return-wrapped-in-it.html"
+   },
+   {
+    "kind": "radio",
+    "text": "Yeh Dil Maange More!",
+    "meaning": "This heart wants more!",
+    "in_fact": "Yeh Dil Maange More",
+    "source": "Wikipedia, citing the official Param Vir Chakra citation",
+    "url": "https://en.wikipedia.org/wiki/Vikram_Batra"
+   },
+   {
+    "kind": "war_cry",
+    "text": "Durga Mata Ki Jai!",
+    "meaning": "Victory to Mother Durga",
+    "in_fact": "Durga Mata ki Jai",
+    "source": "Wikipedia, citing the official Param Vir Chakra citation",
+    "url": "https://en.wikipedia.org/wiki/Vikram_Batra"
+   }
+  ]
  },
  {
   "id": "abdul-hamid",
@@ -72,7 +97,17 @@
    "legacy": [
     "His stand helped beat back the attack, and the Battle of Asal Uttar became a decisive Indian victory. His grave is at Asal Uttar, where a fair is held every year in his memory."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "The Grenadiers",
+    "text": "Sarvada Shaktishali!",
+    "meaning": "Always strong",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "sandeep-unnikrishnan",
@@ -109,7 +144,16 @@
    "legacy": [
     "NSG commandos later killed all four terrorists he had cornered. Thousands lined the streets of Bengaluru at his funeral, chanting 'Sandeep Unnikrishnan Amar Rahe'. A road in Bengaluru carries his name."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "last_words",
+    "text": "Don't come up, I will handle them.",
+    "in_fact": "Don't come up, I will handle them",
+    "source": "Wikipedia, citing the official Ashoka Chakra citation",
+    "url": "https://en.wikipedia.org/wiki/Sandeep_Unnikrishnan"
+   }
+  ]
  },
  {
   "id": "shaitan-singh",
@@ -145,7 +189,17 @@
    "legacy": [
     "His company fought almost to the last man: 114 of 124 were killed. The official citation says that for every man lost, the enemy lost four or five."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "Kumaon Regiment",
+    "text": "Kalika Mata Ki Jai!",
+    "meaning": "Victory to Goddess Kali",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "yogendra-singh-yadav",
@@ -181,7 +235,17 @@
    "legacy": [
     "At 19, he is the youngest ever recipient of the Param Vir Chakra. He donated his Kaun Banega Crorepati winnings of 25 lakh rupees to the Army welfare fund."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "The Grenadiers",
+    "text": "Sarvada Shaktishali!",
+    "meaning": "Always strong",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "nirmal-jit-singh-sekhon",
@@ -217,7 +281,17 @@
    "legacy": [
     "He is the only Air Force officer ever awarded the Param Vir Chakra. Even the Pakistani pilot who shot him down later praised his skill."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "motto",
+    "regiment": "Indian Air Force",
+    "text": "Nabhah Sprisham Deeptam",
+    "meaning": "Touch the sky with glory",
+    "source": "Wikipedia: Indian Air Force",
+    "url": "https://en.wikipedia.org/wiki/Indian_Air_Force"
+   }
+  ]
  },
  {
   "id": "hangpan-dada",
@@ -252,7 +326,17 @@
    "legacy": [
     "He was awarded the Ashoka Chakra in 2017. The Assam Regimental Centre named its headquarters office after him, and a bridge in Arunachal Pradesh carries his name."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "Assam Regiment",
+    "text": "Rhino Charge!",
+    "meaning": "The Assam Regiment's war cry",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "somnath-sharma",
@@ -289,7 +373,16 @@
    "legacy": [
     "Their stand cost the raiders about 200 men and stopped their advance, which gave India time to fly troops into Srinagar and save the city and the airfield. He was the first ever recipient of the Param Vir Chakra."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "radio",
+    "text": "I shall not withdraw an inch but will fight to our last man and our last round.",
+    "in_fact": "I shall not withdraw an inch but will fight to our last man and our last round",
+    "source": "Wikipedia, citing the official Param Vir Chakra citation",
+    "url": "https://en.wikipedia.org/wiki/Somnath_Sharma"
+   }
+  ]
  },
  {
   "id": "arun-khetarpal",
@@ -325,7 +418,16 @@
    "legacy": [
     "The official citation says not one enemy tank got through. He was awarded the Param Vir Chakra, and his tank Famagusta is on display in India today."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "radio",
+    "text": "No, Sir, I will not abandon my tank. My main gun is still working.",
+    "in_fact": "No, Sir, I will not abandon my tank. My main gun is still working",
+    "source": "Wikipedia, citing the official Param Vir Chakra citation",
+    "url": "https://en.wikipedia.org/wiki/Arun_Khetarpal"
+   }
+  ]
  },
  {
   "id": "laishram-jyotin-singh",
@@ -357,7 +459,8 @@
    "legacy": [
     "His Ashoka Chakra citation says he saved ten of his colleagues by his courage and selflessness. He received it on 26 January 2011."
    ]
-  }
+  },
+  "signature": []
  },
  {
   "id": "bana-singh",
@@ -391,7 +494,17 @@
    "legacy": [
     "The peak is now called Bana Post in his honour. During the Kargil War he was the only Param Vir Chakra recipient still serving."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "JAK Light Infantry",
+    "text": "Bharat Mata Ki Jai!",
+    "meaning": "Victory to Mother India",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "jadunath-singh",
@@ -426,7 +539,17 @@
    "legacy": [
     "His stand held the post long enough for reinforcements to arrive and save Naushahra. He was awarded the Param Vir Chakra."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "Rajput Regiment",
+    "text": "Bol Bajrang Bali Ki Jai!",
+    "meaning": "Say victory to Lord Hanuman",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "manoj-kumar-pandey",
@@ -462,7 +585,32 @@
    "legacy": [
     "His charge gave the companies the firm base that led to the capture of Khalubar. He won the Param Vir Chakra, exactly as he had told the SSB board he wanted to."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "words",
+    "text": "I want to win the Param Vir Chakra.",
+    "place": "man",
+    "in_fact": "I want to win the Param Vir Chakra",
+    "source": "Wikipedia, citing the official Param Vir Chakra citation",
+    "url": "https://en.wikipedia.org/wiki/Manoj_Kumar_Pandey"
+   },
+   {
+    "kind": "diary",
+    "text": "If death strikes before I prove my blood, I swear I will kill death.",
+    "place": "stakes",
+    "source": "His diary, widely reported, e.g. The Hitavada (2023)",
+    "url": "https://www.thehitavada.com/Encyc/2023/11/12/-I-will-kill-death-.html"
+   },
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "11 Gorkha Rifles",
+    "text": "Jai Maa Kali, Ayo Gorkhali!",
+    "meaning": "Hail Mother Kali, the Gorkhas are here",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "mukund-varadarajan",
@@ -498,7 +646,16 @@
    "legacy": [
     "He was awarded the Ashoka Chakra, which his wife Indhu received from the President on 26 January 2015."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "last_words",
+    "text": "And I got hit too. I can't believe it.",
+    "in_fact": "And I got hit too. I can't believe it",
+    "source": "Wikipedia, citing the official Ashoka Chakra citation",
+    "url": "https://en.wikipedia.org/wiki/Mukund_Varadarajan"
+   }
+  ]
  },
  {
   "id": "joginder-singh",
@@ -533,7 +690,17 @@
    "legacy": [
     "Twenty men had stood against waves of hundreds. He was awarded the Param Vir Chakra."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "war_cry",
+    "text": "Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh!",
+    "meaning": "The Khalsa belongs to God, victory belongs to God",
+    "in_fact": "Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh",
+    "source": "Wikipedia, citing the official Param Vir Chakra citation",
+    "url": "https://en.wikipedia.org/wiki/Joginder_Singh_(soldier)"
+   }
+  ]
  },
  {
   "id": "ardeshir-tarapore",
@@ -567,7 +734,8 @@
    "legacy": [
     "Under his command the regiment destroyed about 60 Pakistani tanks and lost 9. One account says Pakistani tanks held their fire during his cremation. He was awarded the Param Vir Chakra."
    ]
-  }
+  },
+  "signature": []
  },
  {
   "id": "sanjay-kumar",
@@ -602,7 +770,17 @@
    "legacy": [
     "He received the Param Vir Chakra on Independence Day 1999, the taxi driver the army had turned away three times."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "JAK Rifles",
+    "text": "Durga Mata Ki Jai!",
+    "meaning": "Victory to Mother Durga",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "gajender-singh-bisht",
@@ -637,7 +815,17 @@
    "legacy": [
     "His push gave his team the dominating position they needed in the building. He was awarded the Ashoka Chakra on Republic Day 2009."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "Parachute Regiment",
+    "text": "Balidan Param Dharma!",
+    "meaning": "Sacrifice is the supreme duty",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "dhan-singh-thapa",
@@ -673,7 +861,24 @@
    "legacy": [
     "He was released after the war and awarded the Param Vir Chakra. He lived until 2005."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "words",
+    "text": "Dig fast and dig deep.",
+    "in_fact": "dig fast and dig deep",
+    "source": "Wikipedia, citing the official Param Vir Chakra citation",
+    "url": "https://en.wikipedia.org/wiki/Dhan_Singh_Thapa"
+   },
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "8 Gorkha Rifles",
+    "text": "Jai Maa Kali, Ayo Gorkhali!",
+    "meaning": "Hail Mother Kali, the Gorkhas are here",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "albert-ekka",
@@ -708,7 +913,17 @@
    "legacy": [
     "He was awarded the Param Vir Chakra. A major crossing in Ranchi is named Albert Ekka Chowk, with his statue, and a block in Gumla district carries his name."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "Brigade of the Guards",
+    "text": "Garud Ka Hun Bol Pyare!",
+    "meaning": "I am the son of Garuda, say it, friend",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "jyoti-prakash-nirala",
@@ -741,7 +956,17 @@
    "legacy": [
     "All six terrorists were killed, including the local Lashkar-e-Taiba leadership and a nephew of Zaki-ur-Rehman Lakhvi, a planner of the Mumbai attacks. He became the first airman awarded the Ashoka Chakra for ground combat."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "motto",
+    "regiment": "Garud Commando Force",
+    "text": "Prahaar Se Suraksha",
+    "meaning": "Defence by offence",
+    "source": "Wikipedia: Garud Commando Force",
+    "url": "https://en.wikipedia.org/wiki/Garud_Commando_Force"
+   }
+  ]
  },
  {
   "id": "piru-singh",
@@ -777,7 +1002,17 @@
    "legacy": [
     "He was awarded the Param Vir Chakra for fighting on alone after his whole company had fallen."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "war_cry",
+    "text": "Raja Ramchandra Ki Jai!",
+    "meaning": "Victory to Lord Rama",
+    "in_fact": "Raja Ramchandra Ki Jai",
+    "source": "Wikipedia, citing the official Param Vir Chakra citation",
+    "url": "https://en.wikipedia.org/wiki/Piru_Singh"
+   }
+  ]
  },
  {
   "id": "hoshiar-singh",
@@ -811,7 +1046,17 @@
    "legacy": [
     "He survived and was awarded the Param Vir Chakra. Back home he encouraged many young men from his village to join the forces, and two of his sons became officers in the Grenadiers."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "The Grenadiers",
+    "text": "Sarvada Shaktishali!",
+    "meaning": "Always strong",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "mohit-sharma",
@@ -846,7 +1091,17 @@
    "legacy": [
     "He was awarded the Ashoka Chakra on 26 January 2010."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "Parachute Regiment",
+    "text": "Balidan Param Dharma!",
+    "meaning": "Sacrifice is the supreme duty",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "gurbachan-singh-salaria",
@@ -881,7 +1136,17 @@
    "legacy": [
     "He is the only UN peacekeeper ever to receive the Param Vir Chakra, and the first NDA graduate to win it."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "war_cry",
+    "text": "Ayo Gorkhali!",
+    "meaning": "The Gorkhas are here!",
+    "in_fact": "Ayo Gorkhali",
+    "source": "Wikipedia, citing the official Param Vir Chakra citation",
+    "url": "https://en.wikipedia.org/wiki/Gurbachan_Singh_Salaria"
+   }
+  ]
  },
  {
   "id": "karam-singh",
@@ -917,7 +1182,17 @@
    "legacy": [
     "He was awarded the Param Vir Chakra and retired as an honorary captain. He died in 1993."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "Sikh Regiment",
+    "text": "Bole So Nihal, Sat Sri Akal!",
+    "meaning": "Blessed is the one who says God is the eternal truth",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "nazir-ahmad-wani",
@@ -952,7 +1227,17 @@
    "legacy": [
     "All six terrorists were killed. He was awarded the Ashoka Chakra on Republic Day 2019, the first ever from Kashmir."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "JAK Light Infantry",
+    "text": "Bharat Mata Ki Jai!",
+    "meaning": "Victory to Mother India",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "rama-raghoba-rane",
@@ -987,7 +1272,8 @@
    "legacy": [
     "His work opened the way for the capture of Rajouri. He became the first living recipient of the Param Vir Chakra, and he died in 1994."
    ]
-  }
+  },
+  "signature": []
  },
  {
   "id": "ramaswamy-parameswaran",
@@ -1020,7 +1306,17 @@
    "legacy": [
     "Five militants were killed and their weapons were recovered. He was awarded the Param Vir Chakra."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "Mahar Regiment",
+    "text": "Bolo Hindustan Ki Jai!",
+    "meaning": "Say victory to India",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  },
  {
   "id": "mohan-nath-goswami",
@@ -1055,6 +1351,16 @@
    "legacy": [
     "He was awarded the Ashoka Chakra. He was cremated with full military honours in his village."
    ]
-  }
+  },
+  "signature": [
+   {
+    "kind": "regiment_war_cry",
+    "regiment": "Parachute Regiment",
+    "text": "Balidan Param Dharma!",
+    "meaning": "Sacrifice is the supreme duty",
+    "source": "Wikipedia: Infantry of the Indian Army (regimental war cries)",
+    "url": "https://en.wikipedia.org/wiki/Infantry_of_the_Indian_Army"
+   }
+  ]
  }
 ]

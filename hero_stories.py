@@ -19,7 +19,7 @@ import re
 ROOT = os.path.dirname(os.path.abspath(__file__))
 HEROES_PATH = os.path.join(ROOT, "hero_stories.json")
 HERO_LOG_PATH = "hero-story-log.json"
-BEATS = {"intro", "place", "fact", "bridge", "award", "cta"}
+BEATS = {"intro", "place", "fact", "bridge", "signature", "award", "cta"}
 KINDS = ["man", "stakes", "action", "sacrifice", "legacy"]
 
 
@@ -29,7 +29,46 @@ def load_heroes():
     for h in heroes:  # flat, numbered list of story sentences + the part each belongs to
         h["facts"] = [f for k in KINDS for f in h["story"].get(k, [])]
         h["fact_kind"] = [k for k in KINDS for _ in h["story"].get(k, [])]
+        h.setdefault("signature", [])
     return heroes
+
+
+# ───────────────────────── signature lines ─────────────────────────
+# Each hero's recorded words (war cry he shouted, radio call, last words, diary) or, where none is recorded, his
+# regiment's war cry. Every line carries its source; words he said are also inside his story sentences.
+SIG_LABEL = {"war_cry": "HIS WAR CRY", "radio": "ON THE RADIO", "last_words": "HIS LAST WORDS", "words": "IN HIS WORDS",
+             "diary": "FROM HIS DIARY"}
+SIG_SAY = {"war_cry": 'Aur goonja unka naara: "{t}"', "radio": 'Radio par unki awaaz goonji: "{t}"',
+           "last_words": 'Unke aakhri shabd the: "{t}"', "words": 'Unhone kaha tha: "{t}"', "diary": 'Unki diary mein likha tha: "{t}"',
+           "regiment_war_cry": 'Unki regiment, {r}, ka war cry: "{t}"', "motto": '{r} ka motto: "{t}"'}
+
+
+def sig_label(s):
+    if s["kind"] == "regiment_war_cry":
+        return f"{s.get('regiment', 'REGIMENT')} WAR CRY".upper()
+    if s["kind"] == "motto":
+        return f"{s.get('regiment', '')} MOTTO".strip().upper()
+    return SIG_LABEL.get(s["kind"], "IN HIS WORDS")
+
+
+def sig_after(h, s):
+    """Index of the story sentence the line belongs after."""
+    last = lambda kind: max((i for i, k in enumerate(h["fact_kind"]) if k == kind), default=0)
+    if s.get("in_fact"):
+        n = _norm(s["in_fact"])
+        hit = next((i for i, f in enumerate(h["facts"]) if n in _norm(f)), None)
+        if hit is not None:
+            return hit
+    if s.get("place") in KINDS:
+        return last(s["place"])
+    return last("stakes")  # a regiment's war cry: just before the fight begins
+
+
+def sig_line(h, k):
+    s = h["signature"][k]
+    if s.get("in_fact"):  # his words were just told in the story: echo them, loud and alone
+        return f'"{s["text"]}"'
+    return SIG_SAY.get(s["kind"], '"{t}"').format(t=s["text"], r=s.get("regiment", ""))
 
 
 def get_hero(hero_id):
@@ -84,6 +123,9 @@ def template_lines(h):
         if kind == "sacrifice" and h["fact_kind"][i - 1] != "sacrifice":
             lines.append({"beat": "bridge", "text": "Aur phir aaya woh pal." if h["posthumous"] else "Lekin is jeet ki keemat bhari thi."})
         lines.append({"beat": "fact", "fact": i, "text": fact})
+        for k, sg in enumerate(h["signature"]):
+            if sig_after(h, sg) == i:
+                lines.append({"beat": "signature", "sig": k, "text": sig_line(h, k)})
     lines.append({"beat": "award", "text": f"Is adamya saahas ke liye unhe {h['award']} se sammanit kiya gaya{', maranoparant' if h['posthumous'] else ''}."})
     lines.append({"beat": "cta", "text": "Aise veeron ki sachchi kahaniyon ke liye follow kijiye SSB Connect. Jai Hind!"})
     return lines
@@ -100,17 +142,24 @@ Language: warm, serious, conversational Hinglish in Roman script (Hindi flow, mi
 STORY (numbered sentences, in five parts):
 {facts}
 
+SIGNATURE LINES (the most important moments of the reel; his own recorded words, or his regiment's war cry):
+{signatures}
+
 RULES:
 - Use ONLY the story sentences above. Do not add any number, name, place, date, weapon, quote, feeling he "must have
   felt", or detail that is not in them. No exaggeration, no invented dialogue.
 - Retell EVERY numbered sentence, in order. A long sentence may take two lines.
 - Words he actually said (in quotes above) stay in their original words, inside double quotes.
+- Every SIGNATURE LINE appears exactly once as its own "signature" line, right after the story sentence named
+  for it, with the words exactly as given inside double quotes (do not translate them). Introduce it in a few words
+  ("Radio par unki awaaz goonji:", "Unke aakhri shabd the:", "Unki regiment ka war cry:"), then the line itself.
 - Never mock or insult anyone. No em-dashes.
 
 Each line has a "beat":
 - "intro": the first line, a hook that makes people stay (drawn only from the story, e.g. his age and what he faced)
 - "place": when and where, and the war or operation
 - "fact": retells one numbered sentence; give its number in "fact"
+- "signature": one SIGNATURE LINE; give its number in "sig"
 - "bridge": at most 3 short lines with no new facts and no numbers, to build tension before the sacrifice
   (e.g. "Aur phir aaya woh pal...")
 - "award": the award   - "cta": the last line: follow SSB Connect for more true stories, end with Jai Hind
@@ -118,10 +167,11 @@ On "fact" lines also give "action": what the cartoon soldier does on screen, one
 march, climb, crawl, charge, fire, defend, grenade, wounded, rescue, tanks, jet, salute (salute only for his death).
 
 Also write an Instagram caption in Hinglish (under 1,800 characters): a hook line in caps, a line starting with 📍 and
-the place, then the story in 6-10 short lines covering who he was, the odds, what he did and his sacrifice, the line
+the place, then the story in 6-10 short lines covering who he was, the odds, what he did and his sacrifice, his
+signature line(s) in double quotes, the line
 "Source: {source_label}", the line "Follow @ssb.connect for daily SSB prep & defence updates.", then 6-8 hashtags.
 
-Return ONLY JSON: {{"lines":[{{"beat":"intro","text":"..."}},{{"beat":"fact","fact":0,"action":"march","text":"..."}}],"caption":"..."}}
+Return ONLY JSON: {{"lines":[{{"beat":"intro","text":"..."}},{{"beat":"fact","fact":0,"action":"march","text":"..."}},{{"beat":"signature","sig":0,"text":"..."}}],"caption":"..."}}
 
 Name: {name} | Rank: {rank} | Unit: {unit} | Award: {award}{posthumous}
 Date: {date} | Conflict: {conflict} | Place: {place}"""
@@ -142,7 +192,7 @@ def _norm(s):
 def validate_lines(lines, h):
     if not isinstance(lines, list) or not 10 <= len(lines) <= 32:
         return None
-    story = " ".join(h["facts"])
+    story = " ".join(h["facts"] + [sg["text"] for sg in h["signature"]])
     allowed = _numbers(" ".join([h["date"], h["unit"], h["place"], h["conflict"], h["name"], story]))
     out, seen, bridges = [], [], 0
     for l in lines:
@@ -160,6 +210,13 @@ def validate_lines(lines, h):
             o["action"] = l["action"]
         if l["beat"] == "bridge":
             bridges += 1
+        if l["beat"] == "signature":
+            try:
+                o["sig"] = int(l.get("sig"))
+                assert 0 <= o["sig"] < len(h["signature"]) and _norm(h["signature"][o["sig"]]["text"]) in _norm(text)
+            except Exception:
+                print(f"  Hero script: signature line wrong ({text}): using the template script")
+                return None
         if l["beat"] == "fact":
             try:
                 o["fact"] = int(l.get("fact"))
@@ -170,11 +227,15 @@ def validate_lines(lines, h):
         out.append(o)
     if out[0]["beat"] != "intro" or out[-1]["beat"] != "cta" or bridges > 3:
         return None
+    sigs = sorted(o["sig"] for o in out if o["beat"] == "signature")
+    if sigs != list(range(len(h["signature"]))):
+        print("  Hero script: a signature line is missing or repeated: using the template script")
+        return None
     if sorted(set(seen)) != list(range(len(h["facts"]))) or seen != sorted(seen):
         print("  Hero script: story sentences missing or out of order: using the template script")
         return None
     words = sum(len(o["text"].split()) for o in out)
-    if not 120 <= words <= 380:
+    if not 120 <= words <= 430:
         print(f"  Hero script: {words} words: using the template script")
         return None
     return out
@@ -184,7 +245,9 @@ def template_caption(h):
     st = h["story"]
     tags = "#IndianArmy #Bravehearts #" + re.sub(r"\W", "", h["award"].title()) + " #JaiHind #SSBConnect #IndianHeroes #NeverForget"
     head = (f"🇮🇳 {h['name'].upper()}: {h['award'].upper()}{' (POSTHUMOUS)' if h['posthumous'] else ''}\n"
-            f"📍 {h['place']}\n\n")
+            f"📍 {h['place']}\n\n"
+            + "".join(f'🗣️ "{sg["text"]}" ({sig_label(sg).title()}{": " + sg["meaning"] if sg.get("meaning") else ""})\n' for sg in h["signature"])
+            + ("\n" if h["signature"] else ""))
     tail = (f"\n\nUnit: {h['unit']} | {h['date']} | {h['conflict']}\n\n"
             f"Source: {h['source_label']}\n\n"
             f"Follow @ssb.connect for daily SSB prep & defence updates.\n\n{tags}")
@@ -208,7 +271,9 @@ def build_hero_post(hero_id, num, make_call=None):
         prompt = SCRIPT_PROMPT.format(
             source_label=h["source_label"], name=h["name"], rank=h["rank"], unit=h["unit"], award=h["award"],
             posthumous=" (posthumous)" if h["posthumous"] else " (he survived)", date=h["date"], conflict=h["conflict"], place=h["place"],
-            facts="\n".join(f"{i}. [{k}] {f}" for i, (f, k) in enumerate(zip(h["facts"], h["fact_kind"]))))
+            facts="\n".join(f"{i}. [{k}] {f}" for i, (f, k) in enumerate(zip(h["facts"], h["fact_kind"]))),
+            signatures="\n".join(f'S{k} ({sig_label(sg).lower()}, after sentence {sig_after(h, sg)}): "{sg["text"]}"'
+                                  + (f' (meaning: {sg["meaning"]})' if sg.get("meaning") else "") for k, sg in enumerate(h["signature"])) or "(none)")
         try:
             try:
                 resp = make_call("You write factual, respectful military history scripts. Output JSON only.", prompt, 8000)
@@ -218,8 +283,9 @@ def build_hero_post(hero_id, num, make_call=None):
                 data = json.loads(resp[resp.find("{"): resp.rfind("}") + 1])
                 lines = validate_lines(data.get("lines"), h)
                 cap = str(data.get("caption") or "")
-                if lines and "Source:" in cap and len(cap) <= 2150 and not (_numbers(cap) - _numbers(template_caption(h) + " ".join(h["facts"]))) \
-                        and all(_norm(q) in _norm(" ".join(h["facts"])) for q in _quotes(cap)):
+                if lines and "Source:" in cap and len(cap) <= 2150 and all(_norm(sg["text"]) in _norm(cap) for sg in h["signature"]) \
+                        and not (_numbers(cap) - _numbers(template_caption(h) + " ".join(h["facts"]))) \
+                        and all(_norm(q) in _norm(" ".join(h["facts"] + [sg["text"] for sg in h["signature"]])) for q in _quotes(cap)):
                     caption = cap
         except Exception as e:
             print(f"  Hero script via Gemini failed: {e}")
@@ -306,6 +372,12 @@ def hero_scene_lines(card):
                 sc = {"type": "fact", "label": h["date"], "text": f"{h['conflict']}. {h['place']}.", "motif": "radar"}
         elif b == "bridge":
             strip = l["text"]  # same picture, new words
+        elif b == "signature":
+            k = int(l.get("sig", 0))
+            if 0 <= k < len(h["signature"]):
+                sg = h["signature"][k]
+                sc = {"type": "signature", "kind": sg["kind"], "text": sg["text"], "label": sig_label(sg), "meaning": sg.get("meaning", ""),
+                      "who": h["name"] if sg["kind"] in SIG_LABEL else ""}
         elif b == "fact":
             i = int(l.get("fact", 0)); kind = h["fact_kind"][i]; fact = h["facts"][i]
             prev_kind = h["fact_kind"][prev_fact] if prev_fact is not None else None

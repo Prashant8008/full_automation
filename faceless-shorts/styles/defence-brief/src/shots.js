@@ -25,6 +25,38 @@ export function overlay(t) {
 
 const INDIA = { lon: 80.5, lat: 22.5, zoom: 1 };
 
+// big, outlined, punching text for a signature line (war cry / radio / last words / his words)
+function signatureCard(sc, accent, lt) {
+  const loud = !['last_words', 'words', 'diary'].includes(sc.kind);
+  // light rays turning slowly behind the words
+  ctx.save(); ctx.translate(540, 840); ctx.rotate(lt * 0.12);
+  for (let k = 0; k < 24; k++) {
+    ctx.rotate(Math.PI / 12); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(1500, -110); ctx.lineTo(1500, 110); ctx.closePath();
+    ctx.fillStyle = k % 2 ? 'rgba(255,255,255,0.045)' : 'rgba(242,193,78,0.085)'; ctx.fill();
+  }
+  ctx.restore();
+  // label pill
+  const lp = eob(seg(lt, 0, 0.3));
+  if (sc.label && lp > 0) {
+    ctx.save(); ctx.font = K.FONT(34); const lw = ctx.measureText(sc.label).width + 60; ctx.translate(540, 520); ctx.scale(lp, lp);
+    ctx.beginPath(); ctx.roundRect(-lw / 2, -32, lw, 64, 32); ctx.fillStyle = accent; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(0,0,0,0.85)'; ctx.stroke();
+    K.txt(sc.label, 0, 2, 34, K.P.ink); ctx.restore();
+  }
+  const str = loud ? String(sc.text).toUpperCase() : '\u201C' + sc.text + '\u201D';
+  const f = K.fit(str, 920, loud ? 112 : 70, loud ? 4 : 7, loud ? 60 : 42), lh = f.size * 1.14;
+  const y0 = 860 - ((f.lines.length - 1) * lh) / 2, shake = loud ? Math.max(0, 1 - lt * 1.6) * 12 : 0;
+  f.lines.forEach((l, k) => {
+    const p = eob(seg(lt, 0.15 + k * 0.1, 0.5 + k * 0.1)); if (p <= 0) return;
+    ctx.save(); ctx.translate(540 + Math.sin(lt * 57 + k) * shake, y0 + k * lh); const s = lerp(loud ? 1.9 : 1.15, 1, p); ctx.scale(s, s);
+    ctx.globalAlpha = clamp(p * 2); ctx.font = K.FONT(f.size); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+    ctx.lineWidth = loud ? 18 : 12; ctx.strokeStyle = 'rgba(0,0,0,0.92)'; ctx.strokeText(l, 0, 0);
+    ctx.fillStyle = loud ? (k % 2 ? K.P.white : K.P.gold) : K.P.white; ctx.fillText(l, 0, 0); ctx.restore();
+  });
+  const below = y0 + (f.lines.length - 1) * lh + f.size * 0.6 + 50, mp = eo(seg(lt, 0.7, 1.1));
+  if (sc.meaning && mp > 0) K.txt(String(sc.meaning), 540, below, 38, 'rgba(255,255,255,0.85)', 'center', mp);
+  if (sc.who && mp > 0) K.txt('\u2014 ' + String(sc.who).toUpperCase(), 540, below + (sc.meaning ? 64 : 0), 34, accent, 'center', mp);
+}
+
 export function buildShots(script = {}) {
   const S = [], CUES = [];
   const cue = (t, type, o = {}) => CUES.push({ t: +Math.max(0, t).toFixed(3), type, ...o });
@@ -108,6 +140,15 @@ export function buildShots(script = {}) {
       // the sacrifice: the music falls away and a heartbeat comes in
       if (!cont && sad && !(last && last.mood === 'sacrifice')) { cue(at, 'musicdip', { dur: +(nextCalm(i) - at).toFixed(2) }); cue(at + 0.3, 'heartbeat'); cue(at + 1.3, 'heartbeat', { gain: 0.8 }); cue(at + 2.3, 'heartbeat', { gain: 0.6 }); }
       if (!cont && sc.mood === 'grit') cue(at + 0.2, 'heartbeat', { gain: 0.7 });
+    } else if (sc.type === 'signature') {
+      // the hero's own words or his regiment's war cry: the moment of the reel
+      S.push({ id: `G${i}`, at, zoom: 0.08, cam: [540, 820], note: 'signature', draw(lt, d) { K.backdrop(lt, accent, seed); signatureCard(sc, accent, cont ? lt + 3 : lt); } });
+      if (!cont) {
+        if (sc.kind === 'last_words') { cue(at, 'musicdip', { dur: +(nextCalm(i) - at).toFixed(2) }); cue(at + 0.2, 'heartbeat'); cue(at + 1.2, 'heartbeat', { gain: 0.7 }); }
+        else if (sc.kind === 'radio') { cue(at, 'sizzle', { gain: 0.8, dur: 0.6 }); cue(at + 0.5, 'drum', { gain: 0.9 }); }
+        else if (sc.kind === 'words' || sc.kind === 'diary') { cue(at, 'drum', { gain: 0.7 }); cue(at + 0.4, 'whoosh', { gain: 0.6 }); }
+        else { cue(at, 'drum'); cue(at + 0.25, 'drum', { gain: 0.8 }); cue(at + 0.5, 'explosion', { gain: 0.5 }); cue(at + 0.6, 'horn', { gain: 0.8 }); }
+      }
     } else if (sc.type === 'fact') {
       S.push({ id: `F${i}`, at, zoom: 0.05, note: 'fact', draw(lt) { K.backdrop(lt, accent, seed); K.factCard(sc.label, sc.text, accent, cont ? lt + 9 : lt, sc.motif || 'ridge', seed); } });
       if (!cont) cue(at, 'whoosh');
