@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "topic": "OPENAI IS RESTRICTING ITS INDEPENDENT EVALUATORS, APOLLO RESEARCH EXEC SAYS",
-    "headline": "OPENAI IS RESTRICTING ITS INDEPENDENT EVALUATORS, APOLLO RESEARCH EXEC SAYS",
-    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "post_num": 3
-  },
-  {
-    "date": "2026-12-04",
-    "topic": "MACHINA PLANS NEW AI-POWERED ROBOTICS FACTORY IN HUNTSVILLE, WITH TWO MORE TO FOLLOW",
-    "headline": "MACHINA PLANS NEW AI-POWERED ROBOTICS FACTORY IN HUNTSVILLE, WITH TWO MORE TO FOLLOW",
-    "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
-    "post_num": 4
-  },
-  {
-    "date": "2026-12-04",
-    "topic": "CHINA TESTED A SPACE-BASED INTERCEPTOR: REPORT",
-    "headline": "CHINA TESTED A SPACE-BASED INTERCEPTOR: REPORT",
-    "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-    "post_num": 5
-  },
-  {
     "date": "2026-12-05",
     "topic": "SC CAN STRIKE DOWN DELIMITATION IF BOUNDARIES ARE MANIPULATED, EXPLAINS HARISH SALVE",
     "headline": "SC CAN STRIKE DOWN DELIMITATION IF BOUNDARIES ARE MANIPULATED, EXPLAINS HARISH SALVE",
@@ -417,6 +396,27 @@
     "topic": "LOCKHEED DEMONSTRATES DRONE SWARM AUTONOMY, GUIDED TEST OF POTENTIAL STINGER REPLACEMENT",
     "headline": "LOCKHEED DEMONSTRATES DRONE SWARM AUTONOMY, GUIDED TEST OF POTENTIAL STINGER REPLACEMENT",
     "url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "IAF INSTRUCTORS TRAIN BRITISH PILOTS ON HAWK T2 AND TEXAN T1 AIRCRAFT",
+    "headline": "IAF INSTRUCTORS TRAIN BRITISH PILOTS ON HAWK T2 AND TEXAN T1 AIRCRAFT",
+    "url": "https://idrw.org/iaf-instructors-training-raf-pilots-valley-wales/",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "CSD CANTEEN ORDERED TO PAY \u20b984,545 TO RETIRED ARMY NAIK AFTER DENYING HYUNDAI I20 DESPITE RECEIVING \u20b97.09 LAKH",
+    "headline": "CSD CANTEEN ORDERED TO PAY \u20b984,545 TO RETIRED ARMY NAIK AFTER DENYING HYUNDAI I20 DESPITE RECEIVING \u20b97.09 LAKH",
+    "url": "https://www.ssbcrack.com/2026/12/csd-canteen-ordered-to-pay-%e2%82%b984545-to-retired-army-naik-after-denying-hyundai-i20-despite-receiving-%e2%82%b97-09-lakh.html",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "IAF HERITAGE FLIGHT ENTERS JET ERA AS RETIRED MIG-21 RETURNS TO SKIES",
+    "headline": "IAF HERITAGE FLIGHT ENTERS JET ERA AS RETIRED MIG-21 RETURNS TO SKIES",
+    "url": "https://www.ssbcrack.com/2026/12/iaf-heritage-flight-enters-jet-era-as-retired-mig-21-returns-to-skies-after-retirement.html",
     "post_num": 3
   }
 ]
