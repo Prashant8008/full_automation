@@ -1,27 +1,6 @@
 [
   {
     "date": "2026-12-05",
-    "topic": "SUPREME COURT DECLINES FRESH PROBE INTO VANTARA, REFERS WILDLIFE IMPORT LAW TO LARGER BENCH: WHAT IS THE CASE?",
-    "headline": "SUPREME COURT DECLINES FRESH PROBE INTO VANTARA, REFERS WILDLIFE IMPORT LAW TO LARGER BENCH: WHAT IS THE CASE?",
-    "url": "https://www.livemint.com/news/india/supreme-court-declines-fresh-probe-into-vantara-refers-wildlife-import-law-to-larger-bench-what-is-the-case-11796492405949.html",
-    "post_num": 2
-  },
-  {
-    "date": "2026-12-05",
-    "topic": "NETFLIX'S TRINITY CONTROVERSY EXPLAINED: WHY IS THE SERIES SHOWING INDIA AS AMERICA'S ENEMY AND WHAT ARE VIEWERS SAYING?",
-    "headline": "NETFLIX'S TRINITY CONTROVERSY EXPLAINED: WHY IS THE SERIES SHOWING INDIA AS AMERICA'S ENEMY AND WHAT ARE VIEWERS SAYING?",
-    "url": "https://www.livemint.com/news/trends/netflixs-trinity-controversy-explained-why-is-the-series-showing-india-as-americas-enemy-and-what-are-viewers-saying-11796494566948.html",
-    "post_num": 3
-  },
-  {
-    "date": "2026-12-05",
-    "topic": "CENTRE OVERHAULS CUSTOMS WAREHOUSING RULES, TIGHTENS LICENSING AND TRACKING",
-    "headline": "CENTRE OVERHAULS CUSTOMS WAREHOUSING RULES, TIGHTENS LICENSING AND TRACKING",
-    "url": "https://www.livemint.com/news/india/centre-overhauls-customs-warehousing-rules-tightens-licensing-and-tracking-11796486165776.html",
-    "post_num": 4
-  },
-  {
-    "date": "2026-12-05",
     "topic": "OMB CHIEF STILL WANTS $1.5T FOR DEFENSE, BUT DEMS SIGNAL THAT\u2019S \u2018NOT REALISTIC\u2019",
     "headline": "OMB CHIEF STILL WANTS $1.5T FOR DEFENSE, BUT DEMS SIGNAL THAT\u2019S \u2018NOT REALISTIC\u2019",
     "url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
@@ -417,6 +396,27 @@
     "topic": "INDIAN NAVY SHOWS INTEREST IN PRIVATE FIRM'S SVAYATT-L1 CRUISE MISSILE",
     "headline": "INDIAN NAVY SHOWS INTEREST IN PRIVATE FIRM'S SVAYATT-L1 CRUISE MISSILE",
     "url": "https://idrw.org/indian-navy-interest-paninian-svayatt-l1-cruise-missile/",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "CYBERATTACKS, DAMS AND WAR WARNINGS: PAKISTAN-LINKED ACCOUNTS WARN OF FRESH ATTACK ON INDIA",
+    "headline": "CYBERATTACKS, DAMS AND WAR WARNINGS: PAKISTAN-LINKED ACCOUNTS WARN OF FRESH ATTACK ON INDIA",
+    "url": "https://idrw.org/cyberattacks-dams-and-war-warnings-pakistan-linked-accounts-warn-of-fresh-attack-on-india/",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "DRDO ADMITS OVEROPTIMISTIC TIMELINES AND INDUSTRIAL EVALUATION GAPS CAUSE PROJECT DELAYS",
+    "headline": "DRDO ADMITS OVEROPTIMISTIC TIMELINES AND INDUSTRIAL EVALUATION GAPS CAUSE PROJECT DELAYS",
+    "url": "https://idrw.org/drdo-project-delays-parliamentary-report-project-estimates/",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "NAVY CHIEF: SSNS HAVE STRONG APPLICABILITY IN INDIAN OCEAN AS INDIA PROGRESSES NUCLEAR SUBMARINE PLANS",
+    "headline": "NAVY CHIEF: SSNS HAVE STRONG APPLICABILITY IN INDIAN OCEAN AS INDIA PROGRESSES NUCLEAR SUBMARINE PLANS",
+    "url": "https://idrw.org/india-two-nuclear-powered-attack-submarines-ssn-ior/",
     "post_num": 3
   }
 ]
