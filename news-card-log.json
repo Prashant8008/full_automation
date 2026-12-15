@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "topic": "ATTORNEY GENERAL TODD BLANCHE DOESN\u2019T THINK NVIDIA COMMITTED ANY CRIMES",
-    "headline": "ATTORNEY GENERAL TODD BLANCHE DOESN\u2019T THINK NVIDIA COMMITTED ANY CRIMES",
-    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "post_num": 4
-  },
-  {
-    "date": "2026-12-06",
-    "topic": "PANGRAM CEO SAYS WE SHOULD \u2018NOT PRETEND\u2019 ITS AI DETECTOR IS \u2018INFALLIBLE\u2019",
-    "headline": "PANGRAM CEO SAYS WE SHOULD \u2018NOT PRETEND\u2019 ITS AI DETECTOR IS \u2018INFALLIBLE\u2019",
-    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "post_num": 5
-  },
-  {
-    "date": "2026-12-07",
-    "topic": "HOW EX-NASA CONTRACTOR STOLE $40,000 MOON ROVER WHEEL, TRIED SELLING IT FOR $2,000 ON FACEBOOK; WHAT HAPPENED NEXT",
-    "headline": "HOW EX-NASA CONTRACTOR STOLE $40,000 MOON ROVER WHEEL, TRIED SELLING IT FOR $2,000 ON FACEBOOK; WHAT HAPPENED NEXT",
-    "url": "https://www.livemint.com/news/us-news/how-ex-nasa-contractor-stole-40-000-moon-rover-wheel-tried-selling-it-for-2-000-on-facebook-what-happened-next-11796631742093.html",
-    "post_num": 1
-  },
-  {
     "date": "2026-12-07",
     "topic": "INDIA, BRAZIL LOOK TO DEEPEN TRADE AND DEFENCE TIES, SAYS ENVOY",
     "headline": "INDIA, BRAZIL LOOK TO DEEPEN TRADE AND DEFENCE TIES, SAYS ENVOY",
@@ -417,6 +396,27 @@
     "topic": "SSPL DELIVERS 50 INDIGENOUS LASER DIODE STACKS FOR QRSAM AND NGARM",
     "headline": "SSPL DELIVERS 50 INDIGENOUS LASER DIODE STACKS FOR QRSAM AND NGARM",
     "url": "https://idrw.org/drdo-indigenous-500w-laser-diode-qrsam-ngarm-fuze/",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "DIU AWARDS HERMEUS $921 MILLION FOR HIGH-SPEED AIRCRAFT WORK",
+    "headline": "DIU AWARDS HERMEUS $921 MILLION FOR HIGH-SPEED AIRCRAFT WORK",
+    "url": "https://breakingdefense.com/2026/12/diu-awards-hermeus-921-million-for-high-speed-aircraft-work/",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "LANEVE\u2019S ARMY CHIEF NOMINATION HITS SENATE ROADBLOCK AMID BIPARTISAN CONCERNS",
+    "headline": "LANEVE\u2019S ARMY CHIEF NOMINATION HITS SENATE ROADBLOCK AMID BIPARTISAN CONCERNS",
+    "url": "https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns/",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "GENERAL ATOMICS REOPENS REAPER PRODUCTION, PUSHING BACK ON DOD REPLACEMENT PLANS",
+    "headline": "GENERAL ATOMICS REOPENS REAPER PRODUCTION, PUSHING BACK ON DOD REPLACEMENT PLANS",
+    "url": "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans/",
     "post_num": 3
   }
 ]
