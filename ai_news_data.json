@@ -2,6 +2,22 @@
   {
     "source": "SSBCrack",
     "priority": 1,
+    "title": "First Batch of Vietnam People&#8217;s Air Force Cadets Successfully Completes Transport Pilot Training in India, Strengthening Bilateral Defence Cooperation",
+    "description": "The first batch of Vietnam People's Air Force cadets has completed Transport Pilot Training in India, marking a new milestone in India-Vietnam defence cooperation.",
+    "pubDate": "Wed, 16 Dec 2026 04:58:12 +0000",
+    "url": "https://www.ssbcrack.com/2026/12/first-batch-of-vietnam-peoples-air-force-cadets-successfully-completes-transport-pilot-training-in-india-strengthening-bilateral-defence-cooperation.html"
+  },
+  {
+    "source": "SSBCrack",
+    "priority": 1,
+    "title": "Delhi Chief Minister Rekha Gupta attended the Vijay Diwas Reception at Army House",
+    "description": "Delhi Chief Minister Rekha Gupta joined the gathering at Army House on the eve of Vijay Diwas.",
+    "pubDate": "Wed, 16 Dec 2026 04:27:45 +0000",
+    "url": "https://www.ssbcrack.com/2026/12/delhi-chief-minister-rekha-gupta-attended-the-vijay-diwas-reception-at-army-house.html"
+  },
+  {
+    "source": "SSBCrack",
+    "priority": 1,
     "title": "CBI Arrests Three ED Officials for Allegedly Demanding ₹1 Crore Bribe",
     "description": "The matter remains under investigation. All allegations form part of the complaint and FIR; the accused have not been convicted. The case highlights ongoing scrutiny of alleged misconduct within central investigating agencies.",
     "pubDate": "Tue, 15 Dec 2026 16:58:55 +0000",
@@ -62,22 +78,6 @@
     "description": "While newly commissioned officers receive their stars and celebrate their achievements with their families, the Drill Ustads who helped shape them continue their duties, preparing another generation of future military leaders.",
     "pubDate": "Tue, 15 Dec 2026 14:22:20 +0000",
     "url": "https://www.ssbcrack.com/2026/12/meet-subedar-major-sumer-singh-sankhla-the-legendary-drill-ustad-who-shapes-future-indian-army-officers.html"
-  },
-  {
-    "source": "SSBCrack",
-    "priority": 1,
-    "title": "166 Agniveers Complete 24 Weeks of Training at 39 Gorkha Training Centre in Varanasi, Receive Training in Drone and Counter-UAS Operations",
-    "description": "The Commandant reviewed the passing-out parade and honoured Agniveers who excelled during the 24-week course.",
-    "pubDate": "Tue, 15 Dec 2026 14:08:15 +0000",
-    "url": "https://www.ssbcrack.com/2026/12/166-agniveers-complete-24-weeks-of-training-at-39-gorkha-training-centre-in-varanasi-receive-training-in-drone-and-counter-uas-operations.html"
-  },
-  {
-    "source": "SSBCrack",
-    "priority": 1,
-    "title": "Failed SSB 7 Times, Indian Army Soldier Becomes Lieutenant on His 8th and Final Attempt",
-    "description": "From serving in the ranks of the Indian Army to earning the stars of a Lieutenant just months before his scheduled retirement, Chandan’s journey stands as a powerful example of resilience and dedication.",
-    "pubDate": "Tue, 15 Dec 2026 13:15:06 +0000",
-    "url": "https://www.ssbcrack.com/2026/12/failed-ssb-7-times-indian-army-soldier-becomes-lieutenant-on-his-8th-and-final-attempt.html"
   },
   {
     "source": "SSBCrack News",
@@ -322,7 +322,63 @@
   {
     "source": "PIB Defence",
     "priority": 1,
-    "title": "Prime Minister's remarks at the G20 Summit: Session 2 \"Energy Abundance\"",
+    "title": "Ministry of Jal Shakti Opens Citizen Feedback for Jal Sanchay Jan Bhagidari: Catch the Rain (JSJB:CTR) – 2026",
+    "description": "",
+    "pubDate": "",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350182"
+  },
+  {
+    "source": "PIB Defence",
+    "priority": 1,
+    "title": "NCVET and Colleges and Institutes Canada (CICan) Sign Letter of Intent to Strengthen Cooperation in Vocational Education and Training",
+    "description": "",
+    "pubDate": "",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350183"
+  },
+  {
+    "source": "PIB Defence",
+    "priority": 1,
+    "title": "Vijay Diwas: Nation pays tribute to the bravehearts of India’s victory in 1971 war",
+    "description": "",
+    "pubDate": "",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350181"
+  },
+  {
+    "source": "PIB Defence",
+    "priority": 1,
+    "title": "MeitY–STPI's IGNITE Centre in Dehradun Provides Ready-to-Use Incubation Space and Tech Labs to Industry 4.0 Startups",
+    "description": "",
+    "pubDate": "",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350161"
+  },
+  {
+    "source": "PIB Defence",
+    "priority": 1,
+    "title": "VB–G RAM G Act ushers in a new era of rural employment guarantee with 125 days of wage employment; 66.33 crore person-days generated since its commencement",
+    "description": "",
+    "pubDate": "",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350162"
+  },
+  {
+    "source": "PIB Defence",
+    "priority": 1,
+    "title": "Prime Minister pays homage to the brave soldiers of the 1971 war on Vijay Diwas",
+    "description": "",
+    "pubDate": "",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350146"
+  },
+  {
+    "source": "PIB Defence",
+    "priority": 1,
+    "title": "Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami",
+    "description": "",
+    "pubDate": "",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350136"
+  },
+  {
+    "source": "PIB Defence",
+    "priority": 1,
+    "title": "English Translation of Prime Minister’s Remarks during the G20 Summit: Session 2-\"Energy Abundance\"",
     "description": "",
     "pubDate": "",
     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350134"
@@ -424,60 +480,60 @@
     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349996"
   },
   {
-    "source": "PIB Defence",
+    "source": "IDRW Defence",
     "priority": 1,
-    "title": "PRESIDENT OF INDIA TO VISIT TAMIL NADU, PUDUCHERRY AND TELANGANA FROM DECEMBER 16 TO 24",
-    "description": "",
-    "pubDate": "",
-    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349982"
+    "title": "Astra D800: Hyderabad Firm Targets 800-km Long-Range Military UAV",
+    "description": "Hyderabad based Drogo Aerospace has announced a petrol powered, fixed-wing, unmanned aircraft (UAV), which it claims can...",
+    "pubDate": "Wed, 16 Dec 2026 06:08:00 +0000",
+    "url": "https://idrw.org/drogo-aerospace-astra-d800-long-range-military-uav/"
   },
   {
-    "source": "PIB Defence",
+    "source": "IDRW Defence",
     "priority": 1,
-    "title": "Union Minister Shri C. R. Patil celebrates India’s historic achievement of lifting nearly 50 crore citizens out of poverty and Highlight the Role of Water and Sanitation",
-    "description": "",
-    "pubDate": "",
-    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349977"
+    "title": "Former IAF Pilot Who Flew Air India One Joins Defence Business",
+    "description": "Wing Commander Rethish K. Abraham (Retd.) – an IAF pilot who reportedly flew India One – has...",
+    "pubDate": "Wed, 16 Dec 2026 05:38:00 +0000",
+    "url": "https://idrw.org/former-iaf-pilot-who-flew-air-india-one-joins-defence-business/"
   },
   {
-    "source": "PIB Defence",
+    "source": "IDRW Defence",
     "priority": 1,
-    "title": "Assam Rifles lifts the overall trophy as best team in the 31st NHRC Annual Debate Competition for CAPFs",
-    "description": "",
-    "pubDate": "",
-    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349973"
+    "title": "MiG-29K to Carry Four NASM-MR Missiles in Future Naval Strike Role",
+    "description": "The Indian Navy’s MiG-29K will be adapted to carry four NASM-MR anti-ship missiles on a single sortie,...",
+    "pubDate": "Wed, 16 Dec 2026 04:55:00 +0000",
+    "url": "https://idrw.org/mig-29k-four-nasm-mr-anti-ship-missiles/"
   },
   {
-    "source": "PIB Defence",
+    "source": "IDRW Defence",
     "priority": 1,
-    "title": "CCI approves acquisition of certain shareholding of Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund and other related transactions",
-    "description": "",
-    "pubDate": "",
-    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349971"
+    "title": "ArthX Supplies More YUKI Kamikaze Drones to Indian Army",
+    "description": "Indian defence technology startup ArthX has supplied a second batch of its YUKI micro autonomous strike drone...",
+    "pubDate": "Wed, 16 Dec 2026 04:18:00 +0000",
+    "url": "https://idrw.org/arthx-yuki-autonomous-strike-drones-indian-army-delivery/"
   },
   {
-    "source": "PIB Defence",
+    "source": "IDRW Defence",
     "priority": 1,
-    "title": "CCI approves acquisition by NB Holdings Corporation of up to 49.90% shareholding in Jio Credit Limited by way of subscription to securities",
-    "description": "",
-    "pubDate": "",
-    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349972"
+    "title": "NewSpace’s Showcases its RATO-Launched Jet-Powered CCA with impressive  Combat-Radius Drone",
+    "description": "Bengaluru-based NewSpace Research and Technologies may be working on a further version of Collaborative Combat Aircraft (CCA),...",
+    "pubDate": "Wed, 16 Dec 2026 03:51:00 +0000",
+    "url": "https://idrw.org/newspace-rato-jet-powered-cca-500km-combat-radius/"
   },
   {
-    "source": "PIB Defence",
+    "source": "IDRW Defence",
     "priority": 1,
-    "title": "Indian Posts and Telecommunications Accounts and Finance Service (IP&TAFS) celebrates 52nd Foundation Day as Sanchar Lekha Divas, 2026",
-    "description": "",
-    "pubDate": "",
-    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349960"
+    "title": "Cligent Aerospace Showcases CL1000 Aircraft to Army’s Southern Command",
+    "description": "Ahmedabad based Cligent Aerospace showed the mission profile of its CL1000 hybrid-electric STOL (Short Take-Off and Landing)...",
+    "pubDate": "Wed, 16 Dec 2026 02:58:00 +0000",
+    "url": "https://idrw.org/cligent-aerospace-cl1000-hybrid-electric-aircraft-indian-army/"
   },
   {
-    "source": "PIB Defence",
+    "source": "IDRW Defence",
     "priority": 1,
-    "title": "​​​​​​​Union Minister Shri Nitin Gadkari: Technology-driven mobility opening new avenues of employment and self-employment",
-    "description": "",
-    "pubDate": "",
-    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349958"
+    "title": "IAF Wants BrahMos-NG on the Rafale, and SCALP Is the Reason",
+    "description": "The Indian Air Force’s top leadership are keen that the current and future Rafale fleet be integrated...",
+    "pubDate": "Wed, 16 Dec 2026 02:35:00 +0000",
+    "url": "https://idrw.org/iaf-brahmos-ng-rafale-scalp-cruise-missile-integration/"
   },
   {
     "source": "IDRW Defence",
@@ -662,62 +718,6 @@
     "description": "Bharat Electronics Limited (BEL) was represented at the India-Japan Forum, organised by the Ministry of External Affairs...",
     "pubDate": "Tue, 15 Dec 2026 04:18:00 +0000",
     "url": "https://idrw.org/bel-highlights-india-japan-unicorn-project-at-defence-forum/"
-  },
-  {
-    "source": "IDRW Defence",
-    "priority": 1,
-    "title": "IG Defence Targets 1 Million Jwala Micro Missiles Annually",
-    "description": "Indian based defence company IG Defence is looking to significantly boost its micro missile production. Their goal...",
-    "pubDate": "Tue, 15 Dec 2026 03:37:00 +0000",
-    "url": "https://idrw.org/ig-defence-jwala-micro-missile-million-production/"
-  },
-  {
-    "source": "IDRW Defence",
-    "priority": 1,
-    "title": "Indian Army Reviews Dhanush and T-72 Manufacturing in Jabalpur",
-    "description": "Lt Gen Rajiv Kumar Sahni, DGEME and Colonel Commandant inspected several important Army workshop and defence manufacturing...",
-    "pubDate": "Tue, 15 Dec 2026 03:05:00 +0000",
-    "url": "https://idrw.org/army-dgem-e-jabalpur-dhanush-t72-production-review/"
-  },
-  {
-    "source": "IDRW Defence",
-    "priority": 1,
-    "title": "From Ukraine to India: Russia Eyes Su-30MKI for Dan-T Missile",
-    "description": "idrw.org has learned from its sources that Russia will be showcasing its Dan-T, a turbojet-powered long-range loitering...",
-    "pubDate": "Tue, 15 Dec 2026 02:31:00 +0000",
-    "url": "https://idrw.org/russia-dan-t-missile-aero-india-su-30mki/"
-  },
-  {
-    "source": "IDRW Defence",
-    "priority": 1,
-    "title": "HAL’s Indigenous Helicopter Completes Trials Above 19,000 Feet in Ladakh",
-    "description": "Hindustan Aeronautics Limited (HAL) has successfully carried out the second batch of high altitude trials of its...",
-    "pubDate": "Tue, 15 Dec 2026 01:16:35 +0000",
-    "url": "https://idrw.org/hal-luh-high-altitude-trials-leh-ladakh-19000-feet/"
-  },
-  {
-    "source": "IDRW Defence",
-    "priority": 1,
-    "title": "Two Female Maoist Cadres Surrender In Chhattisgarh’s Bijapur",
-    "description": "Two female Maoist cadres active with a battalion and the Mahanadi Area Committee (Odisha State) have surrendered...",
-    "pubDate": "Mon, 14 Dec 2026 16:12:00 +0000",
-    "url": "https://idrw.org/two-female-maoist-cadres-surrender-in-chhattisgarhs-bijapur/"
-  },
-  {
-    "source": "IDRW Defence",
-    "priority": 1,
-    "title": "Pakistanis Compare Military Privileges After AP Singh’s Viral Paratha Video",
-    "description": "A video showing retired Indian Air Chief Marshal Amar Preet Singh cooking ‘aloo parathas’ (potato flatbreads) has...",
-    "pubDate": "Mon, 14 Dec 2026 15:42:00 +0000",
-    "url": "https://idrw.org/ap-singh-paratha-video-pakistan-military-privileges/"
-  },
-  {
-    "source": "IDRW Defence",
-    "priority": 1,
-    "title": "Trump Says US ‘Very Close’ To India Trade Deal",
-    "description": "US President Donald Trump has said the United States was getting very close to a trade agreement...",
-    "pubDate": "Mon, 14 Dec 2026 15:12:00 +0000",
-    "url": "https://idrw.org/trump-says-us-very-close-to-india-trade-deal/"
   },
   {
     "source": "Indian Defence Review",
@@ -1122,10 +1122,34 @@
   {
     "source": "Defence.in",
     "priority": 1,
+    "title": "IAF Set to Induct First Three HTT-40 Basic Trainers on Dec 22 Under 70-Aircraft HAL Manufacturing Contract",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 05:55:24 +0000",
+    "url": "https://defence.in/threads/iaf-set-to-induct-first-three-htt-40-basic-trainers-on-dec-22-under-70-aircraft-hal-manufacturing-contract.19359/"
+  },
+  {
+    "source": "Defence.in",
+    "priority": 1,
+    "title": "First Tejas Mk2 Prototype Assembly Reaches Advanced Stage as ADA Moves to Finalise Flight Test Parameters",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 05:30:40 +0000",
+    "url": "https://defence.in/threads/first-tejas-mk2-prototype-assembly-reaches-advanced-stage-as-ada-moves-to-finalise-flight-test-parameters.19358/"
+  },
+  {
+    "source": "Defence.in",
+    "priority": 1,
     "title": "Why India Must Enforce Mid-Stage Engineering Reviews to Protect the 84-Month AMCA Programme From Slippage",
     "description": "",
-    "pubDate": "Tue, 15 Dec 2026 19:51:16 +0000",
+    "pubDate": "Wed, 16 Dec 2026 03:22:07 +0000",
     "url": "https://defence.in/threads/why-india-must-enforce-mid-stage-engineering-reviews-to-protect-the-84-month-amca-programme-from-slippage.19354/"
+  },
+  {
+    "source": "Defence.in",
+    "priority": 1,
+    "title": "How India’s 5th-Gen AMCA to Face Decade-Long Export Gap Behind South Korea’s KF-21 Despite Superior Stealth Design",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 00:49:16 +0000",
+    "url": "https://defence.in/threads/how-indias-5th-gen-amca-to-face-decade-long-export-gap-behind-south-koreas-kf-21-despite-superior-stealth-design.19351/"
   },
   {
     "source": "Defence.in",
@@ -1174,14 +1198,6 @@
     "description": "",
     "pubDate": "Tue, 15 Dec 2026 16:59:07 +0000",
     "url": "https://defence.in/threads/beyond-zorawar-and-project-ranjeet-why-india-needs-a-46-50-ton-indigenous-t-90-successor-to-bridge-its-fleet-gap-and-rival-chinas-vt-4-exports.19344/"
-  },
-  {
-    "source": "Defence.in",
-    "priority": 1,
-    "title": "How India’s 5th-Gen AMCA to Face Decade-Long Export Gap Behind South Korea’s KF-21 Despite Superior Stealth Design",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 11:46:17 +0000",
-    "url": "https://defence.in/threads/how-indias-5th-gen-amca-to-face-decade-long-export-gap-behind-south-koreas-kf-21-despite-superior-stealth-design.19351/"
   },
   {
     "source": "Defence.in",
@@ -1264,22 +1280,6 @@
     "url": "https://defence.in/threads/how-uaes-brahmos-and-drone-interest-could-unlock-lucrative-gulf-defence-market-for-india-amid-western-supply-strain.19330/"
   },
   {
-    "source": "Defence.in",
-    "priority": 1,
-    "title": "IAF Launches Fresh Bid to Acquire Three Dedicated SIGINT and Jamming Aircraft with Indigenous DRDO Electronic Warfare Systems",
-    "description": "",
-    "pubDate": "Sun, 13 Dec 2026 19:03:53 +0000",
-    "url": "https://defence.in/threads/iaf-launches-fresh-bid-to-acquire-three-dedicated-sigint-and-jamming-aircraft-with-indigenous-drdo-electronic-warfare-systems.19343/"
-  },
-  {
-    "source": "Defence.in",
-    "priority": 1,
-    "title": "Indian Army Unveils Semi-Autonomous Shaurya RP 1.0 Multi-Role Unmanned Surface Vessel with Indigenous Water-Jet Propulsion",
-    "description": "",
-    "pubDate": "Sun, 13 Dec 2026 18:18:03 +0000",
-    "url": "https://defence.in/threads/indian-army-unveils-semi-autonomous-shaurya-rp-1-0-multi-role-unmanned-surface-vessel-with-indigenous-water-jet-propulsion.19342/"
-  },
-  {
     "source": "IADN",
     "priority": 1,
     "title": "Weapon Target Assignment in Drone Interception: New Challenge for India’s CDS",
@@ -1358,6 +1358,22 @@
     "description": "Article by Dr Sheikh Akhter Executive Assessment Air-to-Air Refuelling (AAR) is not simply a support function; it is a strategic force multiplier. It extends the range and endurance of combat Continue Reading The post Beyond the Tankers: The Technology Challenges India Must Address to Build an Air-to-Air Refueling Capability appeared first on IADN.",
     "pubDate": "Sun, 15 Nov 2026 04:59:20 +0000",
     "url": "https://iadnews.in/beyond-the-tankers-the-technology-challenges-india-must-address-to-build-an-air-to-air-refueling-capability/"
+  },
+  {
+    "source": "StratNews Global",
+    "priority": 1,
+    "title": "The Long List Of Affairs: Nvidia CEO Jensen Huang’s Love For Foreigners",
+    "description": "Nvidia CEO Jensen Huang admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week, two sources familiar with his testimony told Reuters. The latest disclosures are likely to intensify scrutiny of Huang’s suitability to lead Nvidia, just weeks after the chipmaker reinstated him as CEO following pressure from US President […] The post The Long List Of Affairs: Nvidia CEO Jensen Huang’s Love For Foreigners appeared first on StratNews Global.",
+    "pubDate": "Wed, 16 Dec 2026 05:39:42 +0000",
+    "url": "https://stratnewsglobal.com/united-states/the-long-list-of-affairs-nvidia-ceo-jensen-huangs-love-for-foreigners/"
+  },
+  {
+    "source": "StratNews Global",
+    "priority": 1,
+    "title": "Despite India’s Denials, Trump Says Delhi To Buy $500 Bn Of US Goods",
+    "description": "The fine print of the trade deal is yet to be made public The post Despite India’s Denials, Trump Says Delhi To Buy $500 Bn Of US Goods appeared first on StratNews Global.",
+    "pubDate": "Wed, 16 Dec 2026 02:32:24 +0000",
+    "url": "https://stratnewsglobal.com/ai/despite-indias-denials-trump-says-delhi-to-buy-500-bn-of-us-goods/"
   },
   {
     "source": "StratNews Global",
@@ -1504,20 +1520,28 @@
     "url": "https://stratnewsglobal.com/technology/ai-powered-cyberattacks-hit-nasa-and-nearly-80-us-government-agencies/"
   },
   {
-    "source": "StratNews Global",
+    "source": "The Diplomat South Asia",
     "priority": 1,
-    "title": "Modi In Florida For G20 Summit, Suspense Over India-US Trade Deal",
-    "description": "Fresh off wrapping up a trade deal with Canada, Prime Minister Modi has arrived in Florida for his 13th G20 Summit, with that million-dollar unanswered question: could the event serve as a platform to clinch the India-US trade deal? The word from his host, Donald Trump, is vague. “We are getting very close with India,” […] The post Modi In Florida For G20 Summit, Suspense Over India-US Trade Deal appeared first on StratNews Global.",
-    "pubDate": "Mon, 14 Dec 2026 09:10:17 +0000",
-    "url": "https://stratnewsglobal.com/trade-tech/modi-in-florida-for-g20-summit-suspense-over-india-us-trade-deal/"
+    "title": "Why Pakistan Didn’t Make It to the G20 Guest List",
+    "description": "Islamabad is viewing Washington's decision not to invite it as an accommodation of Indian concerns rather than the outcome of a pure economic judgment.",
+    "pubDate": "Tue, 15 Dec 2026 19:03:00 +0900",
+    "url": "https://thediplomat.com/2026/12/why-pakistan-didnt-make-it-to-the-g20-guest-list/"
   },
   {
-    "source": "StratNews Global",
+    "source": "The Diplomat South Asia",
     "priority": 1,
-    "title": "UK Russia Cyberattack on Energy Sector: Britain Sanctions FSB Unit",
-    "description": "Britain Attributes Energy Sector Cyberattack to Russia’s FSB Britain has said Russia’s Federal Security Service (FSB) was almost certainly responsible for a cyberattack targeting the UK’s energy sector in June, announcing sanctions against the Russian intelligence unit accused of carrying out the operation. Prime Minister Andy Burnham described the incident as the first Russian state-inspired […] The post UK Russia Cyberattack on Energy Sector: Britain Sanctions FSB Unit appeared first on StratNews Global.",
-    "pubDate": "Mon, 14 Dec 2026 08:11:53 +0000",
-    "url": "https://stratnewsglobal.com/technology/uk-russia-cyberattack-on-energy-sector-fsb-sanctions/"
+    "title": "India’s Pivot to Europe: A New Economic Grand Strategy",
+    "description": "India's pivot to Europe is not simply a geopolitical adjustment necessitated by Trump, but an opportunity to reorient Indian grand strategy towards economic prosperity.",
+    "pubDate": "Tue, 15 Dec 2026 18:28:00 +0900",
+    "url": "https://thediplomat.com/2026/12/indias-pivot-to-europe-a-new-economic-grand-strategy/"
+  },
+  {
+    "source": "The Diplomat South Asia",
+    "priority": 1,
+    "title": "A New Chapter in India-Canada Relations Opens",
+    "description": "Several pacts signed during Modi’s visit to Canada indicate that the 2023 rupture is history. But Canadian public opinion is skeptical of stronger ties with India.",
+    "pubDate": "Tue, 15 Dec 2026 17:58:00 +0900",
+    "url": "https://thediplomat.com/2026/12/a-new-chapter-in-india-canada-relations-opens/"
   },
   {
     "source": "The Diplomat South Asia",
@@ -2264,30 +2288,6 @@
     "url": "https://thediplomat.com/2026/11/is-india-extending-its-control-over-islamic-practice-in-kashmir/"
   },
   {
-    "source": "The Diplomat South Asia",
-    "priority": 1,
-    "title": "From New Delhi to Manila to Atlanta, the Quad Finds Its Rhythm in 2026",
-    "description": "Despite the stir over an impending Quad Leaders’ summit, the grouping has had a productive year with multiple outcome-oriented convenings.",
-    "pubDate": "Tue, 03 Nov 2026 04:44:00 +0900",
-    "url": "https://thediplomat.com/2026/11/from-new-delhi-to-manila-to-atlanta-the-quad-finds-its-rhythm-in-2026/"
-  },
-  {
-    "source": "The Diplomat South Asia",
-    "priority": 1,
-    "title": "‘The Indian Question’: The Rise of Anti-Indian Hate in America",
-    "description": "Akhilesh Pillalamarri, an attorney and columnist for The Diplomat, joins host Tushar Shetty to explore the cultural anxieties driving right-wing attacks on Indian Americans.",
-    "pubDate": "Tue, 03 Nov 2026 05:00:00 +0900",
-    "url": "https://thediplomat.com/2026/11/the-indian-question-the-rise-of-anti-indian-hate-in-america/"
-  },
-  {
-    "source": "The Diplomat South Asia",
-    "priority": 1,
-    "title": "Rahul Gandhi and Neha Bora’s Politics of Resistance to Save India’s Democracy",
-    "description": "The political challenge for the opposition now is to turn the resistance visible on the streets into electoral change.",
-    "pubDate": "Mon, 02 Nov 2026 21:22:00 +0900",
-    "url": "https://thediplomat.com/2026/11/rahul-gandhi-and-neha-boras-politics-of-resistance-to-save-indias-democracy/"
-  },
-  {
     "source": "Gateway House",
     "priority": 2,
     "title": "“For semiconductors, there are no naysayers in India”",
@@ -2450,6 +2450,22 @@
   {
     "source": "Breaking Defense",
     "priority": 2,
+    "title": "House scuttles rule to advance $1.1T defense policy bill",
+    "description": "In less than a week, a contingent of House Republicans twice have joined with Democrats to prevent the advance of the NDAA.",
+    "pubDate": "Tue, 15 Dec 2026 22:20:09 +0000",
+    "url": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/"
+  },
+  {
+    "source": "Breaking Defense",
+    "priority": 2,
+    "title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
+    "description": "Estonia Defense Minister Martin Herem warned today that “Russia’s objectives have not changed, and the threat they pose to Estonia’s security is existential.”",
+    "pubDate": "Tue, 15 Dec 2026 21:30:56 +0000",
+    "url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future/"
+  },
+  {
+    "source": "Breaking Defense",
+    "priority": 2,
     "title": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
     "description": "Gen. Stephen Whiting, who retires in January, also said that US Space Command is already testing the Space Force’s new satellites for tracking airborne targets.",
     "pubDate": "Tue, 15 Dec 2026 19:40:00 +0000",
@@ -2552,20 +2568,12 @@
     "url": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/"
   },
   {
-    "source": "Breaking Defense",
+    "source": "USNI News",
     "priority": 2,
-    "title": "From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda",
-    "description": "The Connecticut Democrat discusses opportunities for greater Pentagon oversight and expanding the Navy’s repair and maintenance capacity.",
-    "pubDate": "Mon, 14 Dec 2026 17:16:49 +0000",
-    "url": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/"
-  },
-  {
-    "source": "Breaking Defense",
-    "priority": 2,
-    "title": "The Pentagon’s next base needs more than land",
-    "description": "The search for a new installation must take into account its surrounding roads, railways and ports to support a major military mobilization.",
-    "pubDate": "Mon, 14 Dec 2026 17:09:57 +0000",
-    "url": "https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land/"
+    "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
+    "description": "U.S. and Philippine naval forces concluded the Sama Sama maritime training activity last week in the latest South China Sea exercise held between the two allies. From Nov. 30 to Friday, participants and vessels from the U.S., Philippines, Japan, Canada, United Kingdom and France worked together at Subic Bay or in the waters off Luzon. Translating from Tagalog to “together,” the multilateral drill has drawn in more participants and involved increasingly complex activities in recent years. However, 2026’s iteration noticeably had no American surface combatant involvement. American participants included the Japan-based Navy minesweeper USS Chief (MCM-14) and two Coast Guard",
+    "pubDate": "Tue, 15 Dec 2026 21:25:36 +0000",
+    "url": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint"
   },
   {
     "source": "USNI News",
@@ -2800,12 +2808,12 @@
     "url": "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze"
   },
   {
-    "source": "USNI News",
+    "source": "Naval News",
     "priority": 2,
-    "title": "CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet",
-    "description": "The following is the Dec. 2, 2026, CNO Note – or “C-Note” – to the fleet from Chief of Naval Operations Adm. Daryl Caudle. The “Navy Deterrence Concept” C-Note is the 15th in a series of messages from Caudle to provide guidance and direction to the Navy. From the Report CLASSIFICATION: UNCLASSIFIED FM CNO WASHINGTON DC TO NAVADMIN SUBJ/C-NOte #15: NAVY DETERRENCE CONCEPT// RMKS/1. America faces a pivotal moment. Our adversaries are becoming more capable and increasingly willing to challenge our national interests. Our Navy must be prepared to fight and win, but our greatest contribution to national security is",
-    "pubDate": "Thu, 03 Dec 2026 14:14:33 +0000",
-    "url": "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet"
+    "title": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
+    "description": "South Korea's DAPA approved additional mass production of Haeryong tactical land-attack missiles for ROK Navy FFX Batch-I through Batch-IV frigates. The post South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates appeared first on Naval News.",
+    "pubDate": "Tue, 15 Dec 2026 21:56:00 +0000",
+    "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/"
   },
   {
     "source": "Naval News",
@@ -2880,12 +2888,44 @@
     "url": "https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific/"
   },
   {
-    "source": "Naval News",
+    "source": "UK Defence Journal",
     "priority": 2,
-    "title": "Japan Completes Type 12 Anti-Ship Missile Firing Tests Near Iwo Jima",
-    "description": "Japan's Ministry of Defense completed six firing tests of the ship-launched upgraded Type 12 missile near Iwo Jima in October and November 2026. The post Japan Completes Type 12 Anti-Ship Missile Firing Tests Near Iwo Jima appeared first on Naval News.",
-    "pubDate": "Sat, 12 Dec 2026 09:30:34 +0000",
-    "url": "https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests/"
+    "title": "Army ran out of ammunition eight days into wargame, MPs say",
+    "description": "The Army ran out of munitions eight days into a ten-day wargame, and only 100 of 623 Boxers had arrived by June, the APPG on Rearmament says. The post Army ran out of ammunition eight days into wargame, MPs say first appeared on UK Defence Journal.",
+    "pubDate": "Wed, 16 Dec 2026 06:00:09 +0000",
+    "url": "https://ukdefencejournal.org.uk/army-ran-out-of-ammunition-eight-days-into-wargame-mps-say/"
+  },
+  {
+    "source": "UK Defence Journal",
+    "priority": 2,
+    "title": "First British war book since the eighties now drafted",
+    "description": "All 18 chapters of the government's first war book since the 1980s have been drafted and will be tested in a major exercise involving ministers, Sir Richard Knighton said. The post First British war book since the eighties now drafted first appeared on UK Defence Journal.",
+    "pubDate": "Tue, 15 Dec 2026 22:30:45 +0000",
+    "url": "https://ukdefencejournal.org.uk/first-british-war-book-since-the-eighties-now-drafted/"
+  },
+  {
+    "source": "UK Defence Journal",
+    "priority": 2,
+    "title": "Half a billion pound rebuild planned for Portsmouth jetty",
+    "description": "The DIO is sounding out contractors for a £500 million rebuild of Fountain Lake Jetty at Portsmouth Naval Base, running from 2028 to 2037. The post Half a billion pound rebuild planned for Portsmouth jetty first appeared on UK Defence Journal.",
+    "pubDate": "Tue, 15 Dec 2026 22:10:28 +0000",
+    "url": "https://ukdefencejournal.org.uk/half-a-billion-pound-rebuild-planned-for-portsmouth-jetty/"
+  },
+  {
+    "source": "UK Defence Journal",
+    "priority": 2,
+    "title": "General Atomics restarts Reaper line after combat losses",
+    "description": "General Atomics is spending its own money to restart MQ-9A Reaper production, closed in 2025, after combat losses over Iran thinned the US Air Force fleet. The post General Atomics restarts Reaper line after combat losses first appeared on UK Defence Journal.",
+    "pubDate": "Tue, 15 Dec 2026 22:00:12 +0000",
+    "url": "https://ukdefencejournal.org.uk/general-atomics-restarts-reaper-line-after-combat-losses/"
+  },
+  {
+    "source": "UK Defence Journal",
+    "priority": 2,
+    "title": "Forces housing cuts weighed as satisfaction falls, MPs told",
+    "description": "The MoD will spend £3.1bn less on accommodation in the DIP's first four years, and estate plans lost £1.1bn, as the PAC chair said housing satisfaction is down to 39%. The post Forces housing cuts weighed as satisfaction falls, MPs told first appeared on UK Defence Journal.",
+    "pubDate": "Tue, 15 Dec 2026 21:00:37 +0000",
+    "url": "https://ukdefencejournal.org.uk/forces-housing-cuts-weighed-as-satisfaction-falls-mps-told/"
   },
   {
     "source": "UK Defence Journal",
@@ -2928,44 +2968,36 @@
     "url": "https://ukdefencejournal.org.uk/uk-having-brigades-in-both-estonia-and-ukraine-difficult/"
   },
   {
-    "source": "UK Defence Journal",
+    "source": "Business Standard Economy",
     "priority": 2,
-    "title": "Reported drone was probably an F-15, says CDS",
-    "description": "A police helicopter pilot who reported being chased by a drone at 160 knots was almost certainly seeing a US F-15 several miles away, Sir Richard Knighton said. The post Reported drone was probably an F-15, says CDS first appeared on UK Defence Journal.",
-    "pubDate": "Tue, 15 Dec 2026 17:23:56 +0000",
-    "url": "https://ukdefencejournal.org.uk/reported-drone-was-probably-an-f-15-says-cds/"
+    "title": "Salary review may stall efforts to narrow fiscal deficit: Morgan Stanley",
+    "description": "Govt is likely to retain its fiscal deficit target at 4.3% of gross domestic product in the year beginning April, with the pay revision potentially adding expenditure equivalent to 0.3%-0.5% of GDP",
+    "pubDate": "Wed, 16 Dec 2026 10:58:23 +0530",
+    "url": "https://www.business-standard.com/economy/news/salary-review-may-stall-efforts-to-narrow-fiscal-deficit-morgan-stanley-126121600295_1.html"
   },
   {
-    "source": "UK Defence Journal",
+    "source": "Business Standard Economy",
     "priority": 2,
-    "title": "Three standby battalions held ready for UK emergencies",
-    "description": "Defence holds three UK Standby Battalions of 900 personnel at 24 to 48 hours' notice, plus two aircraft at high readiness, for national emergencies, MPs have been told. The post Three standby battalions held ready for UK emergencies first appeared on UK Defence Journal.",
-    "pubDate": "Tue, 15 Dec 2026 17:00:34 +0000",
-    "url": "https://ukdefencejournal.org.uk/three-standby-battalions-held-ready-for-uk-emergencies/"
+    "title": "India's flash composite PMI rises to 58.2 in December as orders pick up",
+    "description": "Manufacturing PMI climbed to a 10-month high as new orders gained momentum, while business confidence slipped to a five-month low amid rising cost pressures",
+    "pubDate": "Wed, 16 Dec 2026 10:49:33 +0530",
+    "url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html"
   },
   {
-    "source": "UK Defence Journal",
+    "source": "Business Standard Economy",
     "priority": 2,
-    "title": "MoD tests industry against thirty top warfighting priorities",
-    "description": "The MoD is assessing industrial capacity and supply chain weak points against Defence's 30 highest warfighting priorities, but holds no figure for firms in resilience drills. The post MoD tests industry against thirty top warfighting priorities first appeared on UK Defence Journal.",
-    "pubDate": "Tue, 15 Dec 2026 16:00:47 +0000",
-    "url": "https://ukdefencejournal.org.uk/mod-tests-industry-against-thirty-top-warfighting-priorities/"
+    "title": "Centre imposes anti-dumping duty on Chinese copper cables for 5 yrs",
+    "description": "The five-year duty covers different categories of cables, as well as patch cords; four Chinese manufacturers have been exempted from the duty subject that they follow listed conditions",
+    "pubDate": "Wed, 16 Dec 2026 09:56:43 +0530",
+    "url": "https://www.business-standard.com/economy/news/centre-imposes-anti-dumping-duty-on-chinese-copper-cables-for-5-yrs-126121600213_1.html"
   },
   {
-    "source": "UK Defence Journal",
+    "source": "Business Standard Economy",
     "priority": 2,
-    "title": "Armaments group ran eighteen per cent short of staff",
-    "description": "Rupert Pearce told MPs National Armaments was about 18% below the staff it needed after a year-long hiring freeze and 8% attrition, and is now rehiring. The post Armaments group ran eighteen per cent short of staff first appeared on UK Defence Journal.",
-    "pubDate": "Tue, 15 Dec 2026 15:00:18 +0000",
-    "url": "https://ukdefencejournal.org.uk/armaments-group-ran-eighteen-per-cent-short-of-staff/"
-  },
-  {
-    "source": "UK Defence Journal",
-    "priority": 2,
-    "title": "Second Brakestop flight trials held at Hebrides range",
-    "description": "A second set of flight trials under Project Brakestop, the UK's low-cost long-range strike weapon, took place at the Hebrides range in September and October. The post Second Brakestop flight trials held at Hebrides range first appeared on UK Defence Journal.",
-    "pubDate": "Tue, 15 Dec 2026 14:30:44 +0000",
-    "url": "https://ukdefencejournal.org.uk/second-brakestop-flight-trials-held-at-hebrides-range/"
+    "title": "India-EU deal set for signing in Brussels today: What you need to know",
+    "description": "Concluded in January after negotiations spanning nearly two decades, the pact covers goods and services, with tariff concessions, mobility provisions and safeguards for sensitive sectors",
+    "pubDate": "Wed, 16 Dec 2026 09:32:24 +0530",
+    "url": "https://www.business-standard.com/economy/news/india-eu-deal-set-for-signing-in-brussels-today-what-you-need-to-know-126121600168_1.html"
   },
   {
     "source": "Business Standard Economy",
@@ -3216,92 +3248,60 @@
     "url": "https://www.business-standard.com/economy/news/india-s-gem-jewellery-exports-fall-11-to-2-25-bn-in-nov-gjepc-126121401045_1.html"
   },
   {
-    "source": "Business Standard Economy",
-    "priority": 2,
-    "title": "India's imports jump 45% to $91.7 bn in Nov, driven by higher oil imports",
-    "description": "India's merchandise exports rose 11.2 per cent year-on-year to $42.08 billion in November, while the trade deficit widened to $49.63 billion from $25 billion a year ago",
-    "pubDate": "Mon, 14 Dec 2026 18:02:01 +0530",
-    "url": "https://www.business-standard.com/economy/news/india-s-imports-jump-45-to-91-7-bn-in-nov-driven-by-higher-oil-imports-126121401012_1.html"
-  },
-  {
-    "source": "Business Standard Economy",
-    "priority": 2,
-    "title": "Drought-hit districts in Rajasthan to get livestock aid, medical assistance",
-    "description": "Rajasthan seeks fodder, water and veterinary support for livestock in drought-hit districts after a rainfall deficit of over 20% this monsoon.",
-    "pubDate": "Mon, 14 Dec 2026 18:01:57 +0530",
-    "url": "https://www.business-standard.com/economy/news/drought-hit-districts-in-rajasthan-to-get-livestock-aid-medical-assistance-126121401009_1.html"
-  },
-  {
-    "source": "Business Standard Economy",
-    "priority": 2,
-    "title": "Retail inflation stays above RBI's 6% ceiling for 2nd month at 6.17% in Nov",
-    "description": "Retail inflation rose to 6.17 per cent in November from 6.09 per cent in October, driven by higher food prices and a broad-based increase across 10 of 12 CPI divisions",
-    "pubDate": "Mon, 14 Dec 2026 16:54:31 +0530",
-    "url": "https://www.business-standard.com/economy/news/retail-inflation-stays-above-rbi-s-6-ceiling-for-2nd-month-at-6-17-in-nov-126121400876_1.html"
-  },
-  {
-    "source": "Business Standard Economy",
-    "priority": 2,
-    "title": "Very close to India-US trade deal, but not signing now: Commerce Secretary",
-    "description": "He said the ongoing Section 301 investigation by the US into alleged excess capacity was one of the factors holding up the signing of the agreement",
-    "pubDate": "Mon, 14 Dec 2026 16:45:51 +0530",
-    "url": "https://www.business-standard.com/economy/news/very-close-to-india-us-trade-deal-but-not-signing-now-commerce-secretary-126121400855_1.html"
+    "source": "Indian Defence News",
+    "title": "F-35 Not On India-US Agenda: Piyush Goyal Says Trade Talks, Not Fighter Jets, Drove Washington Visit",
+    "description": "Union Commerce and Industry Minister Piyush Goyal has dismissed speculation that India is considering the purchase of Lockheed Martin's F-35 stealth fighter jet as part of its engagement with the United States, making it clear that the aircraft was never part of the discussions during his visit to Washington, Economic Times reported.Goyal's clarification came after US President Donald Trump",
+    "pubDate": "2026-12-16T09:40:00.000+05:30",
+    "url": "https://www.indiandefensenews.in/2026/12/f-35-not-on-india-us-agenda-piyush.html"
   },
   {
     "source": "Indian Defence News",
-    "title": "Hindustan Aeronautics Set To Benefit As US Removes Extra Tariffs On Indian Aircraft Parts",
-    "description": "Hindustan Aeronautics Limited (HAL) and India’s wider aerospace manufacturing ecosystem are poised to gain from the United States’ decision to remove additional Section 232 tariffs on selected aircraft and aircraft components exported from India under the India-US Interim Bilateral Trade Agreement.The move reduces a key trade barrier for Indian aerospace manufacturers and defence suppliers,",
-    "pubDate": "2026-12-15T21:10:00.000+05:30",
-    "url": "https://www.indiandefensenews.in/2026/12/hindustan-aeronautics-set-to-benefit-as.html"
+    "title": "Design With Germany, Make In India: A New Era For Indo-German Strategic Partnership",
+    "description": "As India and Germany prepare to mark 75 years of diplomatic relations in 2027, both countries are seeking to elevate a long-standing relationship into a deeper strategic partnership centred on technology, industrial cooperation, defence, space and economic resilience, FirstPost reported.The renewed momentum follows discussions between Prime Minister Narendra Modi and German Chancellor Friedrich",
+    "pubDate": "2026-12-16T09:39:00.000+05:30",
+    "url": "https://www.indiandefensenews.in/2026/12/design-with-germany-make-in-india-new.html"
   },
   {
     "source": "Indian Defence News",
-    "title": "Union Commerce Minister Piyush Goyal Says India-US Trade Deal Celebrations To Follow",
-    "description": "Union Commerce and Industry Minister Piyush Goyal has described the newly signed India-US Bilateral Trade Agreement as the outcome of a coordinated national effort, saying negotiations were conducted in an exceptionally cordial atmosphere and involved strong support from multiple ministries across the Indian government.Speaking during an interview in Miami, Goyal said he did not encounter any",
-    "pubDate": "2026-12-15T21:09:00.000+05:30",
-    "url": "https://www.indiandefensenews.in/2026/12/union-commerce-minister-piyush-goyal.html"
+    "title": "India’s Indigenous Fighter Engine Push Gains Momentum As GTRE Rallies Industry For Strategic Self-Reliance",
+    "description": "India’s ambition to become a genuinely self-reliant aerospace power increasingly depends on one technology that has remained among the most difficult for any nation to master: advanced military jet engines.Recognising this reality, the Gas Turbine Research Establishment (GTRE) has intensified efforts to build a wholly indigenous fighter engine ecosystem, bringing together government agencies,",
+    "pubDate": "2026-12-16T09:38:00.000+05:30",
+    "url": "https://www.indiandefensenews.in/2026/12/indias-indigenous-fighter-engine-push.html"
   },
   {
     "source": "Indian Defence News",
-    "title": "Piyush Goyal: India's Rise As A Global Superpower Is Under Way",
-    "description": "Union Commerce and Industry Minister Piyush Goyal has described India’s newly concluded trade agreement with the United States as a major milestone that reflects the country’s emergence as a trusted global power and international partner under Prime Minister Narendra Modi’s leadership.Speaking at a press conference, Goyal called the agreement with the world’s largest economy a watershed moment in",
-    "pubDate": "2026-12-15T21:08:00.000+05:30",
-    "url": "https://www.indiandefensenews.in/2026/12/piyush-goyal-indias-rise-as-global.html"
+    "title": "Godrej Enterprises Secures Four-Year GE Aerospace Deal To Produce LEAP And GEnx Engine Tubing Components",
+    "description": "Godrej Enterprises Group has secured a four-year contract from GE Aerospace to manufacture critical tubing components for the LEAP and GEnx aircraft engine programs, further strengthening a partnership that has expanded steadily over the past five years, CNBCTV18 reported.Under the agreement, Godrej’s Aerospace business will produce specialised tubing systems used in the two engine families. The",
+    "pubDate": "2026-12-16T09:37:00.000+05:30",
+    "url": "https://www.indiandefensenews.in/2026/12/godrej-enterprises-secures-four-year-ge.html"
   },
   {
     "source": "Indian Defence News",
-    "title": "Lockheed To Build C-130J Aircraft In India; Its First Hub Outside US If It Wins IAF Deal; Calls Super Hercules A ‘No-Fail’ Aircraft",
-    "description": "Lockheed Martin has outlined plans to establish its first C-130J Super Hercules final assembly line outside the United States in India, if it secures the Indian Air Force’s requirement for 60 medium transport aircraft.The competition is intended to replace the IAF’s ageing Soviet-era An-32 and Il-76 fleets, with the C-130J and Embraer KC-390 emerging as the principal contenders.Speaking on the",
-    "pubDate": "2026-12-15T21:00:00.000+05:30",
-    "url": "https://www.indiandefensenews.in/2026/12/lockheed-martin-pitches-indias-first-c.html"
+    "title": "Midwest Energy Targets 5,000 Tons Rare Earth Magnet Capacity By 2029 After Launching India’s First NdFeB Magnet Plant",
+    "description": "Midwest Energy has unveiled its new rare earth permanent magnet manufacturing facility in Hyderabad and announced plans to invest ₹25 billion (₹2,500 crore) to expand production capacity to 5,000 tons per annum by 2029, positioning itself as a key player in India’s drive to strengthen domestic supply chains for critical industrial materials, Energy Economic Times reported.The company’s newly",
+    "pubDate": "2026-12-16T09:36:00.000+05:30",
+    "url": "https://www.indiandefensenews.in/2026/12/midwest-energy-targets-5000-tons-rare.html"
   },
   {
     "source": "Indian Defence News",
-    "title": "Piyush Goyal Says $500-Billion US Purchase Plan Not Legally Binding",
-    "description": "Union Commerce and Industry Minister Piyush Goyal has clarified that India’s proposed purchase of US goods worth $500 billion over the next five years under the interim India-US trade agreement should be viewed as an intention rather than a legally binding commitment.Speaking in Miami after the interim trade deal was signed in the presence of Prime Minister Narendra Modi and US President Donald",
-    "pubDate": "2026-12-15T20:59:00.000+05:30",
-    "url": "https://www.indiandefensenews.in/2026/12/piyush-goyal-says-500-billion-us.html"
+    "title": "MKU Hands Over First Overhauled IAF An-32 Aircraft, Boosting Private Sector Role In Aircraft Sustainment",
+    "description": "The Indian Air Force (IAF) has taken delivery of the first An-32 transport aircraft overhauled under a new partnership with MKU Limited, marking a significant expansion of private-sector participation in the maintenance of frontline military aircraft.The aircraft was formally handed over on 13 December 2026 at the 1 Base Repair Depot (BRD) at Air Force Station Kanpur in the presence of Defence",
+    "pubDate": "2026-12-16T09:35:00.000+05:30",
+    "url": "https://www.indiandefensenews.in/2026/12/mku-hands-over-first-overhauled-iaf-32.html"
   },
   {
     "source": "Indian Defence News",
-    "title": "Indian Navy To Establish Dedicated Directorate For Unmanned Systems As Robotic Warfare Push Accelerates",
-    "description": "The Indian Navy is on the verge of creating a dedicated Directorate for Unmanned Systems at Naval Headquarters in New Delhi, a move aimed at centralising the management, integration and operational employment of its rapidly expanding fleet of uncrewed platforms, The Hindu Business Line reported.According to sources, the proposal has already received approval from the highest levels of the naval",
-    "pubDate": "2026-12-15T20:57:00.000+05:30",
-    "url": "https://www.indiandefensenews.in/2026/12/indian-navy-to-establish-dedicated.html"
+    "title": "TEJAS MK-2 Flight-Test Planning Accelerates As First Prototype Nears Completion",
+    "description": "India’s TEJAS MK-2 fighter aircraft program has entered a significant new phase, with the structural assembly of the first prototype now in an advanced stage and preparations under way for the complex flight-testing campaign that will eventually lead to certification and operational service, The Tribune reported.The Aeronautical Development Agency (ADA), which is overseeing the development of the",
+    "pubDate": "2026-12-16T09:29:00.000+05:30",
+    "url": "https://www.indiandefensenews.in/2026/12/tejas-mk-2-flight-test-planning.html"
   },
   {
     "source": "Indian Defence News",
-    "title": "China’s Long March To Jet-Engine Independence: How Reverse Engineering, Russian Technology And Western Designs Helped Power Beijing’s Turbofan Dreams",
-    "description": "For decades, the biggest weakness in China’s military aviation industry was not its aircraft designs but the engines that powered them. While Chinese aerospace firms successfully developed increasingly capable fighters, they remained heavily dependent on foreign propulsion systems, particularly Russian engines, and benefited from access to Western technology that helped accelerate indigenous",
-    "pubDate": "2026-12-15T20:57:00.000+05:30",
-    "url": "https://www.indiandefensenews.in/2026/12/chinas-long-march-to-jet-engine.html"
-  },
-  {
-    "source": "Indian Defence News",
-    "title": "Trump Says He ‘Doesn’t Respect’ Some G20 Leaders As Warm PM Modi Ties Take Centre Stage",
-    "description": "US President Donald Trump said he did not respect some fellow G20 leaders “even in the slightest” during a dinner hosted at his Mar-a-Lago estate in Palm Beach, Florida, while describing most of the assembled world leaders as “unbelievable people”.The remarks came after the opening day of the G20 Summit in Florida, where leaders gathered for discussions on global economic growth, deregulation,",
-    "pubDate": "2026-12-15T20:57:00.000+05:30",
-    "url": "https://www.indiandefensenews.in/2026/12/trump-says-he-doesnt-respect-some-g20.html"
+    "title": "Olee.Space Unveils Indigenous 51 kW Directed Energy System, Expands India's Counter-Drone Capabilities",
+    "description": "Indian photonics and directed energy technology company Olee.Space has unveiled a new 51 kW directed energy system, marking a significant expansion of its indigenous high-energy laser portfolio and reinforcing India's growing capabilities in advanced counter-drone technologies.The newly introduced system builds upon Olee.Space's existing modular directed energy weapon family, which previously",
+    "pubDate": "2026-12-16T09:28:00.000+05:30",
+    "url": "https://www.indiandefensenews.in/2026/12/oleespace-unveils-indigenous-51-kw.html"
   },
   {
     "source": "SpaceNews",
@@ -3361,58 +3361,58 @@
   },
   {
     "source": "GKToday Current Affairs",
-    "title": "Supreme Court Seeks Report on UGC Equity Regulations",
-    "description": "On 7 December 2026, the Supreme Court asked a University Grants Commission (UGC) review committee to report on the University Grants Commission (Promotion of Equity in Higher Education...",
-    "pubDate": "December 15, 2026 Legal & Constitution Current Affairs",
-    "url": "https://www.gktoday.in/supreme-court-seeks-report-on-ugc-equity-regulations/"
+    "title": "UK takes 2027 G20 presidency; Manchester to host summit",
+    "description": "The United Kingdom took over the rotating G20 presidency when the 21st G20 Leaders’ Summit ended on 15 December 2026 in Doral, Florida, United States. The G20 is...",
+    "pubDate": "December 16, 2026 summits-conferences",
+    "url": "https://www.gktoday.in/uk-takes-2027-g20-presidency-manchester-to-host-summit/"
   },
   {
     "source": "GKToday Current Affairs",
-    "title": "Sai Sudharsan Sets List A Captaincy Record with 231",
-    "description": "Sai Sudharsan scored 231 runs from 153 balls for Tamil Nadu against Bihar at Sanosara Cricket Ground A in Rajkot on 14 December 2026. In the Vijay Hazare...",
-    "pubDate": "December 15, 2026 Bihar Sports Current Affairs Tamil Nadu",
-    "url": "https://www.gktoday.in/sai-sudharsan-sets-list-a-captaincy-record-with-231/"
+    "title": "India–EU Trade Agreement Cleared for Signature",
+    "description": "On 9 December 2026, the Council of the European Union authorised the signing and provisional application of the India–EU Free Trade Agreement (FTA), a trade pact between India...",
+    "pubDate": "December 16, 2026 Economy & Banking Current Affairs",
+    "url": "https://www.gktoday.in/india-eu-trade-agreement-cleared-for-signature/"
   },
   {
     "source": "GKToday Current Affairs",
-    "title": "Centre to Hold Stakeholder Consultations on Proposed Siang Multipurpose Project",
-    "description": "Central government teams are due to begin village-level stakeholder consultations on 17 December 2026 about the proposed 11,200 MW Siang Upper Multipurpose Project in Arunachal Pradesh’s Siang and...",
-    "pubDate": "December 15, 2026 Arunachal Pradesh Government Schemes Current Affairs",
-    "url": "https://www.gktoday.in/centre-to-hold-stakeholder-consultations-on-proposed-siang-multipurpose-project/"
+    "title": "India, Australia and Canada Advance ACITI Technology Plan",
+    "description": "On 15 December 2026, leaders of India, Australia and Canada advanced their existing ACITI partnership at a meeting in Miami on the sidelines of the G20 Leaders’ Summit....",
+    "pubDate": "December 16, 2026 Science & Technology",
+    "url": "https://www.gktoday.in/india-australia-and-canada-advance-aciti-technology-plan/"
   },
   {
     "source": "GKToday Current Affairs",
-    "title": "Northern Wheatear Recorded in Maharashtra for the First Time",
-    "description": "A male Northern Wheatear was recorded at the Tata Power Dam area in Lonavala, Maharashtra, on 29 November 2026. Birdwatchers Nachiket Likhite and Prathamesh Mone spotted it; bird...",
-    "pubDate": "December 15, 2026 Environment & Biodiversity Current Affairs Maharashtra",
-    "url": "https://www.gktoday.in/northern-wheatear-recorded-in-maharashtra-for-the-first-time/"
+    "title": "Vice Admiral C.R. Praveen Nair Takes Charge of National Defence College",
+    "description": "Vice Admiral C.R. Praveen Nair took charge as the 38th Commandant of the National Defence College (NDC) in New Delhi on 14 December 2026, succeeding Air Marshal Manish...",
+    "pubDate": "December 16, 2026 Defence Current Affairs",
+    "url": "https://www.gktoday.in/vice-admiral-c-r-praveen-nair-takes-charge-of-national-defence-college/"
   },
   {
     "source": "GKToday Current Affairs",
-    "title": "Indian Army Releases 20 Raga-Based Military Tunes",
-    "description": "Defence Minister Rajnath Singh released an album of 20 military tunes at Manekshaw Centre, Delhi Cantonment, New Delhi, on 15 December 2026. Based on Indian classical ragas, the...",
-    "pubDate": "December 15, 2026 Defence Current Affairs",
-    "url": "https://www.gktoday.in/indian-army-releases-20-raga-based-military-tunes/"
+    "title": "WHO prequalifies seven semaglutide products for diabetes",
+    "description": "On 14 December 2026, the World Health Organization (WHO) prequalified seven injectable semaglutide products made by Denmark-based Novo Nordisk for diabetes management. The products are pre-filled syringes and...",
+    "pubDate": "December 16, 2026 International / World Current Affairs",
+    "url": "https://www.gktoday.in/who-prequalifies-seven-semaglutide-products-for-diabetes/"
   },
   {
     "source": "GKToday Current Affairs",
-    "title": "HAL’s Light Utility Helicopter completes high-altitude trials in Ladakh",
-    "description": "Hindustan Aeronautics Limited (HAL) completed the second series of high-altitude trials for its indigenous Light Utility Helicopter (LUH) near Leh, Ladakh, with operations at elevations above 19,000 feet....",
-    "pubDate": "December 15, 2026 Defence Current Affairs",
-    "url": "https://www.gktoday.in/hals-light-utility-helicopter-completes-high-altitude-trials-in-ladakh/"
+    "title": "SEBI proposes uniform dormancy rules for demat and trading accounts",
+    "description": "On 14 December 2026, the Securities and Exchange Board of India (SEBI) proposed changing when demat accounts are treated as dormant across India. The proposal would extend the...",
+    "pubDate": "December 16, 2026 Economy & Banking Current Affairs",
+    "url": "https://www.gktoday.in/sebi-proposes-uniform-dormancy-rules-for-demat-and-trading-accounts/"
   },
   {
     "source": "GKToday Current Affairs",
-    "title": "Lockheed Martin Proposes C-130J Production Hub in India",
-    "description": "Lockheed Martin has proposed setting up a C-130J Super Hercules production hub in India, outside the United States. The proposal, announced on 15 December 2026, depends on the...",
-    "pubDate": "December 15, 2026 Defence Current Affairs",
-    "url": "https://www.gktoday.in/lockheed-martin-proposes-c-130j-production-hub-in-india/"
+    "title": "‘We Were Here’ reaches the 99th Oscars shortlist",
+    "description": "Pranav Bhasin’s 11-minute film We Were Here was shortlisted in the Live Action Short Film category for the 99th Academy Awards on December 15, 2026. It is one...",
+    "pubDate": "December 16, 2026 Awards, Honours & Persons in News",
+    "url": "https://www.gktoday.in/we-were-here-reaches-the-99th-oscars-shortlist/"
   },
   {
     "source": "GKToday Current Affairs",
-    "title": "ILS Bhubaneswar Researchers Identify Muscle-Development Protein",
-    "description": "Researchers at the BRIC-Institute of Life Sciences (ILS), Bhubaneswar, identified circSmad1-194aa, a 194-amino-acid protein produced from a circular RNA linked to the Smad1 gene. The finding was published...",
-    "pubDate": "December 15, 2026 Science & Technology",
-    "url": "https://www.gktoday.in/ils-bhubaneswar-researchers-identify-muscle-development-protein/"
+    "title": "IAF’s Three HTT-40 Trainers Scheduled for Formal Induction",
+    "description": "The Indian Air Force (IAF) is reported to be scheduled to formally induct three indigenous HTT-40 basic trainer aircraft on 22 December 2026 at Air Force Station Tambaram...",
+    "pubDate": "December 16, 2026 Defence Current Affairs",
+    "url": "https://www.gktoday.in/iafs-three-htt-40-trainers-scheduled-for-formal-induction/"
   }
 ]
