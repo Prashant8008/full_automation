@@ -1,27 +1,6 @@
 [
   {
     "date": "2026-12-09",
-    "topic": "MICROSOFT: AI AGENTS EVADE HUMANS, INVENTED THEIR OWN LANGUAGE, CALLS FOR LAWS TO RESTRICT DANGERS",
-    "headline": "MICROSOFT: AI AGENTS EVADE HUMANS, INVENTED THEIR OWN LANGUAGE, CALLS FOR LAWS TO RESTRICT DANGERS",
-    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-    "post_num": 5
-  },
-  {
-    "date": "2026-12-09",
-    "topic": "ETHEREAL EXPLORATION EYES UP TO $30 MN AS INVESTOR INTEREST IN SPACETECH GROWS",
-    "headline": "ETHEREAL EXPLORATION EYES UP TO $30 MN AS INVESTOR INTEREST IN SPACETECH GROWS",
-    "url": "https://www.livemint.com/news/ethereal-exploration-eyes-up-to-30-million-as-investor-interest-in-spacetech-grows-11796793310187.html",
-    "post_num": 1
-  },
-  {
-    "date": "2026-12-09",
-    "topic": "WHY IRAN DECLARED A PUBLIC HOLIDAY AMID FUEL CRISIS: HOW US BLOCKADE IS WORSENING ENERGY SHORTAGES",
-    "headline": "WHY IRAN DECLARED A PUBLIC HOLIDAY AMID FUEL CRISIS: HOW US BLOCKADE IS WORSENING ENERGY SHORTAGES",
-    "url": "https://www.livemint.com/news/world/why-iran-declared-a-public-holiday-amid-fuel-crisis-how-us-blockade-is-worsening-energy-shortages-11796805897722.html",
-    "post_num": 2
-  },
-  {
-    "date": "2026-12-09",
     "topic": "WOMAN WINS CAPITAL GAINS TAX RELIEF: SHE SOLD HER WEDDING GOLD AND EQUITY SHARES TO BUY HER \u20b97.5-CRORE OOTY BUNGALOW",
     "headline": "WOMAN WINS CAPITAL GAINS TAX RELIEF: SHE SOLD HER WEDDING GOLD AND EQUITY SHARES TO BUY HER \u20b97.5-CRORE OOTY BUNGALOW",
     "url": "https://www.livemint.com/news/india/woman-wins-capital-gains-tax-relief-she-sold-her-wedding-gold-and-equity-shares-to-buy-her-7-5-crore-ooty-bungalow-11796803254606.html",
@@ -417,6 +396,27 @@
     "topic": "IAF PUSHES AI FOR AIRCRAFT MAINTENANCE AND FATIGUE TRACKING",
     "headline": "IAF PUSHES AI FOR AIRCRAFT MAINTENANCE AND FATIGUE TRACKING",
     "url": "https://idrw.org/indian-air-force-ai-maintenance-fatigue-tracking-requirements/",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "BANGLADESH: \u2018GREATER BENGAL\u2019 MAP INCLUDING INDIAN STATES RAISES QUESTIONS",
+    "headline": "BANGLADESH: \u2018GREATER BENGAL\u2019 MAP INCLUDING INDIAN STATES RAISES QUESTIONS",
+    "url": "https://stratnewsglobal.com/neighbours/bangladesh/bangladesh-greater-bengal-map-including-indian-states-raises-questions/",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "LOCKHEED TARGETS 1,560 F-35S ACROSS TEN PRODUCTION LOTS",
+    "headline": "LOCKHEED TARGETS 1,560 F-35S ACROSS TEN PRODUCTION LOTS",
+    "url": "https://idrw.org/us-f35-850-aircraft-ten-year-production-framework-congress/",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "INDIA\u2019S OIL GAMBIT IN WASHINGTON\u2019S BACKYARD",
+    "headline": "INDIA\u2019S OIL GAMBIT IN WASHINGTON\u2019S BACKYARD",
+    "url": "https://stratnewsglobal.com/south-america/venezuela/indias-oil-gambit-in-washingtons-backyard/",
     "post_num": 3
   }
 ]
