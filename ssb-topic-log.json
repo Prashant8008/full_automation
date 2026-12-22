@@ -1,11 +1,6 @@
 [
   {
     "date": "2026-12-08",
-    "topic": "OIR",
-    "post_num": 6
-  },
-  {
-    "date": "2026-12-08",
     "topic": "TAT",
     "post_num": 6
   },
@@ -147,6 +142,11 @@
   {
     "date": "2026-12-22",
     "topic": "PPDT",
+    "post_num": 6
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "OIR",
     "post_num": 6
   }
 ]
