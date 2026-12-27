@@ -1,27 +1,6 @@
 [
   {
     "date": "2026-12-17",
-    "topic": "UN CAUTIONS DIPLOMATS IN DHAKA CITES POLITICAL SITUATION AND SECURITY CONCERNS",
-    "headline": "UN CAUTIONS DIPLOMATS IN DHAKA CITES POLITICAL SITUATION AND SECURITY CONCERNS",
-    "url": "https://stratnewsglobal.com/neighbours/bangladesh/un-cautions-diplomats-in-dhaka-cites-political-situation-and-security-concerns/",
-    "post_num": 1
-  },
-  {
-    "date": "2026-12-17",
-    "topic": "INDIA\u2019S 300 KM PINAKA ROCKET REQUIRES MAJOR PROPULSION UPGRADE",
-    "headline": "INDIA\u2019S 300 KM PINAKA ROCKET REQUIRES MAJOR PROPULSION UPGRADE",
-    "url": "https://idrw.org/pinaka-mk4-300km-range-propellant-airframe-design/",
-    "post_num": 2
-  },
-  {
-    "date": "2026-12-17",
-    "topic": "ISRO TESTS NEW TWO-STAGE MAIN PARACHUTE DESIGN FOR GAGANYAAN",
-    "headline": "ISRO TESTS NEW TWO-STAGE MAIN PARACHUTE DESIGN FOR GAGANYAAN",
-    "url": "https://idrw.org/isro-tests-new-two-stage-main-parachute-design-for-gaganyaan/",
-    "post_num": 3
-  },
-  {
-    "date": "2026-12-17",
     "topic": "ARCHAEOLOGISTS UNCOVER 246 TOOLMAKING AREAS AT ANCIENT NEANDERTHAL SITE IN FRANCE",
     "headline": "ARCHAEOLOGISTS UNCOVER 246 TOOLMAKING AREAS AT ANCIENT NEANDERTHAL SITE IN FRANCE",
     "url": "https://indiandefencereview.com/archaeologists-246-toolmaking-areas-site/",
@@ -417,6 +396,27 @@
     "topic": "ZETATEK SUPPLIES PRECISION GIMBALS FOR INDIA'S NEW 51 KW LASER DEW SYSTEM",
     "headline": "ZETATEK SUPPLIES PRECISION GIMBALS FOR INDIA'S NEW 51 KW LASER DEW SYSTEM",
     "url": "https://idrw.org/zetatek-precision-gimbals-india-51kw-laser-dew/",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "IAF ADOPTS AI PREDICTIVE MAINTENANCE FOR SU-30MKI, TEJAS AND AMCA FIGHTER JETS",
+    "headline": "IAF ADOPTS AI PREDICTIVE MAINTENANCE FOR SU-30MKI, TEJAS AND AMCA FIGHTER JETS",
+    "url": "https://idrw.org/iaf-ai-predictive-maintenance-su30mki-tejas-amca/",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "RELIANCE PLANS MULTI-ENGINE DEVELOPMENT FACILITY IN ANDHRA PRADESH",
+    "headline": "RELIANCE PLANS MULTI-ENGINE DEVELOPMENT FACILITY IN ANDHRA PRADESH",
+    "url": "https://idrw.org/reliance-bharat-propulsion-complex-andhra-pradesh-amca-engine/",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "DRDO'S NASM-SR MISSILE TO ARM INDIAN NAVY'S MH-60R SEAHAWKS AFTER SUCCESSFUL TRIALS",
+    "headline": "DRDO'S NASM-SR MISSILE TO ARM INDIAN NAVY'S MH-60R SEAHAWKS AFTER SUCCESSFUL TRIALS",
+    "url": "https://idrw.org/drdo-nasm-sr-mh-60r-seahawk-integration/",
     "post_num": 3
   }
 ]
