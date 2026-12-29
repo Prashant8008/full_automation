@@ -1,27 +1,6 @@
 [
   {
     "date": "2026-12-19",
-    "topic": "HUMBOLDT SUBMARINE CABLE CONNECTS CHILE TO ASIA-PACIFIC REGION",
-    "headline": "HUMBOLDT SUBMARINE CABLE CONNECTS CHILE TO ASIA-PACIFIC REGION",
-    "url": "https://stratnewsglobal.com/technology/humboldt-submarine-cable-chile-south-america-asia-pacific/",
-    "post_num": 1
-  },
-  {
-    "date": "2026-12-19",
-    "topic": "ANTHROPIC RESTRICTS CLAUDE AI RESEARCH CAPABILITIES TO SLOW ADVANCED MODEL DEVELOPMENT",
-    "headline": "ANTHROPIC RESTRICTS CLAUDE AI RESEARCH CAPABILITIES TO SLOW ADVANCED MODEL DEVELOPMENT",
-    "url": "https://stratnewsglobal.com/technology/anthropic-ai-safeguards-claude-llm-pretraining-restrictions/",
-    "post_num": 2
-  },
-  {
-    "date": "2026-12-19",
-    "topic": "LT GEN MADANRAJ PANDE REVIEWS OPERATIONAL READINESS ALONG LAC IN LADAKH AND URGES TROOPS TO ADOPT EMERGING TECHNOLOGIES",
-    "headline": "LT GEN MADANRAJ PANDE REVIEWS OPERATIONAL READINESS ALONG LAC IN LADAKH AND URGES TROOPS TO ADOPT EMERGING TECHNOLOGIES",
-    "url": "https://www.ssbcrack.com/2026/12/lt-gen-madanraj-pande-reviews-operational-readiness-along-lac-in-ladakh-urges-troops-to-adopt-emerging-technologies.html",
-    "post_num": 3
-  },
-  {
-    "date": "2026-12-19",
     "topic": "FRANCE AND UKRAINE TEAM UP TO DEVELOP FREYJA MISSILE DEFENCE SYSTEM BY 2027 TO CHALLENGE PATRIOT",
     "headline": "FRANCE AND UKRAINE TEAM UP TO DEVELOP FREYJA MISSILE DEFENCE SYSTEM BY 2027 TO CHALLENGE PATRIOT",
     "url": "https://idrw.org/europe-freyja-anti-ballistic-missile-system-2027/",
@@ -417,6 +396,27 @@
     "topic": "PENTAGON REINFORCES GUANTANAMO BAY AHEAD OF US STRIKES ON CUBA",
     "headline": "PENTAGON REINFORCES GUANTANAMO BAY AHEAD OF US STRIKES ON CUBA",
     "url": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
+    "post_num": 3
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "PHILIPPINES CONFIRMS GETTING TEJAS MK1A AND AKASH OFFER FROM INDIA",
+    "headline": "PHILIPPINES CONFIRMS GETTING TEJAS MK1A AND AKASH OFFER FROM INDIA",
+    "url": "https://idrw.org/india-tejas-akash-philippines-defence-pitch/",
+    "post_num": 1
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "BOMBARDIER COULD PARTNER JIO DEFENCE FOR ADVANCED MILITARY AIRCRAFT",
+    "headline": "BOMBARDIER COULD PARTNER JIO DEFENCE FOR ADVANCED MILITARY AIRCRAFT",
+    "url": "https://idrw.org/reliance-jio-defence-spy-satellites-bombardier-aircraft/",
+    "post_num": 2
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "INDIAN STARTUP NAKSHATRA AEROSPACE PREPARES VX-3 HYPERSONIC ENGINE TEST",
+    "headline": "INDIAN STARTUP NAKSHATRA AEROSPACE PREPARES VX-3 HYPERSONIC ENGINE TEST",
+    "url": "https://idrw.org/nakshatra-aerospace-plans-january-1-engine-test-for-vx-3/",
     "post_num": 3
   }
 ]
