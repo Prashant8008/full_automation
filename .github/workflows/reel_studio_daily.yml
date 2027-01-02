@@ -154,7 +154,7 @@ jobs:
             echo "::notice::$up of $made reels on YouTube. $(grep -o 'https://www.youtube.com/shorts/[^ ]*' ../publish.log | tr '\n' ' ')"
             [ "$up" = "$made" ] || { echo "::error::Some reels were not uploaded to YouTube"; bad=1; }
           fi
-          if [ -n "$TELEGRAM_BOT_TOKEN" ]; then
+          if [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
             tg=$(grep -c 'Video delivered successfully to Telegram' ../publish.log || true)
             echo "::notice::$tg of $made reels on Telegram"
             [ "$tg" = "$made" ] || { echo "::error::Some reels were not sent to Telegram"; bad=1; }

@@ -68,7 +68,7 @@ def publish(args):
         step([PY, "publish_to_youtube.py", "--all"], "YouTube Shorts", required=False)
 
     # before Instagram, which waits between posts
-    if args.telegram and os.environ.get("TELEGRAM_BOT_TOKEN"):
+    if args.telegram and os.environ.get("TELEGRAM_BOT_TOKEN", "").strip() and os.environ.get("TELEGRAM_CHAT_ID", "").strip():  # never guess the chat
         step([PY, "publish_to_telegram.py"], "Telegram", required=False)
 
     if not args.skip_instagram:
