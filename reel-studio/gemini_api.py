@@ -17,7 +17,7 @@ _busy = {}
 
 
 def key():
-    k = os.environ.get("GEMINI_API_KEY")
+    k = (os.environ.get("GEMINI_API_KEY") or "").strip()
     if k:
         return k
     try:

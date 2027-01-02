@@ -36,6 +36,8 @@ if os.path.exists(env_path):
 access_token = os.environ.get("FACEBOOK_ACCESS_TOKEN", access_token)
 ig_user_id = os.environ.get("INSTAGRAM_BUSINESS_ACCOUNT_ID", ig_user_id)
 location_id = os.environ.get("INSTAGRAM_LOCATION_ID", location_id)
+# a key pasted with a stray space or line break breaks the upload header
+access_token, ig_user_id, location_id = ((v or "").strip() or None for v in (access_token, ig_user_id, location_id))
 if os.environ.get("DRY_RUN"):
     dry_run = os.environ.get("DRY_RUN").lower() in ("true", "1", "yes")
 

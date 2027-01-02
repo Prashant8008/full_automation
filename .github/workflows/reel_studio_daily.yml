@@ -37,13 +37,13 @@ jobs:
       FACEBOOK_ACCESS_TOKEN: ${{ secrets.FACEBOOK_ACCESS_TOKEN }}
       INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: reel-studio/requirements.txt
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
 
@@ -54,15 +54,23 @@ jobs:
         run: |
           python - <<'E'
           import os, sys, requests
-          r = requests.get(f"https://graph.facebook.com/v21.0/{os.environ['INSTAGRAM_BUSINESS_ACCOUNT_ID']}", params={"fields": "username"},
-                           headers={"Authorization": "OAuth " + os.environ["FACEBOOK_ACCESS_TOKEN"]}, timeout=30).json()
+          raw = {k: os.environ.get(k, "") for k in ("FACEBOOK_ACCESS_TOKEN", "INSTAGRAM_BUSINESS_ACCOUNT_ID", "GEMINI_API_KEY")}
+          for k, v in raw.items():
+              if not v.strip():
+                  print(f"::{'warning' if k.startswith('GEMINI') else 'error'}::The repo secret {k} is missing or empty")
+              elif v != v.strip():
+                  print(f"::notice::The repo secret {k} has a stray space or line break (handled)")
+          try:
+              r = requests.get("https://graph.facebook.com/v21.0/" + raw["INSTAGRAM_BUSINESS_ACCOUNT_ID"].strip(), params={"fields": "username"},
+                               headers={"Authorization": "OAuth " + raw["FACEBOOK_ACCESS_TOKEN"].strip()}, timeout=30).json()
+          except Exception as e:
+              r = {"error": {"type": type(e).__name__}}
           name = r.get("username")
           if name != "ssb.connect":
-              print(f"::error::Instagram sign-in problem: {name or (r.get('error') or {}).get('type', 'no answer')}. Renew FACEBOOK_ACCESS_TOKEN in the repo secrets.")
+              err = r.get("error") or {}
+              print(f"::error::Instagram sign-in problem: {name or err.get('type', 'no answer')} (code {err.get('code', '-')}). Renew FACEBOOK_ACCESS_TOKEN in the repo secrets.")
               sys.exit(1)
           print("::notice::Instagram sign-in works for @" + name)
-          if not os.environ.get("GEMINI_API_KEY"):
-              print("::warning::GEMINI_API_KEY is empty: the backup voice and plain scripts will be used")
           E
 
       - name: Make the reels
