@@ -1,11 +1,7 @@
 name: Daily Instagram Post Pipeline
 
 on:
-  schedule:
-    # Morning Run: Daily at 02:00 UTC (7:30 AM IST) - standard daily batch
-    - cron: '0 2 * * *'
-    # Evening Run: Daily at 13:00 UTC (6:30 PM IST) - checks for breaking news / evening batch
-    - cron: '0 13 * * *'
+  # Automatic schedule removed on 2027-01-02: reel_studio_daily.yml posts the daily reels now.
   workflow_dispatch:
     inputs:
       require_new:
