@@ -1,0 +1,114 @@
+name: Reel Studio daily reels
+
+# Makes 4 reels (hero, news, WAT, SRT) and posts them to Instagram. Code: ./reel-studio
+on:
+  schedule:
+    # 5:53 AM IST. GitHub often starts scheduled jobs 6 to 7 hours late, so posting usually begins around 1 PM IST.
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+    inputs:
+      post:
+        description: 'Post to Instagram (untick to only test)'
+        type: boolean
+        default: true
+  push:
+    branches: [reel-studio-test]   # test run: makes the reels, posts nothing
+
+concurrency:
+  group: instagram-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    defaults:
+      run:
+        shell: bash
+        working-directory: reel-studio
+    env:
+      TZ: Asia/Kolkata
+      PYTHONIOENCODING: utf-8
+      POSTING: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.post) }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      FACEBOOK_ACCESS_TOKEN: ${{ secrets.FACEBOOK_ACCESS_TOKEN }}
+      INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: reel-studio/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Python packages
+        run: pip install -q -r requirements.txt
+
+      - name: Check the Instagram sign-in
+        run: |
+          python - <<'E'
+          import os, sys, requests
+          r = requests.get(f"https://graph.facebook.com/v21.0/{os.environ['INSTAGRAM_BUSINESS_ACCOUNT_ID']}", params={"fields": "username"},
+                           headers={"Authorization": "OAuth " + os.environ["FACEBOOK_ACCESS_TOKEN"]}, timeout=30).json()
+          name = r.get("username")
+          if name != "ssb.connect":
+              print(f"::error::Instagram sign-in problem: {name or (r.get('error') or {}).get('type', 'no answer')}. Renew FACEBOOK_ACCESS_TOKEN in the repo secrets.")
+              sys.exit(1)
+          print("::notice::Instagram sign-in works for @" + name)
+          if not os.environ.get("GEMINI_API_KEY"):
+              print("::warning::GEMINI_API_KEY is empty: the backup voice and plain scripts will be used")
+          E
+
+      - name: Make the reels
+        run: |
+          set -o pipefail
+          python run.py --generate 2>&1 | tee ../generate.log
+          echo "::notice::$(grep -c '^✅ output/reel_' ../generate.log) reels made. Voices: $(grep -o 'Voice: [^,]*' ../generate.log | sort | uniq -c | tr -s ' \n' ' ')"
+
+      # saved before posting: a story may be skipped after a failure, but is never posted twice
+      - name: Save the logs
+        if: env.POSTING == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in hero-story-log.json news-card-log.json ssb-practice-log.json ssb_practice.json; do [ -f "$f" ] && git add "$f"; done
+          git diff --staged --quiet || git commit -q -m "Reel Studio: daily logs [skip ci]"
+          for i in 1 2 3; do git push -q && exit 0; git pull -q --rebase; done
+          exit 1
+
+      - name: Post to Instagram
+        if: env.POSTING == 'true'
+        env:
+          DRY_RUN: 'false'
+        run: |
+          # never before 9 AM IST, even when GitHub starts on time
+          now=$(date +%s); nine=$(date -d 'today 09:00' +%s)
+          if [ "${{ github.event_name }}" = schedule ] && [ $now -lt $nine ]; then echo "Waiting until 9 AM IST"; sleep $((nine - now)); fi
+          made=$(ls output/reel_*.mp4 | wc -l)
+          python run.py --publish --skip-youtube --stagger-sec 2700 2>&1 | tee ../publish.log
+          posted=$(grep -c 'Published Reel! Post ID: [0-9]' ../publish.log || true)
+          echo "::notice::$posted of $made reels posted. $(grep -o 'https://www.instagram.com/reel/[^ ]*' ../publish.log | tr '\n' ' ')"
+          [ "$posted" = "$made" ] || { echo "::error::Some reels were not posted"; exit 1; }
+
+      - name: Test report (nothing is posted)
+        if: env.POSTING != 'true'
+        env:
+          DRY_RUN: 'true'
+        run: |
+          python publish_to_instagram.py --stagger-sec 1 | tee ../publish.log
+          mkdir -p ../test-report; cp ../generate.log ../publish.log ../test-report/
+          FF=$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')
+          for f in output/reel_*.mp4; do
+            n=$(basename "$f" .mp4)
+            "$FF" -v error -y -i "$f" -vf "fps=1/4,scale=270:-1,tile=8x2" -frames:v 1 "../test-report/$n.jpg"
+            { echo "== $n"; "$FF" -hide_banner -i "$f" -af ebur128 -vf blackdetect=d=0.4 -f null - 2>&1 | grep -E 'Duration|Video: h264|black_start|^ +I:' ; } >> ../test-report/media.txt
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          cd .. && git add -f test-report && git commit -q -m "Test report [skip ci]" && git push -q

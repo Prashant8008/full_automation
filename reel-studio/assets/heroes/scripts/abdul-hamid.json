@@ -1,0 +1,107 @@
+{
+ "hook": "Eight enemy tanks against one open jeep. How did he do it?",
+ "hook_quote": "Hamid destroyed eight Pakistani tanks and was killed in action while destroying the ninth tank",
+ "hook_title": "Eight tanks. One open jeep.",
+ "intro": "In September 1965, Company Quartermaster Havildar Abdul Hamid fought at Asal Uttar in Punjab.",
+ "life": {
+  "text": "Born in Dhamupur village, he joined the army in December 1954.",
+  "quote": "Hamid joined the army in December 1954",
+  "steps": [
+   [
+    "1933",
+    "Born in Dhamupur village"
+   ],
+   [
+    "1954",
+    "Joined the Indian Army"
+   ],
+   [
+    "1965",
+    "Asal Uttar, Khem Karan sector"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "At 7:30 in the morning, his men heard the first rumble of enemy tanks.",
+   "quote": "At 7:30 am they heard the first rumbles of Pakistani tanks",
+   "action": "tankline",
+   "screen": "THEY ARE COMING",
+   "checked": true
+  },
+  {
+   "text": "They held their fire until the first tank was just 30 feet away. Then Hamid fired.",
+   "quote": "The battalion held their fire until a tank 30 feet (9.1 m) away was hit by Hamid with his RCL gun",
+   "action": "gunsight",
+   "screen": "HOLD YOUR FIRE",
+   "checked": true,
+   "count": {
+    "value": "30",
+    "label": "FEET AWAY"
+   }
+  },
+  {
+   "text": "Next day, enemy jets attacked too. By evening, he had knocked out four tanks.",
+   "quote": "The Pakistanis made armoured attacks at 9:30, 11:30 am and 2:30 pm. By the evening, Hamid had knocked out four tanks",
+   "action": "tanks",
+   "screen": "",
+   "checked": true,
+   "enemies": 4,
+   "count": {
+    "value": "4",
+    "label": "TANKS KNOCKED OUT"
+   }
+  },
+  {
+   "text": "Soon his unit had only jeep guns and mines left against the Patton tanks.",
+   "quote": "As a result, the 4 Grenadiers were left with only RCL guns and mines",
+   "action": "mines",
+   "screen": "ONLY JEEP GUNS LEFT",
+   "checked": true
+  },
+  {
+   "text": "On 10 September, three more tanks came. He hit one, then another.",
+   "quote": "On 10 September at about 8:00 am the first wave of three tanks",
+   "action": "tanks",
+   "screen": "THE LAST MORNING",
+   "checked": true,
+   "enemies": 3
+  },
+  {
+   "text": "Shells fell around his open jeep. He told his men to take cover and drove on.",
+   "quote": "Since his open jeep was vulnerable to the shelling, he moved to another position and ordered his men to take cover",
+   "action": "drive",
+   "screen": "HE DROVE ON",
+   "checked": true
+  },
+  {
+   "text": "Alone, he faced one last tank. Both fired together. He made the supreme sacrifice.",
+   "quote": "Alone and unable to change his position, he fired at the tank as it fired at him",
+   "action": "gunsight",
+   "screen": "ALONE",
+   "checked": true,
+   "then": "memorial"
+  }
+ ],
+ "legacy": {
+  "text": "Today, an island in the Andaman and Nicobar region carries his name: Hamid Island.",
+  "quote": "One of these islands was named Hamid Island as a tribute to Abdul Hamid",
+  "action": "flag",
+  "screen": "HAMID ISLAND",
+  "checked": true
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "What gave him more strength: courage or duty? Jai Hind!",
+ "ask_choices": [
+  "Courage",
+  "Duty"
+ ],
+ "tags": [
+  "#AbdulHamid",
+  "#AsalUttar",
+  "#1965War",
+  "#IndianArmy",
+  "#Bravehearts",
+  "#JaiHind"
+ ]
+}

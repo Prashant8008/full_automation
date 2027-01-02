@@ -1,0 +1,102 @@
+{
+ "hook": "Nine men at a forward post, attacked three times. Could you hold it?",
+ "hook_quote": "nine personnel manning the forward post of the second picket at Tain Dhar. Singh and his section were able to ward off three successive attempts",
+ "hook_title": "Nine men. Three attacks.",
+ "intro": "In February 1948, Naik Jadunath Singh of the Rajput Regiment held a post in Tain Dhar.",
+ "life": {
+  "text": "Born in Shahjahanpur, he grew up wrestling on farms before joining the British Indian Army.",
+  "quote": "Born in a Rathore Rajput family on 21 November 1916 in Khajuri village of Shahjahanpur, Uttar Pradesh.",
+  "steps": [
+   [
+    "1941",
+    "Enlisted in the Rajput Regiment"
+   ],
+   [
+    "1942",
+    "Fought in the Burma campaign"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "At 6:40 am, Pakistani forces attacked the ridge while it was dark and foggy.",
+   "quote": "On the morning of 6 February 1948, at 6:40 am IST, Pakistani forces opened fire",
+   "action": "defend",
+   "then": "",
+   "screen": "ATTACK AT DAWN",
+   "count": null,
+   "enemies": 5,
+   "friends": 9,
+   "night": true,
+   "weather": "fog"
+  },
+  {
+   "text": "He used his small force to beat back the first enemy attempt, leaving four men wounded.",
+   "quote": "Displaying great valour and superb qualities of leadership Naik Jadunath Singh so used the small force at his disposal that the enemy retired",
+   "action": "fire",
+   "then": "",
+   "screen": "FIRST WAVE REPULSED",
+   "count": null,
+   "enemies": 5,
+   "friends": 9,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "During the second assault, he took over a Bren gun despite his arm wound.",
+   "quote": "Naik Jadunath Singh, though wounded in the right arm, personally took over the Bren gun from the wounded Bren gunner.",
+   "action": "wounded",
+   "then": "fire",
+   "screen": "WOUNDED BUT FIGHTING",
+   "count": null,
+   "enemies": 8,
+   "friends": 9,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "His fire was so devastating that the enemy retreated in total chaos.",
+   "quote": "His fire was so devastating, that what looked like impending defeat was turned into a victory and the enemy retreated in chaos",
+   "action": "fire",
+   "then": "",
+   "screen": "VICTORY AT POST",
+   "count": null,
+   "enemies": 8,
+   "friends": 4,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He charged the enemy alone with a Sten gun and laid down his life.",
+   "quote": "finally with the Sten gun, made a most magnificent single-handed charge on the advancing enemy, who, completely taken by surprise, fled",
+   "action": "charge",
+   "then": "memorial",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 10,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "His name is inscribed on the Balidan Stambh memorial pillars near the eternal flame.",
+  "quote": "His name is displayed near the eternal flame and as relief mural on the semi circumference wall",
+  "action": "memorial",
+  "screen": "ETERNAL REMEMBRANCE"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Should every school teach his story? Jai Hind!",
+ "ask_choices": [
+  "Yes, every school",
+  "Tell us why"
+ ],
+ "tags": [
+  "#IndianArmy",
+  "#Gallantry",
+  "#RajputRegiment",
+  "#TainDhar",
+  "#NDA",
+  "#SSBConnect"
+ ]
+}

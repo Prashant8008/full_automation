@@ -1,0 +1,120 @@
+{
+ "hook": "Would you crawl straight into enemy fire to silence a machine gun?",
+ "hook_quote": "Without a thought for his personal safety, despite his serious injury and the heavy volume of enemy fire, crawled forward till he reached the building",
+ "hook_title": "SILENCING THE GUNS",
+ "intro": "In December 1971, Lance Naik Albert Ekka of the Brigade of the Guards held a post in Gangasagar.",
+ "life": {
+  "text": "Albert Ekka was born on 27 December 1942 into a Christian Kurukh family in Zari.",
+  "quote": "Albert Ekka was born on 27 December 1942 into a Christian Kurukh family in the village of Zari",
+  "steps": [
+   [
+    "1942",
+    "Born in Zari village"
+   ],
+   [
+    "1962",
+    "Enrolled in the Bihar Regiment"
+   ],
+   [
+    "1968",
+    "Transferred to 14 Guards"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "His company faced heavy shelling during the assault on the well fortified position.",
+   "quote": "The assaulting troops were subjected to intense shelling and heavy small-arms fire, but they charged onto the objective",
+   "action": "shelling",
+   "then": "charge",
+   "screen": "HEAVY SHELLING",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He charged an enemy bunker and silenced its light machine gun.",
+   "quote": "he charged the enemy bunker, bayoneted two enemy soldiers and silenced the LMG.",
+   "action": "charge",
+   "then": "",
+   "screen": "BUNKER SILENCED",
+   "count": null,
+   "enemies": 2,
+   "friends": 0,
+   "night": false,
+   "weather": "",
+   "checked": true
+  },
+  {
+   "text": "Though seriously wounded, he fought through the objective clearing bunker after bunker.",
+   "quote": "Though seriously wounded in this encounter, he continued to fight alongside his comrades through the mile deep objective, clearing bunker after bunker",
+   "action": "wounded",
+   "then": "bunkers",
+   "screen": "WOUNDED YET FIGHTING",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He crawled forward under heavy fire and lobbed a grenade into the building.",
+   "quote": "despite his serious injury and the heavy volume of enemy fire, crawled forward till he reached the building and lobbed a grenade into the bunker",
+   "action": "crawl",
+   "then": "grenade",
+   "screen": "CRAWLING FORWARD",
+   "count": null,
+   "enemies": 1,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He scaled a side wall and silenced the medium machine gun too.",
+   "quote": "scaled a side wall and entering the bunker, bayoneted the enemy soldier who was still firing and thus silenced the machine-gun",
+   "action": "climb",
+   "then": "",
+   "screen": "SCALING THE WALL",
+   "count": null,
+   "enemies": 1,
+   "friends": 0,
+   "night": false,
+   "weather": "",
+   "checked": true
+  },
+  {
+   "text": "He made the supreme sacrifice after ensuring the success of the attack.",
+   "quote": "received serious injuries and succumbed to them after the capture of the objective. In this action, Lance Naik Albert Ekka displayed the most conspicuous valour and determination and made the supreme sacrifice",
+   "action": "memorial",
+   "then": "",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "A major intersection in Ranchi was named Albert Ekka Chowk, which bears his statue.",
+  "quote": "naming the major intersection in front of Firayalal store in Ranchi as Albert Ekka Chowk, which also bears his statue.",
+  "action": "memorial",
+  "screen": "ALBERT EKKA CHOWK"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Should every school teach his story? Jai Hind!",
+ "ask_choices": [
+  "Yes, every school",
+  "Tell us why"
+ ],
+ "tags": [
+  "#AlbertEkka",
+  "#ParamVirChakra",
+  "#IndianArmy",
+  "#1971War",
+  "#Bravery",
+  "#SSBConnect"
+ ]
+}

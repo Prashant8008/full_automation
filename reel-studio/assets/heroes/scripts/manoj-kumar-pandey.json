@@ -1,0 +1,105 @@
+{
+ "hook": "Wounded in the shoulder and leg, would you still charge?",
+ "hook_quote": "Although wounded in the shoulder and leg, he pressed on his solitary charge",
+ "hook_title": "He kept charging",
+ "intro": "In July 1999, Lieutenant Manoj Kumar Pandey of 1/11 Gorkha Rifles fought in the Batalik sector.",
+ "life": {
+  "text": "Born in Uttar Pradesh, he excelled in sports and training before joining the National Defence Academy.",
+  "quote": "Manoj was born on 25 June 1975 in Rudha village, in the Sitapur district of Uttar Pradesh",
+  "steps": [
+   [
+    "1990",
+    "Best cadet NCC junior"
+   ],
+   [
+    "1997",
+    "Commissioned as Lieutenant"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "On a dark night, his platoon faced heavy enemy fire while approaching the Khalubar ridge.",
+   "quote": "On the night of 2/3 July 1999, as the platoon approached its final objective, it came under heavy and intense enemy fire",
+   "action": "defend",
+   "then": "crawl",
+   "screen": "HEAVY ENEMY FIRE",
+   "count": null,
+   "enemies": 4,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He cleared four enemy positions, starting by neutralizing two bunkers one after another.",
+   "quote": "Fearlessly assaulting the first enemy position, he killed two enemy personnel and proceeded to assault the second and destroyed it",
+   "action": "charge",
+   "then": "fire",
+   "screen": "CLEARING POSITIONS",
+   "count": {
+    "value": "4",
+    "label": "POSITIONS CLEARED"
+   },
+   "enemies": 4,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Even after suffering shoulder and leg injuries, he refused to stop his advance.",
+   "quote": "Lieutenant Manoj Kumar Pandey was injured on the shoulder and legs by enemy fire while clearing the third position.",
+   "action": "wounded",
+   "then": "crawl",
+   "screen": "SEVERE INJURIES",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He reached the fourth bunker and destroyed it with a grenade before being martyred.",
+   "quote": "he led the assault on the fourth position urging his men and destroyed the same with a grenade",
+   "action": "grenade",
+   "then": "memorial",
+   "screen": "FINAL BUNKER",
+   "count": null,
+   "enemies": 1,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "His singular action provided the firm base that finally led to the capture of Khalubar.",
+   "quote": "It is this singular daredevil act of the officer, which provided the critical firm base for the companies, which finally led to capture of Khalubar.",
+   "action": "flag",
+   "then": "",
+   "screen": "KHALUBAR CAPTURED",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "His old school was renamed to honour him.",
+  "quote": "Pandey's alma mater, the Uttar Pradesh Sainik School, Lucknow was renamed after its most illustrious alumnus.",
+  "action": "memorial",
+  "screen": "SCHOOL RENAMED"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "What kept him going: duty or love for his men? Jai Hind!",
+ "ask_choices": [
+  "Duty",
+  "Love for his men"
+ ],
+ "tags": [
+  "#SSBConnect",
+  "#IndianArmy",
+  "#KargilWar",
+  "#GorkhaRifles",
+  "#RealHeroes",
+  "#Motivation"
+ ]
+}

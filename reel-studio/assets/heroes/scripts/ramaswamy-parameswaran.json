@@ -1,0 +1,80 @@
+{
+ "hook": "Shot in the chest, he still seized the enemy's rifle. Could you?",
+ "hook_quote": "mortally wounded by a shot in the chest but managed to seize an enemy rifle",
+ "hook_title": "Shot, but not stopped",
+ "intro": "In November 1987, Major Ramaswamy Parameswaran of the Mahar Regiment led his troops in Sri Lanka.",
+ "life": null,
+ "story": [
+  {
+   "text": "His column moved through the dark during search and cordon operations.",
+   "quote": "while he was engaged in search and cordon operations during Operation Pawan, his column was ambushed by a group of militants late at night.",
+   "action": "cordon",
+   "then": "",
+   "screen": "SEARCH AND CORDON",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "A sudden shot hit him hard in the chest.",
+   "quote": "He was mortally wounded by a shot in the chest",
+   "action": "wounded",
+   "then": "",
+   "screen": "HIT IN CHEST",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He lunged forward, grabbed an enemy rifle, and neutralised his attacker.",
+   "quote": "but managed to seize an enemy rifle and neutralize the assailant.",
+   "action": "melee",
+   "then": "fire",
+   "screen": "FIGHT BACK",
+   "count": {
+    "value": "5",
+    "label": "MILITANTS DEFEATED"
+   },
+   "enemies": 5,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Bleeding heavily, he kept giving orders to his men until he made the supreme sacrifice.",
+   "quote": "He continued to give orders until he died.",
+   "action": "defend",
+   "then": "",
+   "screen": "GIVING ORDERS",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "A housing colony in Chennai is named Parameshwaran Vihar in his honour.",
+  "quote": "built a colony in 1998 in Arcot Road Chennai named A.W.H.O Parameshwaran Vihar in honor of Parameswaran.",
+  "action": "memorial",
+  "screen": "PARAMESHWARAN VIHAR"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "What kept him going: duty or love for his men? Jai Hind!",
+ "ask_choices": [
+  "Duty",
+  "Love for his men"
+ ],
+ "tags": [
+  "#IndianArmy",
+  "#ParamVirChakra",
+  "#MaharRegiment",
+  "#MilitaryHistory",
+  "#OperationPawan",
+  "#TrueHero"
+ ]
+}

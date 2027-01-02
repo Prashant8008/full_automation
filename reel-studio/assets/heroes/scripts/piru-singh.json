@@ -1,0 +1,100 @@
+{
+ "hook": "Left entirely alone against enemy posts, how did one soldier keep going?",
+ "hook_quote": "Singh was left alone to achieve the objective assigned.",
+ "hook_title": "ALONE AGAINST THE ENEMY",
+ "intro": "In July 1948, Company Havildar Major Piru Singh of the 6th Rajputana Rifles fought at Tithwal.",
+ "life": {
+  "text": "Born in 1918 in a tiny village, he joined the army at the age of eighteen.",
+  "quote": "Piru Singh was born during the late British Raj on 20 May 1918, in the tiny village Rampura in Beri, Rajputana.",
+  "steps": [
+   [
+    "1918",
+    "Born in Rampura"
+   ],
+   [
+    "1936",
+    "Joined the army"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "His company advanced on a path just 1 metre wide under heavy enemy fire.",
+   "quote": "The path to the position held by the Pakistani troops was just 1 metre (3 ft 3 in) wide, and deep ravines lay on either side.",
+   "action": "march",
+   "then": "",
+   "screen": "NARROW PATH",
+   "count": null,
+   "enemies": 0,
+   "friends": 51,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Wounded by shrapnel, he rushed forward to silence the enemy machine gun post.",
+   "quote": "Singh rushed towards a Pakistani medium machine gun post, which was causing most of the casualties, during which he suffered multiple shrapnel wounds across his body",
+   "action": "charge",
+   "then": "",
+   "screen": "GUN SILENCED",
+   "count": null,
+   "enemies": 2,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He looked around. His whole section was dead or wounded.",
+   "quote": "By then he suddenly realized that he was the sole survivor of the section, the rest of them either dead or wounded.",
+   "action": "outnumbered",
+   "then": "",
+   "screen": "ALONE",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": "",
+   "checked": true
+  },
+  {
+   "text": "Blinded by a grenade blast and out of ammunition, he crawled out of the trench.",
+   "quote": "At this juncture, he was almost blinded by a grenade that blast at his face. His Sten gun ammunition had run out. Singh moved out of the trench",
+   "action": "crawl",
+   "then": "",
+   "screen": "WOUNDED IN FACE",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He made the supreme sacrifice while hurling a final grenade into the enemy trench.",
+   "quote": "Before he was able to move out of the trench, he was hit by a bullet in his head. As he succumbed to his wounds, Singh hurled a grenade into a nearby Pakistani trench.",
+   "action": "grenade",
+   "then": "",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 1,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "A crude oil tanker and road roundabouts were named in his honour.",
+  "quote": "The crude oil tanker named MT \"Company Havildar Major Piru Singh, PVC\" was delivered to SCI on 12 October 1984.",
+  "action": "memorial",
+  "screen": "REMEMBERED FOREVER"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "One word for this hero. What is yours? Jai Hind!",
+ "ask_choices": [],
+ "tags": [
+  "#PiruSingh",
+  "#ParamVirChakra",
+  "#IndianArmy",
+  "#RajputanaRifles",
+  "#Tithwal",
+  "#Bravery"
+ ]
+}

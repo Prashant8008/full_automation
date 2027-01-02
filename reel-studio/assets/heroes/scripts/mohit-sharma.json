@@ -1,0 +1,94 @@
+{
+ "hook": "Four commandos hit in a sudden ambush: how did Major Mohit fight back?",
+ "hook_quote": "As a result of the sudden onslaught in the initial burst, four commandos were critically injured.",
+ "hook_title": "AMBUSH IN THE FOREST",
+ "intro": "In March 2009, Major Mohit Sharma of the 1 PARA Special Forces held a post in Kupwara.",
+ "life": {
+  "text": "He joined the National Defence Academy in December 1995 and became a trained commando.",
+  "quote": "joined the National Defence Academy (NDA) in December 1995",
+  "steps": [
+   [
+    "1995",
+    "Joined the National Defence Academy"
+   ],
+   [
+    "1999",
+    "Commissioned as a lieutenant"
+   ],
+   [
+    "2002",
+    "Opted for the Para Special Forces"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "Militants opened heavy fire from three directions as troops manoeuvred stealthily through rugged foliage.",
+   "quote": "militants opened heavy fire from three directions as the team manoeuvred stealthily through rugged foliage.",
+   "action": "ambush",
+   "then": "",
+   "screen": "HEAVY FIRE",
+   "count": null,
+   "enemies": 3,
+   "friends": 4,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Major Mohit crawled forward under continuous enemy fire and pulled two wounded commandos to safety.",
+   "quote": "Sharma crawled forward to save his soldiers. Under continuous enemy fire, he pulled two wounded commandos to safety.",
+   "action": "crawl",
+   "then": "rescue",
+   "screen": "PULLING TO SAFETY",
+   "count": null,
+   "enemies": 3,
+   "friends": 4,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He threw grenades and eliminated two militants while receiving a gunshot injury to his chest.",
+   "quote": "Sharma threw grenades and eliminated two militants. In the process, he received a gunshot injury to his chest.",
+   "action": "grenade",
+   "then": "wounded",
+   "screen": "WOUNDED IN CHEST",
+   "count": null,
+   "enemies": 2,
+   "friends": 2,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He persisted in leading the attack and took down two additional militants before laying down his life.",
+   "quote": "persisted in leading the attack. As the situation escalated and the surviving militants presented an immediate threat to his forces, Sharma took down two additional militants before succumbing to his wounds.",
+   "action": "fire",
+   "then": "charge",
+   "screen": "FINAL CHARGE",
+   "count": null,
+   "enemies": 2,
+   "friends": 2,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "The Delhi Metro Rail Corporation renamed the Rajendra Nagar metro station as Major Mohit Sharma metro station.",
+  "quote": "Delhi Metro Rail Corporation renamed the Rajendra Nagar metro station in Ghaziabad as Major Mohit Sharma Rajendra Nagar metro station.",
+  "action": "memorial",
+  "screen": "STATION RENAMED"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Who would you share his story with? Jai Hind!",
+ "ask_choices": [
+  "My family",
+  "My friends"
+ ],
+ "tags": [
+  "#MajorMohitSharma",
+  "#Ashoka Chakra",
+  "#1PARA",
+  "#SpecialForces",
+  "#IndianArmy",
+  "#Kupwara"
+ ]
+}

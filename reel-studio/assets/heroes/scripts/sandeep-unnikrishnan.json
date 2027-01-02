@@ -1,0 +1,116 @@
+{
+ "hook": "Would you chase four terrorists alone to save your team?",
+ "hook_quote": "He then decided to chase terrorists alone, as they were trying to escape to the next floor.",
+ "hook_title": "CHASING FOUR TERRORISTS",
+ "intro": "In November 2008, Major Sandeep Unnikrishnan of the National Security Guard was deployed in Mumbai.",
+ "life": {
+  "text": "He wanted to join the armed forces from childhood and grew up in Bangalore.",
+  "quote": "He wanted to join the armed forces from childhood. He was married to Neha.",
+  "steps": [
+   [
+    "1977",
+    "Born in Kozhikode Kerala"
+   ],
+   [
+    "1995",
+    "Joined National Defence Academy"
+   ],
+   [
+    "1999",
+    "Commissioned as Lieutenant"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "He entered the hotel with ten commandos to rescue trapped hostages.",
+   "quote": "He entered the hotel with a group of 10 commandos and reached the sixth floor through the staircase.",
+   "action": "march",
+   "then": "",
+   "screen": "TEN COMMANDOS",
+   "count": null,
+   "enemies": 0,
+   "friends": 10,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "When his comrade was shot in both legs, he got him out safely.",
+   "quote": "As the commandos broke open the door, the round of fire by the terrorists hit Commando Sunil Kumar Yadav in both legs. Major Sandeep managed to save and evacuate Yadav",
+   "action": "rescue",
+   "then": "carry",
+   "screen": "COMRADE WOUNDED",
+   "count": null,
+   "enemies": 0,
+   "friends": 2,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "His team kept evacuating hostages for around 15 hours straight.",
+   "quote": "Major Sandeep and his team continued evacuating hostages from the hotel, for around 15 hours.",
+   "action": "defend",
+   "then": "",
+   "screen": "FIFTEEN HOURS",
+   "count": null,
+   "enemies": 0,
+   "friends": 10,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "An ambush struck his team from the first floor as they moved up.",
+   "quote": "As expected, when terrorists saw commandos coming up through the central staircase, they ambushed NSG team, from the first floor",
+   "action": "ambush",
+   "then": "",
+   "screen": "AMBUSH",
+   "count": null,
+   "enemies": 4,
+   "friends": 10,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He chased the terrorists alone to corner them in the hotel ballroom.",
+   "quote": "He then decided to chase terrorists alone, as they were trying to escape to the next floor. In the encounter that followed, he managed to corner all four terrorists to the Ballroom",
+   "action": "charge",
+   "then": "",
+   "screen": "ONE MAN LEFT",
+   "count": null,
+   "enemies": 4,
+   "friends": 1,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Alone in that fight, he made the supreme sacrifice.",
+   "quote": "Major Sandeep Unnikrishnan displayed most conspicuous bravery besides camaraderie and leadership of the highest order and made the supreme sacrifice for the nation.",
+   "action": "memorial",
+   "then": "",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": "",
+   "checked": true
+  }
+ ],
+ "legacy": {
+  "text": "A road in Bengaluru is renamed Major Sandeep Unnikrishnan Road in his honour.",
+  "quote": "The Mother Dairy Double Road in Bengaluru, a 4.5 km stretch... was renamed Major Sandeep Unnikrishnan Road in his honour.",
+  "action": "memorial",
+  "screen": "ROAD NAMED AFTER HIM"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Which moment of his story moved you most? Jai Hind!",
+ "ask_choices": [],
+ "tags": [
+  "#SandeepUnnikrishnan",
+  "#AshokaChakra",
+  "#NSG",
+  "#MumbaiAttacks",
+  "#IndianArmy",
+  "#SSBConnect"
+ ]
+}

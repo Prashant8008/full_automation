@@ -1,0 +1,25 @@
+# Credentials: never commit
+.env
+client_secret.json
+*.pickle
+token*.json
+
+# Python / Node
+__pycache__/
+*.pyc
+node_modules/
+
+# Generated each run
+output/
+temp_reel/
+temp_*.*
+assets/card-bg_*
+newscard_*.json
+ssbcard_*.json
+herocard_*.json
+instagram-*card_*.html
+instagram_posts_*.txt
+daily_post_plan.json
+ai_news_data.json
+*.log
+ngrok.exe

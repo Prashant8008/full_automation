@@ -1,0 +1,109 @@
+{
+ "hook": "His tank was burning. He was ordered to leave it. Would you?",
+ "hook_quote": "ordered him to abandon his burning tank were",
+ "hook_title": "He refused to leave his tank",
+ "intro": "In December 1971, Second Lieutenant Arun Khetarpal of the 17 Poona Horse held the Basantar bridgehead.",
+ "life": {
+  "text": "Born in Pune, he followed a family military legacy and joined the National Defence Academy.",
+  "quote": "Arun Khetarpal was born in Pune, Maharashtra on 14 October 1950 to a Punjabi Hindu family. Khetarpal joined the National Defence Academy in June 1967.",
+  "steps": [
+   [
+    "1950",
+    "Born in Pune"
+   ],
+   [
+    "1967",
+    "Joined the Academy"
+   ],
+   [
+    "1971",
+    "Commissioned into Poona Horse"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "Enemy armour launched a counter-attack at Jharpal at 08:00 hours on 16 December.",
+   "quote": "At 08:00 hours on 16 December, Pakistani armour launched the first of their counter-attacks under the cover of a smokescreen at the pivot of the 17th Poona Horse at Jharpal.",
+   "action": "tankline",
+   "then": "",
+   "screen": "TANKS ATTACK",
+   "count": null,
+   "enemies": 5,
+   "friends": 3,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He rushed into the battle, running over enemy defence works with his tank.",
+   "quote": "Second Lieutenant Arun Khetarpal, threw caution to the winds and started attacking the impending enemy strong points by literally charging them, overrunning the defence works with his tanks and capturing the enemy infantry and weapon crew at pistol point.",
+   "action": "drive",
+   "then": "",
+   "screen": "",
+   "count": null,
+   "enemies": 3,
+   "friends": 3,
+   "night": false,
+   "weather": "",
+   "checked": true
+  },
+  {
+   "text": "He broke through towards the B Squadron position just as the enemy tanks withdrew.",
+   "quote": "He broke through towards the 'B' Squadron position, just in time to see the enemy tanks pulling back after their initial probing attack on this squadron.",
+   "action": "drive",
+   "then": "",
+   "screen": "BREAKTHROUGH",
+   "count": null,
+   "enemies": 0,
+   "friends": 2,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Ordered to leave his burning tank, he said no. His main gun was still working.",
+   "quote": "No, Sir, I will not abandon my tank. My main gun is still working",
+   "action": "radio",
+   "then": "",
+   "screen": "NO, SIR",
+   "count": null,
+   "enemies": 10,
+   "friends": 2,
+   "night": false,
+   "weather": "",
+   "checked": true
+  },
+  {
+   "text": "The last enemy tank he hit was just 100 metres away. Then his own tank was hit again. He made the supreme sacrifice.",
+   "quote": "The last enemy tank which he shot was barely 100 metres from his position. At this stage, his tank received a second hit",
+   "action": "gunsight",
+   "then": "",
+   "screen": "100 METRES AWAY",
+   "count": null,
+   "enemies": 1,
+   "friends": 1,
+   "night": false,
+   "weather": "",
+   "checked": true
+  }
+ ],
+ "legacy": {
+  "text": "The parade ground at the National Defence Academy is named Khetarpal Ground in his honour.",
+  "quote": "Khetrapal is an iconic figure in the ethos of the Indian Army with prominent constructions being named after him. The parade ground at NDA is named Khetarpal Ground",
+  "action": "memorial",
+  "screen": "KHETARPAL GROUND"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "What inspires you most in him: courage or sacrifice? Jai Hind!",
+ "ask_choices": [
+  "Courage",
+  "Sacrifice"
+ ],
+ "tags": [
+  "#IndianArmy",
+  "#ParamVirChakra",
+  "#1971War",
+  "#PoonaHorse",
+  "#SSB",
+  "#History"
+ ]
+}

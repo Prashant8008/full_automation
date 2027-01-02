@@ -1,0 +1,104 @@
+{
+ "hook": "Critically injured, he still kept firing. How?",
+ "hook_quote": "In the exchange, he was hit by a volley of small arms fire and kept firing despite being critically injured.",
+ "hook_title": "He kept firing",
+ "intro": "In November 2017, Corporal Jyoti Prakash Nirala of the Garud Commando Force held a post in Chanderger.",
+ "life": {
+  "text": "He was born in Bihar and joined the air force commandos in 2005.",
+  "quote": "Nirala was a resident of the Badiladih village of Rohtas district, Bihar. Nirala joined the Garud Commando Force of the Indian Air Force in 2005.",
+  "steps": [
+   [
+    "1986",
+    "Born in Bihar"
+   ],
+   [
+    "2005",
+    "Joined Garud Commandos"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "He took position with a light machine gun close to the hideout.",
+   "quote": "armed with a light machine gun, positioned himself close to the approach of the hideout, cutting off all escape routes.",
+   "action": "defend",
+   "then": "",
+   "screen": "CLOSE POSITION",
+   "count": null,
+   "enemies": 6,
+   "friends": 1,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Six militants rushed out shooting and throwing grenades to escape.",
+   "quote": "In a bid to escape, the six militants rushed out, shooting and throwing grenades.",
+   "action": "ambush",
+   "then": "grenade",
+   "screen": "HEAVY FIRE",
+   "count": null,
+   "enemies": 6,
+   "friends": 1,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He fired back, stopped two militants and injured two others.",
+   "quote": "He retaliated and shot down two  category ‘A’ militants and injured two others.",
+   "action": "fire",
+   "then": "",
+   "screen": "HE FIRED BACK",
+   "count": null,
+   "enemies": 6,
+   "friends": 1,
+   "night": false,
+   "weather": "",
+   "checked": true
+  },
+  {
+   "text": "He was hit by small arms fire and kept firing despite being critically injured.",
+   "quote": "In the exchange, he was hit by a volley of small arms fire and kept firing despite being critically injured.",
+   "action": "wounded",
+   "then": "fire",
+   "screen": "STILL FIRING",
+   "count": null,
+   "enemies": 4,
+   "friends": 1,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He made the supreme sacrifice in the encounter. None of the six militants escaped.",
+   "quote": "Nirala subsequently succumbed to the fatal injuries received during the encounter in which all six militants were killed.",
+   "action": "memorial",
+   "then": "",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 0,
+   "friends": 1,
+   "night": false,
+   "weather": "",
+   "checked": true
+  }
+ ],
+ "legacy": {
+  "text": "He is the first airman to receive the award for ground combat.",
+  "quote": "He is the first airman to receive the award for ground combat",
+  "action": "memorial",
+  "screen": "FIRST AIRMAN"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "What kept him going: duty or love for his men? Jai Hind!",
+ "ask_choices": [
+  "Duty",
+  "Love for his men"
+ ],
+ "tags": [
+  "#IndianAirForce",
+  "#GarudCommando",
+  "#AshokaChakra",
+  "#IndianArmy",
+  "#Bravery",
+  "#TrueHero"
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "hook": "Bleeding from two bullet wounds, would you keep charging the enemy bunker?",
+ "hook_quote": "Almost instantly he took two bullets in his chest and forearm that left him bleeding profusely. Though bleeding from the bullet wounds, he continued the charge towards the bunker.",
+ "hook_title": "Bleeding and Charging",
+ "intro": "In July 1999, Rifleman Sanjay Kumar of the 13th Battalion, Jammu and Kashmir Rifles held Area Flat Top in the Kargil War.",
+ "life": {
+  "text": "He was born in Bilaspur District and worked as a taxi driver in New Delhi before joining the army.",
+  "quote": "Sanjay Kumar was born in village Kalol Bakain in Bilaspur District of Himachal Pradesh in a Dogra family of Durga Ram and Bhag Devi. Prior to joining the army, he worked as a taxi driver in New Delhi.",
+  "steps": [
+   [
+    "1976",
+    "Born in Himachal Pradesh"
+   ],
+   [
+    "1996",
+    "Enlisted in the army"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "As the leading scout on 4 July 1999, his team was pinned down by a machine gun 150 metres away.",
+   "quote": "he was the leading scout of a team tasked to capturing Area Flat Top, during the Kargil War. The area was held by Pakistani troops. Having scaled the cliff, the team was pinned down by machine gun fire from an enemy bunker, about 150 meters away.",
+   "action": "climb",
+   "then": "defend",
+   "screen": "PINNED DOWN",
+   "count": null,
+   "enemies": 3,
+   "friends": 5,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He crawled alone along a flank and charged the bunker through heavy fire.",
+   "quote": "Kumar, realising the magnitude of the problem and the detrimental effect this bunker would have in the capture of Area Flat Top, crawled alone up the ledge, along a flank, and charged towards the enemy bunker though there was a bullet rain.",
+   "action": "crawl",
+   "then": "charge",
+   "screen": "CRAWLING FORWARD",
+   "count": null,
+   "enemies": 3,
+   "friends": 5,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He took two bullets in his chest and forearm but kept going.",
+   "quote": "Almost instantly he took two bullets in his chest and forearm that left him bleeding profusely. Though bleeding from the bullet wounds, he continued the charge towards the bunker.",
+   "action": "wounded",
+   "then": "charge",
+   "screen": "HIT BY BULLETS",
+   "count": {
+    "value": "2",
+    "label": "BULLET WOUNDS"
+   },
+   "enemies": 3,
+   "friends": 5,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He picked up an enemy machine gun and crept towards the second bunker.",
+   "quote": "He then picked up an enemy machine gun and crept towards the second enemy bunker.",
+   "action": "crawl",
+   "then": "",
+   "screen": "SECOND BUNKER",
+   "count": null,
+   "enemies": 2,
+   "friends": 5,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "The fleeing enemy soldiers were silenced and the feature was captured by his platoon.",
+   "quote": "The enemy soldiers, taken completely by surprise, were killed by him as they fled their post. Inspired by his act the rest of the platoon charged, assaulted the feature and captured Area Flat Top.",
+   "action": "bunkers",
+   "then": "charge",
+   "screen": "AREA CAPTURED",
+   "count": null,
+   "enemies": 5,
+   "friends": 5,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "One of the Islands of Andaman and Nicobar has been renamed as Sanjay Dweep.",
+  "quote": "One of the Islands of Andaman and Nicobar has been renamed as Sanjay Dweep with other 20 PVC awardees on Parakram Diwas 23 January 2021.",
+  "action": "memorial",
+  "screen": "SANJAY DWEEP"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "What inspires you most in him: courage or sacrifice? Jai Hind!",
+ "ask_choices": [
+  "Courage",
+  "Sacrifice"
+ ],
+ "tags": [
+  "#SanjayKumar",
+  "#KargilWar",
+  "#IndianArmy",
+  "#ParamVirChakra",
+  "#SSBConnect",
+  "#Bravery"
+ ]
+}

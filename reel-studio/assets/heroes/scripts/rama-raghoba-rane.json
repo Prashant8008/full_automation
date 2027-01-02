@@ -1,0 +1,98 @@
+{
+ "hook": "He kept clearing mines after being wounded. Would you do that?",
+ "hook_quote": "five others including Second Lieutenant Rane were wounded. Despite this, by the evening of 8 April, Rane and his surviving men cleared the minefield",
+ "hook_title": "Wounded and still clearing mines",
+ "intro": "In April 1948, Second Lieutenant Rama Raghoba Rane of the Bombay Sappers advanced in the Rajouri sector.",
+ "life": {
+  "text": "Born in Karnataka in 1918, he enlisted in the British Indian Army and fought in Burma.",
+  "quote": "Born in 1918, Rane served in the British Indian Army during the Second World War.",
+  "steps": [
+   [
+    "1918",
+    "Born in Karnataka."
+   ],
+   [
+    "1940",
+    "Enlisted in Bombay Engineer Regiment."
+   ],
+   [
+    "1947",
+    "Commissioned as Second Lieutenant."
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "He worked through the night to clear a safe lane for advancing tanks.",
+   "quote": "A safe lane still had to be prepared for the tanks as the road ahead was still dangerous; the Pakistani forces had yet to be cleared from the area. This lane was created by Rane through the night.",
+   "action": "mines",
+   "then": "",
+   "screen": "CLEARING THROUGH NIGHT",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": true,
+   "weather": "",
+   "checked": true
+  },
+  {
+   "text": "His section worked for 12 continuous hours to clear mines and roadblocks.",
+   "quote": "The next day, his section worked for twelve continuous hours to clear mines and roadblocks.",
+   "action": "shelling",
+   "then": "mines",
+   "screen": "TWELVE HOURS STRAIGHT",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": "",
+   "checked": true
+  },
+  {
+   "text": "He cleared five large pine trees from a roadblock within 2 hours on 10 April.",
+   "quote": "Within a span of two hours, he cleared the roadblock of five large pine trees in the midst of mines and machine-gun fire.",
+   "action": "march",
+   "then": "mines",
+   "screen": "FIVE PINE TREES",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": "",
+   "checked": true
+  },
+  {
+   "text": "He drove a tank to a roadblock and blasted it open with mines.",
+   "quote": "Rane drove a tank to the roadblock and took cover behind the tank while blasting open the roadblock with mines, opening the road before the end of the night.",
+   "action": "drive",
+   "then": "shelling",
+   "screen": "TANK AND MINES",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": true,
+   "weather": "",
+   "checked": true
+  }
+ ],
+ "legacy": {
+  "text": "The Shipping Corporation of India named a crude oil tanker in his honour.",
+  "quote": "The crude oil tanker named MT Lieutenant Rama Raghoba Rane, PVC was delivered to SCI on 8 August 1984.",
+  "action": "memorial",
+  "screen": "OIL TANKER NAMED"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Should every school teach his story? Jai Hind!",
+ "ask_choices": [
+  "Yes, every school",
+  "Tell us why"
+ ],
+ "tags": [
+  "#ParamVirChakra",
+  "#IndianArmy",
+  "#History",
+  "#MilitaryHistory",
+  "#Bravery",
+  "#India"
+ ]
+}

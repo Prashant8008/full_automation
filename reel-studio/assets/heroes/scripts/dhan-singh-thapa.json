@@ -1,0 +1,127 @@
+{
+ "hook": "Three attacks on his post, and he still held it. Could you?",
+ "hook_quote": "Major Thapa and his men held the post and repelled three attacks",
+ "hook_title": "Three attacks. One post.",
+ "intro": "In October 1962, Major Dhan Singh Thapa of the 1st Battalion, 8 Gorkha Rifles held a post in Ladakh.",
+ "life": {
+  "text": "He was born in Shimla and joined the Gorkha Rifles.",
+  "quote": "Dhan Singh Thapa was born to Padam Singh Thapa on 28 April 1928, in a Khas Chhetri Gorkha Family in Shimla, Himachal Pradesh. He joined the 1st Battalion, 8 Gorkha Rifles on 28 August 1949",
+  "steps": [
+   [
+    "1928",
+    "Born in Shimla."
+   ],
+   [
+    "1949",
+    "Joined 8 Gorkha Rifles."
+   ],
+   [
+    "1951",
+    "Received temporary commission."
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "Chinese forces surrounded his post by Pangong Lake with heavy artillery fire.",
+   "quote": "Chinese forces surrounded the post in October 1962.",
+   "action": "shelling",
+   "then": "",
+   "screen": "SURROUNDED",
+   "count": null,
+   "enemies": 600,
+   "friends": 28,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He ordered his men to dig deep and they repelled 3 fierce enemy attacks.",
+   "quote": "He and his men repelled three attacks before the post was overrun.",
+   "action": "defend",
+   "then": "fire",
+   "screen": "THREE ATTACKS",
+   "count": {
+    "value": "3",
+    "label": "ATTACKS REPELLED"
+   },
+   "enemies": 600,
+   "friends": 28,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "When a bunker collapsed on him, Subedar Min Bahadur Gurung pulled himself out to keep firing.",
+   "quote": "Subedar Gurung, who was manning an LMG, was buried when a bunker collapsed on top him. He pulled himself out of the debris and recommenced LMG fire",
+   "action": "wounded",
+   "then": "fire",
+   "screen": "FIGHTING BACK",
+   "count": null,
+   "enemies": 0,
+   "friends": 1,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Amphibious craft attacked from the lake while wave after wave of troops rushed the post.",
+   "quote": "At this point, the post was also attacked from the lake side by amphibious craft, each armed with a heavy machine gun.",
+   "action": "outnumbered",
+   "then": "defend",
+   "screen": "LAKE ATTACK",
+   "count": null,
+   "enemies": 0,
+   "friends": 7,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Tanks joined the final assault and left only 3 men standing in the ruins.",
+   "quote": "By that time, after a third Chinese attack, by tanks, the post was left with only three men.",
+   "action": "tanks",
+   "then": "",
+   "screen": "THREE MEN LEFT",
+   "count": {
+    "value": "3",
+    "label": "MEN LEFT"
+   },
+   "enemies": 0,
+   "friends": 3,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He escaped a burning bunker, jumped into a trench, and fought in hand-to-hand combat.",
+   "quote": "A bomb fell into Thapa's bunker, but he managed to escape the fire and came out. Though his ammunition was exhausted, he jumped into the trenches and killed many intruders in hand-to-hand combat",
+   "action": "melee",
+   "then": "",
+   "screen": "HAND TO HAND",
+   "count": null,
+   "enemies": 0,
+   "friends": 1,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He was taken prisoner, and was released only after the war ended.",
+   "quote": "Thapa was released from captivity after the war ended",
+   "action": "captive",
+   "screen": "PRISONER OF WAR"
+  }
+ ],
+ "legacy": {
+  "text": "A permanent border outpost near Pangong Lake is named in his honour.",
+  "quote": "The Indian Military's permanent border outpost near the Finger-3 spur of the Changchenmo Range on the northern bank of Pangong Tso is named the Dan Singh Thapa Post in the honor of Dan Singh Thapa.",
+  "action": "memorial",
+  "screen": "POST NAMED AFTER HIM"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Which moment of his story moved you most? Jai Hind!",
+ "ask_choices": [],
+ "tags": [
+  "#ndaanaspirant",
+  "#indianarmy",
+  "#gorkharifles",
+  "#gallantry",
+  "#history",
+  "#militaryhistory"
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "hook": "Could you climb a 457 metre wall of ice to reach an enemy post?",
+ "hook_quote": "climbed the steep 457 m high wall of ice. The team approached the Quaid Post",
+ "hook_title": "A 457 metre wall of ice",
+ "intro": "In June 1987, Naib Subedar Bana Singh of the 8th Jammu and Kashmir Light Infantry fought on the Siachen Glacier.",
+ "life": {
+  "text": "Born to a farmer in Jammu, he followed his uncles into the Indian Army ranks.",
+  "quote": "Singh was born in a Sikh family in Kadyal, Jammu, Jammu and Kashmir on 6 January 1949. His father was a farmer and his uncles were soldiers in the Indian Army.",
+  "steps": [
+   [
+    "1949",
+    "Born in Kadyal, Jammu"
+   ],
+   [
+    "1969",
+    "Enlisted in Indian Army"
+   ],
+   [
+    "1985",
+    "Promoted to Naib Subedar"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "The enemy occupied a fortress at 6500 metres, sniping at our positions from the peak.",
+   "quote": "The Pakistanis had captured an important position ... at a height of 6500 metres ... From this feature the Pakistanis could snipe",
+   "action": "defend",
+   "then": "",
+   "screen": "HIGH ALTITUDE",
+   "count": null,
+   "enemies": 5,
+   "friends": 0,
+   "night": false,
+   "weather": "snow"
+  },
+  {
+   "text": "They climbed the steep 457 metre wall of ice, aided by poor visibility due to a blizzard.",
+   "quote": "Nb Sub Bana Singh and his fellow soldiers, including Chuni Lal, climbed the steep 457 m high wall of ice. There was a blizzard",
+   "action": "climb",
+   "then": "",
+   "screen": "ICE WALL CLIMB",
+   "count": null,
+   "enemies": 0,
+   "friends": 5,
+   "night": true,
+   "weather": "snow"
+  },
+  {
+   "text": "Reaching the top, he threw a grenade into the bunker and slammed the heavy door.",
+   "quote": "After reaching the top, Nb Sub Bana Singh found that there was a single Pakistani bunker. He lobbed a grenade into the bunker and closed the door",
+   "action": "grenade",
+   "then": "bunkers",
+   "screen": "BUNKER SILENCED",
+   "count": null,
+   "enemies": 1,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He engaged in brutal hand-to-hand combat to clear the post of every single enemy intruder.",
+   "quote": "The two sides also got involved in a hand-to-hand combat ... he cleared the post of all intruders.",
+   "action": "melee",
+   "then": "charge",
+   "screen": "POST CAPTURED",
+   "count": null,
+   "enemies": 6,
+   "friends": 5,
+   "night": true,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "India renamed the peak Bana Post in his honour to mark his historic combat success.",
+  "quote": "India renamed the peak (previously designated as Quaid Post by the Pakistanis) to Bana Post in his honour.",
+  "action": "memorial",
+  "screen": "BANA POST"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards for his bravery.",
+ "ask": "Which moment of his story moved you most? Jai Hind!",
+ "ask_choices": [],
+ "tags": [
+  "#IndianArmy",
+  "#BanaSingh",
+  "#Siachen",
+  "#ParamVirChakra",
+  "#SSBConnect",
+  "#NDA"
+ ]
+}

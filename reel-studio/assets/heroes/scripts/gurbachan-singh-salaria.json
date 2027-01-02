@@ -1,0 +1,109 @@
+{
+ "hook": "Hit twice in the neck, he still kept fighting. Could you?",
+ "hook_quote": "Salaria was shot twice in the neck by automatic gunfire.",
+ "hook_title": "He charged anyway",
+ "intro": "In December 1961, Captain Gurbachan Singh Salaria of the 3rd battalion, 1 Gorkha Rifles held a post in the Republic of the Congo.",
+ "life": {
+  "text": "He grew up listening to tales of his father's regiment before joining the army.",
+  "quote": "Listening to tales of his father and his regiment motivated Salaria to join the army at a very young age.",
+  "steps": [
+   [
+    "1935",
+    "Born in Jamwal village, Punjab."
+   ],
+   [
+    "1946",
+    "Entered military college in Bangalore."
+   ],
+   [
+    "1957",
+    "Commissioned as a second lieutenant."
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "He decided to attack before the enemy could reorganise their forces.",
+   "quote": "Salaria felt that it was prudent to attack before the gendarmes reorganised.",
+   "action": "briefing",
+   "then": "",
+   "screen": "ATTACK NOW",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "His men were heavily outnumbered by about 150 Katangese gendarmes holding the roadblock.",
+   "quote": "about 150 Katangese gendarmes",
+   "action": "outnumbered",
+   "then": "",
+   "screen": "OUTNUMBERED",
+   "count": {
+    "value": "150",
+    "label": "HOSTILE GENDARMES"
+   },
+   "enemies": 150,
+   "friends": 10,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He led a fierce charge and engaged the enemy in a close combat assault.",
+   "quote": "he charged towards them, engaging in a hand-to-hand kukri assault",
+   "action": "charge",
+   "then": "melee",
+   "screen": "KUKRI ASSAULT",
+   "count": null,
+   "enemies": 40,
+   "friends": 10,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He was hit twice in the neck by automatic gunfire during the fierce fight.",
+   "quote": "Salaria was shot twice in the neck by automatic gunfire.",
+   "action": "wounded",
+   "then": "",
+   "screen": "HIT BY GUNFIRE",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He kept fighting until he collapsed from his wounds and was martyred.",
+   "quote": "continued to fight till he collapsed due to profuse bleeding. Salaria died.",
+   "action": "memorial",
+   "then": "",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "A road leading to the 14 Gorkha Training Centre in Himachal Pradesh was named after him.",
+  "quote": "A road leading to 14 Gorkha Training Centre, Subathu, Solan Himachal Pradesh named “Paramveer Marg” after him",
+  "action": "memorial",
+  "screen": "PARAMVEER MARG"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "What inspires you most in him: courage or sacrifice? Jai Hind!",
+ "ask_choices": [
+  "Courage",
+  "Sacrifice"
+ ],
+ "tags": [
+  "#Salaria",
+  "#GorkhaRifles",
+  "#Congo",
+  "#Peacekeeper",
+  "#NDA",
+  "#IndianArmy"
+ ]
+}

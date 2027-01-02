@@ -1,0 +1,91 @@
+{
+ "hook": "Unarmed, he confronted a suicide bomber. Could you?",
+ "hook_quote": "Major Singh confronted the terrorist unarmed and forced him to detonate his vest",
+ "hook_title": "Unarmed",
+ "intro": "In February 2010, Major Laishram Jyotin Singh of the Army Medical Corps served in Kabul, Afghanistan.",
+ "life": {
+  "text": "Born in 1972, he later joined the Indian Army to serve as a medical officer.",
+  "quote": "Singh was born in 1972 in Manipur, India, in a Hindu Meitei family. On 15 February 2003, he was commissioned a captain in the Army Medical Corps"
+ },
+ "steps": [
+  [
+   "2003",
+   "Commissioned as a captain"
+  ],
+  [
+   "2007",
+   "Promoted to major"
+  ]
+ ],
+ "story": [
+  {
+   "text": "He arrived in Kabul for his posting and settled into the residential compound there.",
+   "quote": "Singh was posted with the Indian Embassy in Kabul in 2010. Just thirteen days after his posting",
+   "action": "march",
+   "then": "",
+   "screen": "KABUL POSTING",
+   "count": null,
+   "enemies": 0,
+   "friends": 1,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Thirteen days later, a suicide bomber suddenly attacked the guarded compound in the city.",
+   "quote": "Just thirteen days after his posting, on 26 February 2010, a suicide bomber attacked the guarded residential compound where he was staying.",
+   "action": "shelling",
+   "then": "",
+   "screen": "BOMBER ATTACK",
+   "count": null,
+   "enemies": 1,
+   "friends": 10,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Major Singh spotted the danger and rushed forward without any weapon to stop him.",
+   "quote": "Major Singh confronted the terrorist unarmed",
+   "action": "charge",
+   "then": "",
+   "screen": "RUSHING THE ENEMY",
+   "count": null,
+   "enemies": 1,
+   "friends": 10,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He confronted the terrorist unarmed and forced him to detonate his vest.",
+   "quote": "forced him to detonate his vest",
+   "action": "shield",
+   "then": "grenade",
+   "screen": "FORCING DETONATION",
+   "count": null,
+   "enemies": 1,
+   "friends": 10,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He made the supreme sacrifice, and saved 10 of his colleagues.",
+   "quote": "resulting in his sacrifice and saving 10 of his colleagues",
+   "action": "memorial",
+   "screen": "10 LIVES SAVED"
+  }
+ ],
+ "legacy": null,
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Had you heard his full story before today? Jai Hind!",
+ "ask_choices": [
+  "Yes",
+  "First time"
+ ],
+ "tags": [
+  "#SSBConnect",
+  "#IndianArmy",
+  "#Gallantry",
+  "#MajorLaishramJyotinSingh",
+  "#NationalHero",
+  "#NDA"
+ ]
+}

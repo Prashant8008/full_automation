@@ -1,0 +1,122 @@
+{
+ "hook": "Wounded in a tank battle, he refused to be evacuated. Would you?",
+ "hook_quote": "When wounded he refused to be evacuated.",
+ "hook_title": "He refused to leave",
+ "intro": "In September 1965, Lieutenant Colonel Ardeshir Tarapore of the 17 Poona Horse led his regiment in the Sialkot sector.",
+ "life": {
+  "text": "Born in Bombay, he joined the army and trained on Centurion tanks.",
+  "quote": "Ardeshir Burzorji Tarapore was born into a Parsi family on 18 August 1923 in Bombay.",
+  "steps": [
+   [
+    "1940",
+    "Completed schooling in Pune"
+   ],
+   [
+    "1942",
+    "Commissioned as second lieutenant"
+   ],
+   [
+    "1951",
+    "Joined Poona Horse regiment"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "On 11 September, his regiment launched a surprise attack on Phillora.",
+   "quote": "On 11 September 1965 Poona Horse launched an attack on Phillora.",
+   "action": "tanks",
+   "then": "fire",
+   "screen": "ATTACK PHILLORA",
+   "count": null,
+   "enemies": 3,
+   "friends": 3,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Enemy armour suddenly counterattacked from Wazirwali under heavy fire.",
+   "quote": "encountered Pakistani armour advancing from Wazirwali",
+   "action": "tankline",
+   "then": "shelling",
+   "screen": "HEAVY ARMOUR",
+   "count": null,
+   "enemies": 5,
+   "friends": 3,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Lieutenant Colonel Tarapore held his ground and defied the enemy charge.",
+   "quote": "Tarapore held his ground and attacked Phillora under enemy tank and artillery fire.",
+   "action": "defend",
+   "then": "gunsight",
+   "screen": "HOLD GROUND",
+   "count": null,
+   "enemies": 4,
+   "friends": 2,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Though wounded in the battle, he refused to be evacuated.",
+   "quote": "When wounded he refused to be evacuated.",
+   "action": "wounded",
+   "then": "drive",
+   "screen": "REFUSED EVACUATION",
+   "count": null,
+   "enemies": 0,
+   "friends": 1,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Under his leadership the regiment destroyed sixty Pakistani tanks.",
+   "quote": "Under his leadership the regiment destroyed sixty Pakistani tanks.",
+   "action": "tanks",
+   "then": "fire",
+   "screen": "60 TANKS DESTROYED",
+   "count": {
+    "value": "60",
+    "label": "TANKS DESTROYED"
+   },
+   "enemies": 6,
+   "friends": 3,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "In the last battle, his tank was hit several times. He made the supreme sacrifice.",
+   "quote": "battle his tank was hit several times. Tarapore was mortally wounded, and succumbed to his injuries",
+   "action": "tanks",
+   "then": "",
+   "screen": "HIS LAST BATTLE",
+   "count": null,
+   "enemies": 0,
+   "friends": 1,
+   "night": false,
+   "weather": "",
+   "checked": true
+  }
+ ],
+ "legacy": {
+  "text": "One account says enemy tanks held their fire during his cremation.",
+  "quote": "According to one account, Pakistani tanks held their fire during his cremation",
+  "action": "memorial",
+  "screen": "EVEN THE ENEMY STOPPED"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Who would you share his story with? Jai Hind!",
+ "ask_choices": [
+  "My family",
+  "My friends"
+ ],
+ "tags": [
+  "#SSB",
+  "#IndianArmy",
+  "#PoonaHorse",
+  "#1965War",
+  "#MilitaryHistory",
+  "#Defence"
+ ]
+}

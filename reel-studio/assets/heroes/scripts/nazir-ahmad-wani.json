@@ -1,0 +1,117 @@
+{
+ "hook": "Would you run through heavy fire to pull out a wounded soldier?",
+ "hook_quote": "Despite being under fire, Wani pulled out the wounded soldier.",
+ "hook_title": "Through heavy fire",
+ "intro": "In November 2018, Lance Naik Nazir Ahmad Wani of the 162 Infantry Battalion fought in Shopian.",
+ "life": {
+  "text": "Nazir wove carpets as a boy before he joined the Territorial Army in 2004.",
+  "quote": "In the early 1990s, when Wani was a young boy, he weaved Kashmiri carpets for a monthly salary of few hundred rupees. Nazir joined 162 Infantry Battalion (Territorial Army), a Territorial Army battalion of the Jammu and Kashmir Light Infantry, in 2004.",
+  "steps": [
+   [
+    "1990",
+    "Wove carpets for money"
+   ],
+   [
+    "2004",
+    "Joined Territorial Army"
+   ],
+   [
+    "2007",
+    "Received first Sena Medal"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "At midnight in Hirpora village, security forces cordoned off the area after intelligence about senior militants.",
+   "quote": "After intelligence relating to the presence of senior Lashkar-e-Taiba militants in the area was received, a cordon and search operation was initiated at midnight by a joint team",
+   "action": "cordon",
+   "then": "",
+   "screen": "MIDNIGHT CORDON",
+   "count": null,
+   "enemies": 6,
+   "friends": 3,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "At 12:25 am, militants fired at the forces and a soldier fell near a garage.",
+   "quote": "At 12:25 am, according to an army officer, one of the soldiers was hit. The soldier fell near the garage of a house.",
+   "action": "shelling",
+   "then": "wounded",
+   "screen": "SOLDIER HIT",
+   "count": null,
+   "enemies": 6,
+   "friends": 1,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Despite heavy fire, Wani pulled the wounded soldier to safety under covering fire.",
+   "quote": "Despite being under fire, Wani pulled out the wounded soldier.",
+   "action": "rescue",
+   "then": "carry",
+   "screen": "PULLING TO SAFETY",
+   "count": null,
+   "enemies": 6,
+   "friends": 2,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Then Wani entered the house and took on the militants inside.",
+   "quote": "During the gunfight, Wani entered the house and killed the district commander of Lashkar-e-Taiba and another militant.",
+   "action": "cordon",
+   "then": "",
+   "screen": "INSIDE THE HOUSE",
+   "count": null,
+   "enemies": 2,
+   "friends": 1,
+   "night": true,
+   "weather": "",
+   "checked": true
+  },
+  {
+   "text": "Wani received multiple wounds but still shot and injured a third militant.",
+   "quote": "Wani received multiple wounds on his body and head, but despite his injuries, Wani shot and injured a third.",
+   "action": "wounded",
+   "then": "fire",
+   "screen": "SEVERELY WOUNDED",
+   "count": null,
+   "enemies": 1,
+   "friends": 1,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Other soldiers entered the building to finish the operation. He made the supreme sacrifice in hospital.",
+   "quote": "The other soldiers had entered the building by then and killed the remaining. First aid was immediately provided for his injuries and he was taken to hospital where he died due to his wounds.",
+   "action": "memorial",
+   "then": "",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 6,
+   "friends": 4,
+   "night": true,
+   "weather": "",
+   "checked": true
+  }
+ ],
+ "legacy": {
+  "text": "He was the first recipient of the Ashok Chakra from Jammu and Kashmir.",
+  "quote": "He was the first recipient of the Ashok Chakra from Jammu and Kashmir.",
+  "action": "salute",
+  "screen": "FIRST RECIPIENT"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Which moment of his story moved you most? Jai Hind!",
+ "ask_choices": [],
+ "tags": [
+  "#SSB",
+  "#NDA",
+  "#IndianArmy",
+  "#AshokaChakra",
+  "#TrueHero",
+  "#Defence"
+ ]
+}

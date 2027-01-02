@@ -1,0 +1,91 @@
+{
+ "hook": "Can you stop four armed men alone on a freezing ridge?",
+ "hook_quote": "neutralisation of four heavily armed terrorists",
+ "hook_title": "HOLDING THE RIDGE",
+ "intro": "In May 2016, Havildar Hangpan Dada of the Assam Regiment held a post in Jammu and Kashmir.",
+ "life": {
+  "text": "Born in Arunachal Pradesh, he grew up simply before joining the army in 1997.",
+  "quote": "Dada was born in Borduria village, Tirap district, Arunachal Pradesh, India. During his childhood he saved his friend from drowning in a river.",
+  "steps": [
+   [
+    "1997",
+    "Joined the army"
+   ],
+   [
+    "2005",
+    "Joined Assam Regiment"
+   ],
+   [
+    "2016",
+    "Joined 35 Rashtriya Rifles"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "At 12,500 feet in the Shamsabari range, his team spotted terrorists.",
+   "quote": "He was a post commander at 12,500 feet in the Shamsabari range.",
+   "action": "outnumbered",
+   "then": "",
+   "screen": "SPOTTED",
+   "count": null,
+   "enemies": 4,
+   "friends": 5,
+   "night": true,
+   "weather": "snow"
+  },
+  {
+   "text": "He led a bold charge straight at the hiding attackers to close the distance.",
+   "quote": "led a charge on hiding terrorists in the Shamshabari Ranges in Naugam, Jammu and Kashmir",
+   "action": "charge",
+   "then": "fire",
+   "screen": "CHARGE",
+   "count": null,
+   "enemies": 4,
+   "friends": 5,
+   "night": true,
+   "weather": "snow"
+  },
+  {
+   "text": "As the third terrorist slid down the hill, he fought him hand-to-hand and won.",
+   "quote": "later the third one after a hand-to-hand scuffle as they slid down the hill towards the Line of Control.",
+   "action": "melee",
+   "then": "",
+   "screen": "CLOSE COMBAT",
+   "count": null,
+   "enemies": 1,
+   "friends": 1,
+   "night": true,
+   "weather": "snow"
+  },
+  {
+   "text": "Hit by sudden automatic fire from the fourth, he kept him pinned down until the end.",
+   "quote": "Hit by fire from the fourth, he kept him pinned down until he died of his wounds.",
+   "action": "wounded",
+   "then": "fire",
+   "screen": "PINNED DOWN",
+   "count": null,
+   "enemies": 1,
+   "friends": 4,
+   "night": true,
+   "weather": "snow"
+  }
+ ],
+ "legacy": {
+  "text": "The Assam Regimental Centre named its main office block after him to honour his service.",
+  "quote": "named its main office block in its headquarters after Hangpan Dada.",
+  "action": "memorial",
+  "screen": "REMEMBERED"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Which hero's story should we tell next? Jai Hind!",
+ "ask_choices": [],
+ "tags": [
+  "#IndianArmy",
+  "#AshokaChakra",
+  "#HangpanDada",
+  "#SSB",
+  "#Defence",
+  "#Bravery"
+ ]
+}

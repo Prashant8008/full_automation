@@ -1,0 +1,170 @@
+[
+ {
+  "file": "tejas_0.jpg",
+  "label": "Tejas fighters",
+  "fits": "tejas|lca",
+  "title": "HAL Tejas (LA-5022) and Tejas twin seat (LT-5201) during Ex.Tarangshakti24.jpg",
+  "credit": "Photo: Indian Air Force / GODL-India"
+ },
+ {
+  "file": "tejas_2.jpg",
+  "label": "Tejas fighter",
+  "fits": "tejas|lca|hal",
+  "title": "HAL Tejas.jpg",
+  "credit": "Photo: Rahuldevnath / CC BY 3.0"
+ },
+ {
+  "file": "rafale_1.jpg",
+  "label": "Rafale fighter",
+  "fits": "rafale",
+  "title": "RB005 - Dassault Rafale - Indian Air Force - 50976863128.jpg",
+  "credit": "Photo: Dylan Agbagni / CC0"
+ },
+ {
+  "file": "rafale_0.jpg",
+  "label": "Rafale fighter",
+  "fits": "rafale",
+  "title": "Dassault Rafale of Indian Air Force squadron 101 landing in Hasimara.jpg",
+  "credit": "Photo: Ministry of Defence / GODL-India"
+ },
+ {
+  "file": "sukhoi_2.jpg",
+  "label": "Su-30MKI fighter",
+  "fits": "su-?30\\w*|sukhoi",
+  "title": "SU-30MKI India (cropped).jpg",
+  "credit": "Photo: Tech. Sgt. Keith Brown / Public domain"
+ },
+ {
+  "file": "brahmos_0.jpg",
+  "label": "BrahMos launch from a warship",
+  "fits": "brahmos|anti-ship",
+  "title": "The BrahMos missile fired from an upgraded modular launcher on INS Delhi on 20 April 2022 - 1.jpg",
+  "credit": "Photo: Indian Navy / GODL-India"
+ },
+ {
+  "file": "nag_0.jpg",
+  "label": "Nag anti-tank missile test",
+  "fits": "mpatgm|anti-?tank|nag|atgm",
+  "title": "Nag missile test on 8 July 2019.jpg",
+  "credit": "Photo: Ministry of Defence / GODL-India"
+ },
+ {
+  "file": "nag_1.jpg",
+  "label": "Nag missile",
+  "fits": "mpatgm|anti-?tank|nag|atgm",
+  "title": "Nag with NAMICA Defexpo-2008.JPG",
+  "credit": "Photo: Ajai Shukla / CC BY 2.5 in"
+ },
+ {
+  "file": "pinaka_c1.jpg",
+  "label": "Pinaka rocket launcher",
+  "fits": "pinaka|rocket (?:launcher|artillery|system)s?",
+  "title": "General Pierre Schill, Chief French Army watched demonstration of Pinaka MBRL by Indian Army.jpg",
+  "credit": "Photo: Government of India / GODL-India"
+ },
+ {
+  "file": "artillery_2.jpg",
+  "label": "Dhanush guns firing",
+  "fits": "artillery|howitzers?|dhanush|guns?|firing",
+  "title": "Multiple Dhanush Artillery firing.jpg",
+  "credit": "Photo: Government of India / GODL-India"
+ },
+ {
+  "file": "artillery_0.jpg",
+  "label": "Dhanush howitzer",
+  "fits": "artillery|howitzers?|dhanush",
+  "title": "Dhanush Artillery firing.jpg",
+  "credit": "Photo: Government of India / GODL-India"
+ },
+ {
+  "file": "tank_1.jpg",
+  "label": "T-90 Bhishma tanks",
+  "fits": "tanks?|t-?90|bhishma|armou?red",
+  "title": "Tank T- 90 (Bhishma) passes through the Rajpath, at the 70th Republic Day Celebrations, in New Delhi on January 26, 2019.jpg",
+  "credit": "Photo: Press Information Bureau, Governme / GODL-India"
+ },
+ {
+  "file": "carrier_2.jpg",
+  "label": "INS Vikrant",
+  "fits": "vikrant|aircraft carriers?",
+  "title": "Indian Navy Carrier Battle Group - Operation Sindoor.jpg",
+  "credit": "Photo: Ministry of Defence / GODL-India"
+ },
+ {
+  "file": "carrier_0.jpg",
+  "label": "Indian carrier battle group",
+  "fits": "vikrant|vikramaditya|carriers?|fleet|naval exercise",
+  "title": "INS Vikrant (R11) and INS Vikramaditya (R33) with the carrier battle group.jpg",
+  "credit": "Photo: Indian Navy / GODL-India"
+ },
+ {
+  "file": "destroyer_1.jpg",
+  "label": "INS Kolkata",
+  "fits": "destroyers?|frigates?|warships?|navy|naval|maritime|ins",
+  "title": "201118-N-NC885-1048.jpg",
+  "credit": "Photo: U.S. Navy photo by Mass Communicat / Public domain"
+ },
+ {
+  "file": "destroyer_0.jpg",
+  "label": "INS Kolkata",
+  "fits": "destroyers?|warships?|navy|naval",
+  "title": "Sideview of INS Kolkata (D63).jpg",
+  "credit": "Photo: Mass Communication Specialist 3rd  / Public domain"
+ },
+ {
+  "file": "helicopter_0.jpg",
+  "label": "Prachand helicopter",
+  "fits": "helicopters?|prachand|lch",
+  "title": "HAL Prachand.jpg",
+  "credit": "Photo: Ashwin Kumar / CC BY-SA 2.0"
+ },
+ {
+  "file": "helicopter_2.jpg",
+  "label": "Prachand helicopter",
+  "fits": "helicopters?|prachand",
+  "title": "HAL Prachand during a flight.jpg",
+  "credit": "Photo: Hindustan Aeronautics Limited / GODL-India"
+ },
+ {
+  "file": "ladakh_c0.jpg",
+  "label": "Pangong Lake, Ladakh",
+  "fits": "ladakh|pangong|lac|galwan",
+  "title": "\"long, narrow, enchanted lake\", also referred to as Pangong Lake.jpg",
+  "credit": "Photo: kamaljith / CC BY 2.0"
+ },
+ {
+  "file": "ladakh_c1.jpg",
+  "label": "Pangong Lake, Ladakh",
+  "fits": "ladakh|pangong|lac",
+  "title": "A view from the top of Pangong Tso.jpg",
+  "credit": "Photo: Ssandrathomas / CC BY-SA 4.0"
+ },
+ {
+  "file": "siachen_c0.jpg",
+  "label": "Himalayan glacier",
+  "fits": "siachen|glacier|himalayas?|high-altitude",
+  "title": "Clouds over Glaciers.jpg",
+  "credit": "Photo: Aura1717 / CC BY-SA 4.0"
+ },
+ {
+  "file": "pinaka_c2.jpg",
+  "label": "Army Day drill",
+  "fits": "army|soldiers?|troops?|commandos?|special forces|para|infantry|regiment|academy|parade|cadets?",
+  "title": "HAL Dhruv and Pinaka Army day.jpg",
+  "credit": "Photo: Ministry of Defence, Government of / GODL-India"
+ },
+ {
+  "file": "rafale_2.jpg",
+  "label": "Rafale fighter",
+  "fits": "air force|iaf|fighters?|aircraft|jets?",
+  "title": "RB 005 - Dassault Rafale - Indian Air Force.jpg",
+  "credit": "Photo: Dylan Agbagni / CC0"
+ },
+ {
+  "file": "nag_2.jpg",
+  "label": "Nag missile carrier",
+  "fits": "drdo|missiles?",
+  "title": "NAMIS Republic day parade 2023.jpg",
+  "credit": "Photo: Government of India / GODL-India"
+ }
+]

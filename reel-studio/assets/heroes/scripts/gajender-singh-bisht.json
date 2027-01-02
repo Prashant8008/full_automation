@@ -1,0 +1,97 @@
+{
+ "hook": "He moved ahead despite a grenade thrown at him. Would you?",
+ "hook_quote": "The terrorists also hurled several grenades at the commandos. At this point, Bisht had the option of retreating with his team. However, he realized that they had to seize this opportunity and continued moving ahead.",
+ "hook_title": "Moving Ahead",
+ "intro": "In November 2008, Havildar Gajender Singh Bisht of the National Security Guard entered Nariman House in Mumbai.",
+ "life": {
+  "text": "Born in Uttarakhand, he studied in Dehradun and grew up as a disciplined student with a passion for boxing.",
+  "quote": "Hailing from Ganeshpur in Dehradun, Uttarakhand, young Gajender studied at the Janata Inter College in Naya Gaon. He was remembered by his teachers as a disciplined student who participated in every event organised in the school, sports or cultural activities.",
+  "steps": [
+   [
+    "1972",
+    "Born in Uttarakhand"
+   ],
+   [
+    "2008",
+    "Fought in Mumbai"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "Commandos fast-roped onto the roof of the building where terrorists held at least 6 hostages.",
+   "quote": "He was part of the team of NSG commandos who were fast-roped onto the roof of Nariman House in an operation to neutralize the terrorists inside who were holding at least six hostages.",
+   "action": "fastrope",
+   "then": "rescue",
+   "screen": "ROOF DROP",
+   "count": null,
+   "enemies": 2,
+   "friends": 4,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "His squad cleared the top floor, coming under intense fire and heavy grenade attacks.",
+   "quote": "After clearing the top floor of the terrorists, he reached the place where the terrorists had taken position. As he closed in, the terrorists hurled a grenade injuring him.",
+   "action": "grenade",
+   "then": "fire",
+   "screen": "HEAVY FIRE",
+   "count": null,
+   "enemies": 2,
+   "friends": 4,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Undeterred by his injuries, he kept firing and closed in on the hostile fighters.",
+   "quote": "Undeterred, he kept firing and closing in on the terrorists by exposing himself to the hostile fire.",
+   "action": "charge",
+   "then": "fire",
+   "screen": "CLOSING IN",
+   "count": null,
+   "enemies": 2,
+   "friends": 1,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He injured an enemy fighter and forced the others to retreat inside a room.",
+   "quote": "In the act, he injured one of the terrorists and forced the others to retreat inside a room.",
+   "action": "bunkers",
+   "then": "defend",
+   "screen": "ENEMY RETREAT",
+   "count": null,
+   "enemies": 2,
+   "friends": 1,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He laid down his life after enabling his team to secure a dominating position.",
+   "quote": "Despite sustaining multiple bullet injuries while doing so, he moved forward and ultimately died. This enabled his team to secure a dominating position in the encounter.",
+   "action": "wounded",
+   "then": "memorial",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  }
+ ],
+ "legacy": null,
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Had you heard his full story before today? Jai Hind!",
+ "ask_choices": [
+  "Yes",
+  "First time"
+ ],
+ "tags": [
+  "#NarimanHouse",
+  "#MumbaiAttacks",
+  "#NSG",
+  "#IndianArmy",
+  "#Gallantry",
+  "#JaiHind"
+ ]
+}

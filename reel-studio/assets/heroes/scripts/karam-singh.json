@@ -1,0 +1,92 @@
+{
+ "hook": "Wounded in both hands, he still refused to leave. Would you?",
+ "hook_quote": "Despite being wounded twice on both the hands, he refused evacuation",
+ "hook_title": "He refused to leave",
+ "intro": "In October 1948, Lance Naik Karam Singh of the Sikh Regiment held a post in Richhmar Gali.",
+ "life": null,
+ "story": [
+  {
+   "text": "Eight separate attacks hit his position as shells exploded all around him.",
+   "quote": "The enemy launched eight separate attacks that day.",
+   "action": "shelling",
+   "then": "defend",
+   "screen": "EIGHT ATTACKS",
+   "count": {
+    "value": "8",
+    "label": "ATTACKS LAUNCHED"
+   },
+   "enemies": 10,
+   "friends": 1,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He moved from bunker to bunker to help the wounded under heavy fire.",
+   "quote": "Bravely, Lance Naik Karam Singh went from bunker to bunker, giving succor to the wounded and urging the men to fight.",
+   "action": "wounded",
+   "then": "carry",
+   "screen": "WOUNDED BUT HOLDING",
+   "count": null,
+   "enemies": 10,
+   "friends": 1,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Both his hands were hit, but he refused to be evacuated.",
+   "quote": "Despite being wounded twice on both the hands, he refused evacuation and continued to hold the first line of trenches.",
+   "action": "trench",
+   "then": "",
+   "screen": "NO EVACUATION",
+   "count": null,
+   "enemies": 10,
+   "friends": 1,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Two enemy soldiers reached his trench, and he stopped them with his bayonet.",
+   "quote": "During the fifth wave of attacks, two Pakistani soldiers closed on Singh's position; Singh jumped out of his trench and killed them with his bayonet.",
+   "action": "melee",
+   "then": "",
+   "screen": "CLOSE COMBAT",
+   "count": null,
+   "enemies": 2,
+   "friends": 1,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He and his men repelled three more attacks until the enemy retreated.",
+   "quote": "Singh and his men then successfully repelled three more enemy attacks before the Pakistani troops finally retreated, unable to capture their position.",
+   "action": "defend",
+   "then": "",
+   "screen": "ENEMY RETREATS",
+   "count": null,
+   "enemies": 8,
+   "friends": 1,
+   "night": true,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "An oil tanker was named in his honour and a memorial stands in Sangrur.",
+  "quote": "The tanker MT Lance Naik Karam Singh, PVC was delivered to SCI on 30 July 1984, and served for 25 years before being phased out. The government also built a memorial in his honour at the District Administrative Complex in Sangrur.",
+  "action": "memorial",
+  "screen": "LIVING LEGACY"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Had you heard his full story before today? Jai Hind!",
+ "ask_choices": [
+  "Yes",
+  "First time"
+ ],
+ "tags": [
+  "#ndaanaspirant",
+  "#indianarmy",
+  "#militaryhistory",
+  "#ssbinterview",
+  "#gallantry",
+  "#paravircakra"
+ ]
+}

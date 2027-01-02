@@ -1,0 +1,90 @@
+{
+ "hook": "Four terrorists pinned down his team. Would you risk your life to save them?",
+ "hook_quote": "there was a fierce encounter with four terrorists wherein two of his comrades were injured and pinned down.",
+ "hook_title": "FOUR TERRORISTS",
+ "intro": "In September 2015, Lance Naik Mohan Nath Goswami of the 9 Para Special Forces fought in Kupwara.",
+ "life": {
+  "text": "He grew up in Uttarakhand and volunteered to join the elite Parachute Regiment in 2002.",
+  "quote": "Goswami a Kumaoni was born in Indira Nagar-I village in Lalkuan, Nainital, Uttarakhand, India. Goswami volunteered to join the elite Parachute Regiment of the Indian Army in 2002.",
+  "steps": [
+   [
+    "2002",
+    "Volunteered for Parachute Regiment"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "At 20:15 hours, his team faced four attackers in the dark Haphruda forest.",
+   "quote": "On the intervening night of 02/03 September 2015 Lance Naik Mohan Nath Goswami was part of an ambush in Haphruda forest at Kupwara district of Jammu and Kashmir. At about 20:15hrs, there was a fierce encounter with four terrorists",
+   "action": "ambush",
+   "then": "fire",
+   "screen": "AMBUSH AT 20:15",
+   "count": null,
+   "enemies": 4,
+   "friends": 5,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Three comrades were hit, so he dashed forward to rescue them despite the risk.",
+   "quote": "wherein two of his comrades were injured and pinned down. Lance Naik Mohan along with his buddy dashed forward to rescue their injured colleagues, knowing well the risks to their own lives.",
+   "action": "wounded",
+   "then": "charge",
+   "screen": "RESCUE MISSION",
+   "count": null,
+   "enemies": 0,
+   "friends": 2,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He eliminated one terrorist but was shot in the thigh during the intense fight.",
+   "quote": "He first assisted in eliminating one terrorist. Sensing grave danger to three of his wounded colleagues, Lance Naik Mohan with utter disregard to his own personal safety, charged at the remaining terrorists drawing intense fire from them. He was hit in the thigh.",
+   "action": "fire",
+   "then": "wounded",
+   "screen": "SHOT IN THIGH",
+   "count": null,
+   "enemies": 1,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Though shot in the abdomen, he closed in and took down another attacker.",
+   "quote": "Unmindful, he closed in and eliminated one terrorist, injured another and was again shot in the abdomen.",
+   "action": "fire",
+   "then": "wounded",
+   "screen": "AGAIN SHOT",
+   "count": null,
+   "enemies": 1,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He finally hurled himself at the last terrorist to finish the fight point blank.",
+   "quote": "Undeterred by his injuries, he hurled himself on the last terrorist and killed him at point blank range before succumbing to his wounds.",
+   "action": "melee",
+   "then": "memorial",
+   "screen": "POINT BLANK",
+   "count": null,
+   "enemies": 1,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  }
+ ],
+ "legacy": null,
+ "honour": "India honoured him with one of its highest peacetime gallantry awards.",
+ "ask": "One word for this hero. What is yours? Jai Hind!",
+ "ask_choices": [],
+ "tags": [
+  "#IndianArmy",
+  "#SpecialForces",
+  "#ParaSF",
+  "#Kupwara",
+  "#MilitaryHero",
+  "#SSB"
+ ]
+}

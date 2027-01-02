@@ -1,0 +1,101 @@
+{
+ "hook": "Hit by 17 bullets, he still helped capture Tiger Hill. How?",
+ "hook_quote": "Though Yadav was hit by 17 bullets he played a major role in its capture",
+ "hook_title": "17 bullets. Still climbing.",
+ "intro": "On 4 July 1999, Grenadier Yogendra Singh Yadav of 18 Grenadiers climbed Tiger Hill in Kargil.",
+ "life": {
+  "text": "Born in Uttar Pradesh, he joined the Indian Army at just 16 years and five months.",
+  "quote": "Yadav joined the Indian Army at 16 years and five months of age",
+  "action": "training",
+  "screen": "",
+  "steps": [
+   [
+    "1980",
+    "Born in Aurangabad Ahir, Uttar Pradesh"
+   ],
+   [
+    "1999",
+    "Ghatak platoon, 18 Grenadiers"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "His platoon had to capture three bunkers on top of Tiger Hill.",
+   "quote": "tasked to capture three strategic bunkers on Tiger Hill in the early morning hours",
+   "action": "briefing",
+   "screen": "THREE BUNKERS",
+   "checked": true
+  },
+  {
+   "text": "The way up was a vertical, snow-covered cliff, 1,000 feet high. He volunteered to go first.",
+   "quote": "The bunkers were situated at the top of a vertical, snow-covered, 1,000 ft (300 m) cliff face. Yadav volunteered to lead the assault",
+   "action": "climb",
+   "screen": "",
+   "count": {
+    "value": "1,000",
+    "label": "FEET HIGH CLIFF"
+   },
+   "checked": true,
+   "night": true
+  },
+  {
+   "text": "Halfway up, machine guns and rockets opened fire from an enemy bunker.",
+   "quote": "Halfway up, machine gun and rocket fire came from an enemy bunker",
+   "action": "bunkers",
+   "screen": "HALFWAY UP",
+   "checked": true,
+   "night": true
+  },
+  {
+   "text": "Bullets hit his groin and shoulder. He still climbed the last 60 feet.",
+   "quote": "In spite of being hit by multiple bullets in his groin and shoulder, Yadav climbed the remaining 60 feet (18 m)",
+   "action": "wounded",
+   "screen": "",
+   "then": "climb",
+   "count": {
+    "value": "60",
+    "label": "FEET TO THE TOP"
+   },
+   "checked": true,
+   "night": true
+  },
+  {
+   "text": "At the top, he crawled to the first bunker and threw a grenade.",
+   "quote": "Though severely injured, he crawled to the first bunker and lobbed a grenade",
+   "action": "crawl",
+   "screen": "FIRST BUNKER",
+   "then": "grenade",
+   "checked": true,
+   "night": true
+  },
+  {
+   "text": "That gave his platoon the chance to climb up. Tiger Hill was captured.",
+   "quote": "This gave the rest of the platoon the opportunity to climb up the cliff face",
+   "action": "flag",
+   "screen": "TIGER HILL CAPTURED",
+   "checked": true
+  }
+ ],
+ "legacy": {
+  "text": "His award was first announced posthumously. Then they found him recovering in a hospital!",
+  "quote": "was announced for Yadav posthumously, but it was soon discovered that he was recuperating in a hospital",
+  "action": "salute",
+  "screen": "HE WAS ALIVE",
+  "checked": true
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "What kept him going: duty or love for his men? Jai Hind!",
+ "ask_choices": [
+  "Duty",
+  "Love for his men"
+ ],
+ "tags": [
+  "#TigerHill",
+  "#KargilWar",
+  "#YogendraSinghYadav",
+  "#IndianArmy",
+  "#Bravehearts",
+  "#JaiHind"
+ ]
+}

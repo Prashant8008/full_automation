@@ -1,0 +1,97 @@
+{
+ "hook": "Badly wounded, he joked that a mule had kicked him. Who was he?",
+ "hook_quote": "Manekshaw regained consciousness, and when the surgeon asked what had happened to him, he replied that he had been \"kicked by a mule\"",
+ "hook_title": "Kicked by a mule?",
+ "intro": "This is Field Marshal Sam Manekshaw, who led the Indian Army in the war of December 1971.",
+ "life": {
+  "text": "Born in Amritsar, he joined the first intake of the Indian Military Academy in 1932.",
+  "quote": "Sam Manekshaw was born on 3 April 1914 in Amritsar. On 1 October 1932, he was one of the fifteen cadets to be selected",
+  "action": "training",
+  "screen": "",
+  "steps": [
+   [
+    "1914",
+    "Born in Amritsar"
+   ],
+   [
+    "1932",
+    "Joined Indian Military Academy"
+   ],
+   [
+    "1942",
+    "Earned the Military Cross"
+   ],
+   [
+    "1969",
+    "Became Army Chief"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "In 1942, in Burma, he led his company in a counter-attack on Pagoda Hill.",
+   "quote": "Manekshaw saw action in Burma during the 1942 campaign at the Sittang River with 4/12 FF, and was recognised for his bravery in the battle. During the fighting around Pagoda Hill",
+   "action": "charge",
+   "screen": "BURMA, 1942",
+   "checked": true
+  },
+  {
+   "text": "They captured the hill. Then machine gun fire hit him in the stomach.",
+   "quote": "After capturing the hill, Manekshaw was hit by a burst of light machine gun fire, and was severely wounded in the stomach",
+   "action": "wounded",
+   "screen": "SEVERELY WOUNDED",
+   "checked": true
+  },
+  {
+   "text": "His orderly, Sher Singh, got him off the battlefield and to a surgeon.",
+   "quote": "Manekshaw was evacuated from the battlefield by Sher Singh, his orderly, who took him to an Australian surgeon",
+   "action": "carry",
+   "screen": "SHER SINGH",
+   "checked": true
+  },
+  {
+   "text": "The surgeon first refused, saying he was too badly wounded. Sher Singh persuaded him.",
+   "quote": "The surgeon initially declined to treat Manekshaw, saying that he had been too badly wounded. Manekshaw's chances of survival were low, but Sher Singh persuaded the doctor",
+   "action": "briefing",
+   "screen": "LOW CHANCES",
+   "checked": true
+  },
+  {
+   "text": "He survived, and in 1971 he led the Indian Army to a decisive victory.",
+   "quote": "In 1971 he led the Indian Army to a decisive victory, leading to the liberation of Bangladesh",
+   "action": "tanks",
+   "screen": "1971",
+   "enemies": 3,
+   "checked": true
+  },
+  {
+   "text": "On 16 December, the surrender was signed in Dhaka, with around 93,000 taken prisoner.",
+   "quote": "On 16 December 1971, Pakistan signed the Instrument of Surrender in Dhaka with around 93,000 personnel taken prisoner",
+   "action": "flag",
+   "screen": "",
+   "count": {
+    "value": "93,000",
+    "label": "TAKEN PRISONER"
+   },
+   "checked": true
+  }
+ ],
+ "legacy": {
+  "text": "In January 1973, he became India's first Field Marshal.",
+  "quote": "Promoted in January 1973, he became India's first Field Marshal",
+  "action": "medal_parade",
+  "screen": "FIRST FIELD MARSHAL",
+  "checked": true
+ },
+ "honour": "India honoured him with one of its highest awards.",
+ "ask": "Which hero's story should we tell next? Jai Hind!",
+ "ask_choices": [],
+ "tags": [
+  "#SamManekshaw",
+  "#SamBahadur",
+  "#1971War",
+  "#VijayDiwas",
+  "#IndianArmy",
+  "#JaiHind"
+ ]
+}

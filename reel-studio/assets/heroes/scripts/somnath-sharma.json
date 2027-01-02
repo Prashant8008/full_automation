@@ -1,0 +1,105 @@
+{
+ "hook": "He held a post with one hand in plaster. Would you stand your ground?",
+ "hook_quote": "this officer whose left hand was in plaster",
+ "hook_title": "ONE HAND IN PLASTER",
+ "intro": "In November 1947, Major Somnath Sharma of the 4th Battalion, Kumaon Regiment, held a post in Badgam.",
+ "life": {
+  "text": "He was born in Kangra and commissioned into the army in 1942.",
+  "quote": "Sharma was born in a Dogra Brahmin family on 31 January 1923 at Dadh, Kangra, Punjab (present-day Himachal Pradesh). On 22 February 1942, upon his graduation from the Royal Military College, Sharma was commissioned into the 9th Battalion, 19th Hyderabad Regiment",
+  "steps": [
+   [
+    "1923",
+    "Born in Kangra"
+   ],
+   [
+    "1942",
+    "Commissioned into army"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "Tribal infiltrators attacked his company from 3 sides with heavy mortar fire.",
+   "quote": "D Company was soon surrounded from three sides and sustained heavy casualties from mortar fire.",
+   "action": "outnumbered",
+   "then": "shelling",
+   "screen": "SURROUNDED",
+   "count": null,
+   "enemies": 700,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Outnumbered by seven to one, he ran from post to post under fire.",
+   "quote": "outnumbered by a ratio of seven to one, he urged his company to fight bravely, often exposing himself to the enemy fire as he ran from one post to the other.",
+   "action": "trench",
+   "then": "charge",
+   "screen": "HOLD THE LINE",
+   "count": {
+    "value": "7",
+    "label": "TO 1 ODDS"
+   },
+   "enemies": 700,
+   "friends": 100,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He personally commenced filling magazines and issuing them to the light machine gunners.",
+   "quote": "this officer whose left hand was in plaster, personally commenced filling magazines and issuing them to the light machine gunners.",
+   "action": "fire",
+   "then": "",
+   "screen": "AMMO RUNNING LOW",
+   "count": null,
+   "enemies": 700,
+   "friends": 100,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "A mortar shell landed right in the middle of the ammunition resulting in an explosion.",
+   "quote": "A mortar shell landed right in the middle of the ammunition resulting in an explosion that killed him.",
+   "action": "shelling",
+   "then": "",
+   "screen": "HIT",
+   "count": null,
+   "enemies": 700,
+   "friends": 100,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He laid down his life after transmitting his last message to the brigade headquarters.",
+   "quote": "Before he succumbed to his injuries, he transmitted a message to his brigade's headquarters",
+   "action": "memorial",
+   "then": "",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "Balidan Stambh in Jammu paid tribute to him by inscribing his name on the semi-circular pillars.",
+  "quote": "Balidan Stambh, the war memorial in Jammu, paid tribute to him by inscribing his name on the semi-circular pillars for the martyrs of the 1947-48 war.",
+  "action": "memorial",
+  "screen": "REMEMBERED FOREVER"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Who would you share his story with? Jai Hind!",
+ "ask_choices": [
+  "My family",
+  "My friends"
+ ],
+ "tags": [
+  "#ndaanaspirant",
+  "#indianarmy",
+  "#badgam1947",
+  "#ssbconnect",
+  "#indianmilitary",
+  "#paramvirkrishna"
+ ]
+}

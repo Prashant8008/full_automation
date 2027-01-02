@@ -1,0 +1,86 @@
+{
+ "hook": "Three armed men inside a house. Would you lead your team in?",
+ "hook_quote": "Indian Army intelligence reports indicated the presence of three armed men in the safe house at Qazipathri",
+ "hook_title": "Three men in a house",
+ "intro": "In April 2014, Major Mukund Varadarajan of the 44 Rashtriya Rifles led an operation in Qazipathri.",
+ "life": null,
+ "story": [
+  {
+   "text": "At 15:00 hours, he reached the location to start a cordon and search operation.",
+   "quote": "Mukund led his team for a cordon and search operation, and reached the location at 15:00 hrs.",
+   "action": "cordon",
+   "then": "",
+   "screen": "CORDON SET",
+   "count": null,
+   "enemies": 3,
+   "friends": 12,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "At 17:00 hours, his team came under heavy gunfire from the house they surrounded.",
+   "quote": "At about 17:00 hrs, Mukund's team came under heavy gunfire from the terrorists holed inside the house.",
+   "action": "fire",
+   "then": "",
+   "screen": "HEAVY GUNFIRE",
+   "count": null,
+   "enemies": 3,
+   "friends": 12,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He lobbed an improvised explosive device into the terrorists' hiding spot to force them out.",
+   "quote": "At 17:30 hrs, Mukund lobbed an improvised explosive device into the terrorists' hiding",
+   "action": "grenade",
+   "then": "",
+   "screen": "FLUSHING OUT",
+   "count": null,
+   "enemies": 3,
+   "friends": 12,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Though hit in his forearm, he moved to an outhouse and neutralized an enemy.",
+   "quote": "They moved to one of the outhouses in the compound, before one of them was killed using a grenade by Mukund.",
+   "action": "wounded",
+   "then": "grenade",
+   "screen": "BATTLE CONTINUES",
+   "count": null,
+   "enemies": 2,
+   "friends": 2,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Facing the final target behind logs, he laid down his life to finish the mission.",
+   "quote": "Wani hid behind a stack of wooden logs, and returned fire, which killed Vikram Singh. Mukund and Wani engaged in a firefight",
+   "action": "charge",
+   "then": "fire",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 1,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "The Government of Tamil Nadu named the Velachery–Tambaram Road in Chennai as Major Mukund Varadarajan Road to honor his legacy.",
+  "quote": "the Government of Tamil Nadu named the Velachery–Tambaram Road in Chennai as Major Mukund Varadarajan Road after Mukund",
+  "action": "memorial",
+  "screen": "HONORED FOREVER"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "One word for this hero. What is yours? Jai Hind!",
+ "ask_choices": [],
+ "tags": [
+  "#SSBConnect",
+  "#MajorMukundVaradarajan",
+  "#IndianArmy",
+  "#Gallantry",
+  "#NDA",
+  "#Inspiration"
+ ]
+}

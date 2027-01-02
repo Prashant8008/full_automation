@@ -1,0 +1,114 @@
+{
+ "hook": "Six enemy jets are bombing your airfield. Would you still take off?",
+ "hook_quote": "no fewer than six enemy aircraft were overhead, and they began bombing and strafing the airfield",
+ "hook_title": "Six jets overhead",
+ "intro": "In December 1971, Flying Officer Nirmal Jit Singh Sekhon of the Indian Air Force defended Srinagar Air Base.",
+ "life": {
+  "text": "Born in Punjab, he was commissioned into the Indian Air Force in 1967.",
+  "quote": "Nirmal Jit Singh Sekhon was born to a Jat Sikh family on 17 July 1945 in the village of Isewal, Ludhiana, Punjab Province, British India. His father was Indian Air Force Master Warrant Officer and honorary Flight Lieutenant Tarlochan Singh Sekhon, and his mother was Harbans Kaur Sekhon. He was commissioned as a pilot officer in the Indian Air Force on 4 June 1967.",
+  "steps": [
+   [
+    "1945",
+    "Born in Isewal, Punjab"
+   ],
+   [
+    "1967",
+    "Commissioned as pilot officer"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "Six enemy Sabre jets attacked Srinagar airfield while he was on readiness duty.",
+   "quote": "On 14 December 1971, Srinagar airfield was attacked—as part of Operation Chengiz Khan—by six Pakistan Air Force F-86 jets of No. 26 Squadron from PAF Base Peshawar. Flying Officer Sekhon was on readiness duty at that time.",
+   "action": "takeoff",
+   "then": "fire",
+   "screen": "AIRFIELD ATTACKED",
+   "count": null,
+   "enemies": 6,
+   "friends": 1,
+   "night": false,
+   "weather": "dust"
+  },
+  {
+   "text": "He rolled for take off through dust as bombs fell on the runway.",
+   "quote": "As soon as the first aircraft attacked, Sekhon rolled for take-off as no. 2 in a two-Gnat formation, with Flight Lieutenant Ghumman in the lead, just as the first bombs were falling on the runway. Only delayed due to dust kicked up by the bomb.",
+   "action": "takeoff",
+   "then": "fire",
+   "screen": "BOMBS FALLING",
+   "count": null,
+   "enemies": 6,
+   "friends": 2,
+   "night": false,
+   "weather": "dust"
+  },
+  {
+   "text": "His leader lost sight of him, leaving him to handle the enemy alone.",
+   "quote": "Ghumman lost sight of his wingman just after take-off and remained out of the fight, leaving Sekhon to handle the enemy all by himself.",
+   "action": "jet",
+   "then": "",
+   "screen": "ALONE IN SKY",
+   "count": null,
+   "enemies": 6,
+   "friends": 1,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "In the air battle, he scored a direct hit on one Sabre.",
+   "quote": "In the ensuing air battle, Sekhon scored a direct hit on one Sabre and set another ablaze.",
+   "action": "jet",
+   "then": "gunsight",
+   "screen": "DIRECT HIT",
+   "count": {
+    "value": "1",
+    "label": "SABRE HIT"
+   },
+   "enemies": 2,
+   "friends": 1,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He secured hits on one aircraft and damaged another before his Gnat was shot down.",
+   "quote": "In the fight that ensued, he secured hits on one aircraft and damaged another. By this time the other Sabre aircraft came to the aid of their hard-pressed companions and Flying Officer Sekhon's Gnat was again outnumbered, this time by four to one.",
+   "action": "jet",
+   "then": "gunsight",
+   "screen": "SECOND HIT",
+   "count": null,
+   "enemies": 4,
+   "friends": 1,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He attempted a last-minute ejection, but laid down his life in the combat.",
+   "quote": "He attempted a last-minute ejection—as his canopy was seen to fly off—but it did not save him.",
+   "action": "jet",
+   "then": "",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "His remains have never been found due to the mountainous terrain where his fighter went down.",
+  "quote": "Despite many efforts by Army and Air Force, his remains were never found due to the mountainous terrain where his fighter went down.",
+  "action": "memorial",
+  "screen": "REMAINS NEVER FOUND"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "One word for this hero. What is yours? Jai Hind!",
+ "ask_choices": [],
+ "tags": [
+  "#IndianAirForce",
+  "#ParamVirChakra",
+  "#1971War",
+  "#SSBConnect",
+  "#Defence",
+  "#IndianArmy"
+ ]
+}

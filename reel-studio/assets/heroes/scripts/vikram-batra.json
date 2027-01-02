@@ -1,0 +1,106 @@
+{
+ "hook": "He climbed a bare cliff under machine-gun fire. Would you do that?",
+ "hook_quote": "He and his men ascended the sheer rock-cliff, but as the group neared the top, the enemy pinned them on the face of the bare cliff with machine gun fire.",
+ "hook_title": "CLIFF UNDER FIRE",
+ "intro": "In July 1999, Captain Vikram Batra of 13 Jammu and Kashmir Rifles fought for Point 4875 in Kargil.",
+ "life": {
+  "text": "Born in Palampur, he joined the Indian Military Academy in Dehradun before joining his battalion.",
+  "quote": "Batra joined the Indian Military Academy (IMA) at Dehradun, in June 1996 in the Manekshaw Battalion.",
+  "steps": [
+   [
+    "1974",
+    "Born in Palampur."
+   ],
+   [
+    "1996",
+    "Joined the academy."
+   ],
+   [
+    "1997",
+    "Commissioned as lieutenant."
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "Volunteering while down with fever, he climbed Point 4875 on a pitch black night to reinforce his men.",
+   "quote": "Captain Vikram Batra was lying in a sleeping bag near the Mushkoh nullah, and was down with fever and fatigue.",
+   "action": "climb",
+   "then": "",
+   "screen": "POINT 4875",
+   "count": null,
+   "enemies": 0,
+   "friends": 0,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "He crawled close to an enemy machine gun position and destroyed it with a grenade.",
+   "quote": "As he reached close to the enemy's machine gun position he lobbed a grenade, destroying the machine gun position.",
+   "action": "crawl",
+   "then": "grenade",
+   "screen": "BUNKER DESTROYED",
+   "count": null,
+   "enemies": 1,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Charging directly at the sangar, he silenced the enemy in close combat.",
+   "quote": "taking the enemy by complete surprise, he killed 5 Pakistani soldiers in a close-quarter battle.",
+   "action": "charge",
+   "then": "melee",
+   "screen": "CLOSE COMBAT",
+   "count": null,
+   "enemies": 5,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He charged forward alone to silence another machine gun nest firing at his team.",
+   "quote": "Batra charged forward alone, killing all four members of the crew.",
+   "action": "charge",
+   "then": "fire",
+   "screen": "GUN SILENCED",
+   "count": null,
+   "enemies": 4,
+   "friends": 0,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Exposing himself to enemy fire, he dragged an injured soldier to safety and was martyred.",
+   "quote": "Batra exposed himself to enemy fire to drag the injured soldier to safety, and in the process was shot in the chest",
+   "action": "rescue",
+   "then": "wounded",
+   "screen": "SUPREME SACRIFICE",
+   "count": null,
+   "enemies": 0,
+   "friends": 1,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "The historic capture of Point 4875 led to the mountain being named Batra Top in his honour.",
+  "quote": "the historic capture of Point 4875 led to the mountain being named Batra Top in his honour.",
+  "action": "memorial",
+  "screen": "BATRA TOP"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "What inspires you most in him: courage or sacrifice? Jai Hind!",
+ "ask_choices": [
+  "Courage",
+  "Sacrifice"
+ ],
+ "tags": [
+  "#SSB",
+  "#IndianArmy",
+  "#KargilWar",
+  "#VikramBatra",
+  "#Gallantry",
+  "#Defence"
+ ]
+}

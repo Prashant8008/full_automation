@@ -1,0 +1,95 @@
+{
+ "hook": "20 men, three waves of 200 attackers each. Would you stand?",
+ "hook_quote": "held by a platoon of 20 men from 1 Sikh. The post was under the command of Singh, now a subedar. The Chinese attacked the post in three waves, each comprising 200 men",
+ "hook_title": "20 men against hundreds",
+ "intro": "In October 1962, Subedar Joginder Singh of the Sikh Regiment held a post near Bum La.",
+ "life": {
+  "text": "He joined the Sikh Regiment in 1936 and became an education instructor in his unit.",
+  "quote": "Singh was posted to the 1st battalion of the Sikh Regiment (1 Sikh) on 28 September 1936. After joining the army, he identified his interest in education",
+  "action": "training",
+  "screen": "",
+  "steps": [
+   [
+    "1936",
+    "Joined the Sikh Regiment"
+   ],
+   [
+    "1947",
+    "Served in Srinagar"
+   ],
+   [
+    "1962",
+    "Platoon commander at Bum La"
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "Early in the morning on 23 October, a very heavy attack began.",
+   "quote": "At 0530 hours on 23 October 1962, the Chinese opened a very heavy attack on the Bum la axis",
+   "action": "shelling",
+   "screen": "THE ATTACK BEGINS",
+   "checked": true
+  },
+  {
+   "text": "The first wave of about 200 came. His men stopped it.",
+   "quote": "attacked the ridge in three waves, each about 200 strong. Subedar Joginder Singh and his men mowed down the first wave",
+   "action": "outnumbered",
+   "screen": "",
+   "count": {
+    "value": "200",
+    "label": "IN EVERY WAVE"
+   },
+   "enemies": 24,
+   "friends": 4,
+   "checked": true
+  },
+  {
+   "text": "A second wave was stopped too, but half his platoon was gone.",
+   "quote": "a second wave came over and was dealt with similarly. But the platoon had, by then, lost half its men",
+   "action": "defend",
+   "screen": "SECOND WAVE",
+   "checked": true
+  },
+  {
+   "text": "He was wounded in the thigh, but he refused to be evacuated.",
+   "quote": "Subedar Joginder Singh was wounded in the thigh but refused to be evacuated",
+   "action": "wounded",
+   "screen": "HE REFUSED TO LEAVE",
+   "checked": true
+  },
+  {
+   "text": "When the ammunition was exhausted, only bayonets were left. They charged!",
+   "quote": "Soon the ammunition was exhausted, and the survivors were only left with their bayonets",
+   "action": "charge",
+   "screen": "ONLY BAYONETS LEFT",
+   "then": "melee",
+   "checked": true
+  },
+  {
+   "text": "He was overpowered and captured. He made the supreme sacrifice in captivity.",
+   "quote": "Before Singh was overpowered and captured by the Chinese",
+   "action": "captive",
+   "screen": "CAPTURED",
+   "checked": true
+  }
+ ],
+ "legacy": {
+  "text": "In 1963, his ashes were returned to his battalion with full military honours.",
+  "quote": "The Chinese sent his ashes with full military honors to the battalion on 17 May 1963",
+  "action": "memorial",
+  "screen": "FULL MILITARY HONOURS",
+  "checked": true
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Which hero's story should we tell next? Jai Hind!",
+ "ask_choices": [],
+ "tags": [
+  "#BumLa",
+  "#1962War",
+  "#SikhRegiment",
+  "#IndianArmy",
+  "#Bravehearts",
+  "#JaiHind"
+ ]
+}

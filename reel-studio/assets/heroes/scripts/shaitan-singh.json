@@ -1,0 +1,106 @@
+{
+ "hook": "Badly wounded, he ordered his own men to leave him. Would you?",
+ "hook_quote": "Sensing the danger, Singh ordered the soldiers to leave. They placed him behind a boulder",
+ "hook_title": "Leave me here",
+ "intro": "In November 1962, Major Shaitan Singh of the 13 Kumaon Regiment held a post in Ladakh.",
+ "life": {
+  "text": "He was born in Jodhpur and joined the Indian army in 1949.",
+  "quote": "Born in Jodhpur State Singh joined the Indian army in 1949 and by 1962 had reached the rank of major.",
+  "steps": [
+   [
+    "1924",
+    "Born in Jodhpur state."
+   ],
+   [
+    "1949",
+    "Joined the Indian army."
+   ],
+   [
+    "1962",
+    "Reached the rank of major."
+   ]
+  ]
+ },
+ "story": [
+  {
+   "text": "His company of 120 soldiers faced a much larger Chinese force at a height of 5,000 metres.",
+   "quote": "During the war, the 13th Battalion of Kumaon Regiment, Charlie ‘C’ company comprising 120 soldiers was positioned in Chusul sector, at a height of 5,000 metres (16,000 ft) above sea level, the battalion under the command of Singh was holding a position at Rezang La, and the area was defended by five platoon posts.",
+   "action": "outnumbered",
+   "then": "",
+   "screen": "120 MEN",
+   "count": null,
+   "enemies": 4000,
+   "friends": 120,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "At dawn, Chinese troops attacked, and the defenders opened fire with light machine guns and mortars.",
+   "quote": "In the morning hours of 18 November 1962, the Chinese attacked. Indians prepared for an offensive as they saw the Chinese advancing through nullahs in the dim dawn lighting. At 5:00 am, as platoons got a better sight of the Chinese, they started firing with light machine guns, rifles, mortar, and grenades, killing many Chinese soldiers.",
+   "action": "fire",
+   "then": "",
+   "screen": "DAWN ATTACK",
+   "count": null,
+   "enemies": 350,
+   "friends": 120,
+   "night": true,
+   "weather": ""
+  },
+  {
+   "text": "Waves of enemy soldiers attacked from the front and rear while heavy artillery struck the post.",
+   "quote": "As attacks from the vanguard were unsuccessful, around four hundred Chinese troops attacked from the rear. Simultaneously, No. 8 Platoon was fired upon with medium machine guns from the wire fencing of the post, and also received artillery and mortar fire.",
+   "action": "shelling",
+   "then": "",
+   "screen": "HEAVY SHELLING",
+   "count": null,
+   "enemies": 400,
+   "friends": 120,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "He continuously moved between posts without cover to organise the defence and boost morale.",
+   "quote": "During the battle, Singh continuously moved from post to post reorganising the defenses and boosting the morale of his men. As he moved between the posts without any cover, he was seriously wounded.",
+   "action": "defend",
+   "then": "wounded",
+   "screen": "MOVING BETWEEN POSTS",
+   "count": null,
+   "enemies": 0,
+   "friends": 120,
+   "night": false,
+   "weather": ""
+  },
+  {
+   "text": "Badly wounded, he ordered his evacuating soldiers to leave him behind to save their lives.",
+   "quote": "While he was being evacuated by his soldiers, the Chinese started to fire heavily on them. Sensing the danger, Singh ordered the soldiers to leave. They placed him behind a boulder, where he succumbed to his injuries.",
+   "action": "carry",
+   "then": "",
+   "screen": "ORDERED TO LEAVE",
+   "count": null,
+   "enemies": 0,
+   "friends": 2,
+   "night": false,
+   "weather": ""
+  }
+ ],
+ "legacy": {
+  "text": "His body was found behind the same boulder where his men had placed him.",
+  "quote": "Singh's body was found at the same boulder. It was brought to Jodhpur and cremated with military honours.",
+  "action": "memorial",
+  "screen": "FOUND AT BOULDER"
+ },
+ "honour": "India honoured him with one of its highest gallantry awards.",
+ "ask": "Should every school teach his story? Jai Hind!",
+ "ask_choices": [
+  "Yes, every school",
+  "Tell us why"
+ ],
+ "tags": [
+  "#paramvirchakra",
+  "#1962war",
+  "#indianarmy",
+  "#ladakh",
+  "#rezangla",
+  "#herosofindia"
+ ]
+}
