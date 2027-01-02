@@ -67,6 +67,10 @@ def publish(args):
     if not args.skip_youtube and os.path.exists("youtube_token.pickle"):
         step([PY, "publish_to_youtube.py", "--all"], "YouTube Shorts", required=False)
 
+    # before Instagram, which waits between posts
+    if args.telegram and os.environ.get("TELEGRAM_BOT_TOKEN"):
+        step([PY, "publish_to_telegram.py"], "Telegram", required=False)
+
     if not args.skip_instagram:
         server = subprocess.Popen([PY, "serve_output.py", "8000"], cwd=ROOT)
         time.sleep(2)
@@ -77,8 +81,6 @@ def publish(args):
             server.terminate()
             server.wait()
 
-    if args.telegram and os.environ.get("TELEGRAM_BOT_TOKEN"):
-        step([PY, "publish_to_telegram.py"], "Telegram", required=False)
     step([PY, "cleanup_pipeline.py", "--stage", "after_publish"], "Clean up", required=False)
 
 

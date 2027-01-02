@@ -11,7 +11,7 @@ run_reels.bat                 # generate + post to Instagram and YouTube
 run_reels.bat --generate      # build reels into .\output only, post nothing
 run_reels.bat --publish       # post what is already in .\output
 ```
-Reels need Node 22+ and Google Chrome. Telegram is off: add `--telegram` to post there too.
+Reels need Node 22+ and Google Chrome. On the PC Telegram is off: add `--telegram` to post there too.
 
 ## How a reel is made
 English only, 30 to 65 seconds: hook, facts, a quiz with a countdown, the answer, one question for the comments.
@@ -31,7 +31,8 @@ Every reel is labelled as AI: on the picture, in the caption, and in the Instagr
 ## Automatic posting
 GitHub Actions makes and posts the Instagram reels every day, with the PC off: `.github/workflows/reel_studio_daily.yml`
 in the GitHub repo. It reads the keys from the repo's secrets and saves the logs back, so nothing repeats.
-The PC only posts to YouTube (`run_reels.bat --publish --skip-instagram`).
+It also sends them to Telegram, and to YouTube when `YOUTUBE_POSTING` in that file is `on`.
+Until then the PC posts to YouTube (`run_reels.bat --publish --skip-instagram`).
 
 ## Credentials
 `.env`, `client_secret.json` and `youtube_token.pickle` were copied from the

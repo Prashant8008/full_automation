@@ -15,8 +15,8 @@ ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT_DIR)
 load_dotenv(os.path.join(ROOT_DIR, ".env"))
 
-BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
-CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
+BOT_TOKEN = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
+CHAT_ID = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
 API_BASE = f"https://api.telegram.org/bot{BOT_TOKEN}" if BOT_TOKEN else ""
 
 
@@ -44,26 +44,34 @@ def get_latest_chat_id():
             elif "my_chat_member" in latest:
                 return str(latest["my_chat_member"]["chat"]["id"])
     except Exception as e:
-        print(f"[Telegram] Failed to fetch updates: {e}")
+        print(f"[Telegram] Failed to fetch updates: {type(e).__name__}")
     return None
 
 
-def send_telegram_message(chat_id, text):
+def split_caption(caption, limit=1024):
+    """Telegram allows 1024 characters under a video: cut at a line end, the rest goes in a second message."""
+    if len(caption) <= limit:
+        return caption, ""
+    cut = caption.rfind("\n", 0, limit)
+    cut = cut if cut > limit // 2 else caption.rfind(" ", 0, limit)
+    return caption[:cut].rstrip(), caption[cut:].strip()
+
+
+def send_telegram_message(chat_id, text, html=True):
     url = f"{API_BASE}/sendMessage"
-    payload = {"chat_id": chat_id, "text": text, "parse_mode": "HTML"}
+    payload = {"chat_id": chat_id, "text": text, **({"parse_mode": "HTML"} if html else {})}
     try:
         res = requests.post(url, json=payload, timeout=20).json()
         return res.get("ok", False)
     except Exception as e:
-        print(f"[Telegram] Send message error: {e}")
+        print(f"[Telegram] Send message error: {type(e).__name__}")
         return False
 
 
 def send_telegram_video(chat_id, video_path, caption="", thumbnail_path=None):
     url = f"{API_BASE}/sendVideo"
-    # Telegram caption limit is 1024 chars for media
-    main_caption = caption[:1020] + "..." if len(caption) > 1024 else caption
-    
+    main_caption, rest = split_caption(caption)
+
     for attempt in range(1, 4):
         with open(video_path, "rb") as video_file:
             files = {"video": video_file}
@@ -77,10 +85,9 @@ def send_telegram_video(chat_id, video_path, caption="", thumbnail_path=None):
                 res = requests.post(url, data=data, files=files, timeout=120).json()
                 if res.get("ok"):
                     print(f"✅ Video delivered successfully to Telegram chat {chat_id}!")
-                    # If original caption exceeded 1024 chars, send remainder as text
-                    if len(caption) > 1024:
+                    if rest:
                         time.sleep(1)
-                        send_telegram_message(chat_id, caption[1020:])
+                        send_telegram_message(chat_id, rest, html=False)
                     return True
                 else:
                     err_desc = res.get('description', str(res))
@@ -93,7 +100,7 @@ def send_telegram_video(chat_id, video_path, caption="", thumbnail_path=None):
                     else:
                         time.sleep(3)
             except Exception as e:
-                print(f"❌ Telegram upload error: {e}")
+                print(f"❌ Telegram upload error: {type(e).__name__}")
                 time.sleep(3)
     return False
 
@@ -114,7 +121,7 @@ def send_telegram_photo(chat_id, photo_path, caption=""):
                 print(f"❌ Telegram API Error: {res.get('description', res)}")
                 return False
         except Exception as e:
-            print(f"❌ Telegram upload error: {e}")
+            print(f"❌ Telegram upload error: {type(e).__name__}")
             return False
 
 
@@ -168,7 +175,7 @@ def publish_post_to_telegram(post_num, chat_id):
     if os.path.exists(reel_mp4):
         print(f"\n--- Delivering Post {post_num} ({ptype} Reel) to Telegram ---")
         return send_telegram_video(chat_id, reel_mp4, caption)
-    elif os.path.exists(card_png):
+    elif os.environ.get("POST_CARDS") == "1" and os.path.exists(card_png):
         print(f"\n--- Delivering Post {post_num} ({ptype} Image) to Telegram ---")
         return send_telegram_photo(chat_id, card_png, caption)
     else:

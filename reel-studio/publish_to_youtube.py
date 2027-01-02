@@ -42,7 +42,7 @@ def get_authenticated_service():
             except Exception as e:
                 print(f"⚠️ Token refresh failed ({e}).")
                 creds = None
-        if not refreshed and os.path.exists(CLIENT_SECRETS_FILE):
+        if not refreshed and os.path.exists(CLIENT_SECRETS_FILE) and not os.environ.get("GITHUB_ACTIONS"):
             try:
                 print("Initiating YouTube OAuth browser authorization...")
                 flow = InstalledAppFlow.from_client_secrets_file(CLIENT_SECRETS_FILE, SCOPES)
@@ -190,13 +190,11 @@ def upload_all_reels(privacy="public", news_only=False):
                 "description": "Daily defence and current affairs update."
             })
             print(f"\n{'='*60}\n🚀 Uploading News Reel {i} to YouTube Shorts\n{'='*60}")
-            upload_short(
-                video_path=reel_path,
-                title=meta["title"],
-                description=meta["description"],
-                privacy_status=privacy
-            )
-            uploaded_count += 1
+            try:  # one failed upload must not stop the others
+                if upload_short(video_path=reel_path, title=meta["title"], description=meta["description"], privacy_status=privacy):
+                    uploaded_count += 1
+            except Exception as e:
+                print(f"❌ Reel {i} was not uploaded: {type(e).__name__} {getattr(e, 'reason', '')}")
 
     # Also check if combined daily reel exists if no individual reels found
     daily_reel = os.path.join(BASE_DIR, "output", "daily_news_reel.mp4")

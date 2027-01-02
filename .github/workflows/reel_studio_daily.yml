@@ -1,6 +1,6 @@
 name: Reel Studio daily reels
 
-# Makes 4 reels (hero, news, WAT, SRT) and posts them to Instagram. Code: ./reel-studio
+# Makes 4 reels (hero, news, WAT, SRT) and posts them to Instagram and Telegram, and to YouTube when YOUTUBE_POSTING is 'on'. Code: ./reel-studio
 on:
   schedule:
     # 5:53 AM IST. GitHub often starts scheduled jobs 6 to 7 hours late, so posting usually begins around 1 PM IST.
@@ -33,9 +33,12 @@ jobs:
       TZ: Asia/Kolkata
       PYTHONIOENCODING: utf-8
       POSTING: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.post) }}
+      YOUTUBE_POSTING: 'off'   # 'on' only when the PC no longer posts to YouTube, or every reel goes up twice
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       FACEBOOK_ACCESS_TOKEN: ${{ secrets.FACEBOOK_ACCESS_TOKEN }}
       INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -73,7 +76,48 @@ jobs:
           print("::notice::Instagram sign-in works for @" + name)
           E
 
+      # a YouTube problem never stops the Instagram posts
+      - name: Check the YouTube sign-in
+        env:
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: |
+          python - <<'E'
+          import base64, os, pickle
+          raw = "".join(os.environ.get("YOUTUBE_TOKEN", "").split())
+          if not raw:
+              print("::notice::YouTube sign-in is not saved in the repo secrets yet (YOUTUBE_TOKEN)")
+          else:
+              try:
+                  from google.auth.transport.requests import Request
+                  creds = pickle.loads(base64.b64decode(raw))
+                  creds.refresh(Request())
+                  with open("youtube_token.pickle", "wb") as f:
+                      pickle.dump(creds, f)
+                  print("::notice::YouTube sign-in works")
+              except Exception as e:
+                  print(f"::error::YouTube sign-in problem: {type(e).__name__}. Save YOUTUBE_TOKEN again.")
+          E
+
+      # never stops the Instagram posts either
+      - name: Check Telegram
+        run: |
+          python - <<'E'
+          import os, requests
+          bot, chat = (os.environ.get(k, "").strip() for k in ("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"))
+          if not bot or not chat:
+              print(f"::warning::Telegram is not set up: {'TELEGRAM_BOT_TOKEN' if not bot else 'TELEGRAM_CHAT_ID'} is missing in the repo secrets")
+          else:
+              try:
+                  r = requests.get(f"https://api.telegram.org/bot{bot}/getChat", params={"chat_id": chat}, timeout=30).json()
+                  c = r.get("result") or {}
+                  kind = "a private chat" if c.get("type") == "private" else f"the {c.get('type')} {c.get('title', '')}"
+                  print(f"::notice::Telegram works: the reels go to {kind}" if r.get("ok") else f"::error::Telegram problem: {r.get('description')}")
+              except Exception as e:
+                  print(f"::error::Telegram problem: {type(e).__name__}")
+          E
+
       - name: Make the reels
+        if: "!contains(github.event.head_commit.message, '[keys only]')"
         run: |
           set -o pipefail
           python run.py --generate 2>&1 | tee ../generate.log
@@ -99,13 +143,26 @@ jobs:
           now=$(date +%s); nine=$(date -d 'today 09:00' +%s)
           if [ "${{ github.event_name }}" = schedule ] && [ $now -lt $nine ]; then echo "Waiting until 9 AM IST"; sleep $((nine - now)); fi
           made=$(ls output/reel_*.mp4 | wc -l)
-          python run.py --publish --skip-youtube --stagger-sec 2700 2>&1 | tee ../publish.log
+          yt=""; [ "$YOUTUBE_POSTING" = on ] || yt="--skip-youtube"
+          python run.py --publish --telegram $yt --stagger-sec 2700 2>&1 | tee ../publish.log
           posted=$(grep -c 'Published Reel! Post ID: [0-9]' ../publish.log || true)
           echo "::notice::$posted of $made reels posted. $(grep -o 'https://www.instagram.com/reel/[^ ]*' ../publish.log | tr '\n' ' ')"
-          [ "$posted" = "$made" ] || { echo "::error::Some reels were not posted"; exit 1; }
+          bad=0
+          [ "$posted" = "$made" ] || { echo "::error::Some reels were not posted to Instagram"; bad=1; }
+          if [ "$YOUTUBE_POSTING" = on ]; then
+            up=$(grep -c 'Upload Complete!' ../publish.log || true)
+            echo "::notice::$up of $made reels on YouTube. $(grep -o 'https://www.youtube.com/shorts/[^ ]*' ../publish.log | tr '\n' ' ')"
+            [ "$up" = "$made" ] || { echo "::error::Some reels were not uploaded to YouTube"; bad=1; }
+          fi
+          if [ -n "$TELEGRAM_BOT_TOKEN" ]; then
+            tg=$(grep -c 'Video delivered successfully to Telegram' ../publish.log || true)
+            echo "::notice::$tg of $made reels on Telegram"
+            [ "$tg" = "$made" ] || { echo "::error::Some reels were not sent to Telegram"; bad=1; }
+          fi
+          exit $bad
 
       - name: Test report (nothing is posted)
-        if: env.POSTING != 'true'
+        if: "env.POSTING != 'true' && !contains(github.event.head_commit.message, '[keys only]')"
         env:
           DRY_RUN: 'true'
         run: |
