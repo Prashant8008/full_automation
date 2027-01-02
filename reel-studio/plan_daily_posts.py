@@ -133,8 +133,18 @@ CORE_KEYWORDS = [k for k in INDIAN_DEFENCE_KEYWORDS if k not in ("india", "india
 COACHING = re.compile(r"\b(tips?|tricks?|how to|ssb interview|lecturettes?|gd topics?|syllabus|cut.?off|admit card|answer key|notification|mock test|study material|aspirants?)\b", re.I)
 
 
+# deaths and disasters must not become a quiz reel
+TRAGEDY = re.compile(r"\b(avalanches?|earthquakes?|landslides?|cloudbursts?|stampedes?|tragedy|tragic|death toll|deaths?|dead|dies|died|killed|kills|bod(?:y|ies) (?:found|recovered)|"
+                     r"martyred|mortal remains|last rites|funerals?|wreath|condol\w+|mourns?|suicides?|fratricide|(?:air|jet|plane|aircraft|helicopter|chopper|copter)s? crash\w*|crash(?:es|ed)?|missing)\b", re.I)
+TRAGEDY_TEXT = re.compile(r"\b(death toll|(?:were|was|been|people|soldiers|jawans|personnel) killed|killed (?:in|at least)|lost their lives|lost (?:his|her) life|avalanche|mortal remains)\b", re.I)
+
+
+def _is_tragedy(item):
+    return bool(TRAGEDY.search(item.get("title", "")) or TRAGEDY_TEXT.search(re.sub("<[^>]+>", " ", item.get("description") or "")))
+
+
 def _is_defence_relevant(item):
-    return not COACHING.search(item.get("title", "")) and not _is_banned(item) and _has(CORE_KEYWORDS, _text(item))
+    return not _is_tragedy(item) and not COACHING.search(item.get("title", "")) and not _is_banned(item) and _has(CORE_KEYWORDS, _text(item))
 
 
 def _most_interesting(items):
@@ -145,7 +155,7 @@ def _most_interesting(items):
         import gemini_api
         listing = "\n".join(f"{i}: {it['title']}. {re.sub('<[^>]+>', '', it.get('description', ''))[:160]}" for i, it in enumerate(items))
         r = gemini_api.ask("Young Indian NDA, CDS and SSB aspirants scroll Instagram. Which ONE of these stories would make them stop, watch to the end and comment? Prefer new weapons, operations, "
-                           "tests, borders, exercises, rescues, records and surprising facts about India's forces. Avoid retirements, appointments, condolences, exam notices, coaching adverts, "
+                           "tests, borders, exercises, rescues, records and surprising facts about India's forces. Avoid retirements, appointments, condolences, deaths, accidents, disasters, exam notices, coaching adverts, "
                            f'opinion pieces, and party politics.\n{listing}\n\nAnswer only JSON: {{"best":[index, index, index]}} (best first)', as_json=True)
         best = [i for i in dict.fromkeys(r.get("best") or []) if isinstance(i, int) and 0 <= i < len(items)]
         return [items[i] for i in best] + [it for i, it in enumerate(items) if i not in best]

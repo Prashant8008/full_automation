@@ -1,3 +1,6 @@
+> **Daily posting now runs from [`reel-studio/`](reel-studio/README.md)** with the workflow `reel_studio_daily.yml` (since 2 Jan 2027).
+> The older pipeline described below is kept, but it only runs when started by hand.
+
 # Instagram Reels & Cards Automation Pipeline 🚀
 
 An autonomous, AI-driven pipeline that curates Defence, Geopolitics, and SSB preparation topics, synthesizes spoken video scripts, renders kinetic 9:16 vertical video Reels with neural voiceovers & synchronized glowing subtitles, builds visual cards, and publishes them automatically to **Instagram** and **Telegram**.
